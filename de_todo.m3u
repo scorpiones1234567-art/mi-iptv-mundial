@@ -975,7 +975,7 @@ https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="latele.py" tvg-logo="https://i.imgur.com/Qcf6Qev.png" group-title="DE TODO" ,Latele SD [Opc.2]
 https://rds3tf.desdeparaguay.net/latele/latele_py_baja/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-id="AmericaParaguay.py" https://i.imgur.com/0COKxet.png" group-title="DE TODO" ,America TV
+#EXTINF:-1 tvg-id="AmericaParaguay.py" tvg-logo="https://i.imgur.com/0COKxet.png" group-title="DE TODO",America TV
 https://tv.mitvparaguay.com/hls?id=americatv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kEcOYML.png" group-title="DE TODO" ,Monumental TV HD
 https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_med/playlist.m3u8?admin=tvaccion
