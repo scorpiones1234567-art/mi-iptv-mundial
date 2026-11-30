@@ -767,14 +767,14 @@ https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 http://200.59.191.177:8000/play/a0pv/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="DE TODO", Mega HD (Nacional)[Opc.3]
 http://190.108.83.69:8000/play/a03m/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red HD (Nacional)[Geo-Blocked]
-https://clbpktstvhls-1.clarovideo.com/bpk-tv/LAREDHD/hls_fk/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red HD (Nacional)
+https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red SD (Nacional)[Opc.2]
 http://200.59.191.177:8000/play/a0o4/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red HD (Nacional)[Opc.3]
 http://38.7.197.119:4000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="DE TODO",ChileVisión HD (Geo-Blocked)
-http://origin.dpsgo.com/ssai/event/R6cwOFyHQXaW6-kMcfWYKA/master.m3u8
+https://redirector.dps.live/hls/chv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="DE TODO",ChileVisión HD (Geo-Blocked)[Opc.2]
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="DE TODO",ChileVisión HD [Opc.3]
@@ -801,12 +801,12 @@ https://redirector.dps.live/hls/13pop/playlist.m3u8
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Zfe2f5j.png" group-title="DE TODO", 13C Cultura HD (Nacional)
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN HD (Nacional) [Geo-Blocked]
-https://clbpktstvhls-3.clarovideo.com/bpk-tv/TVNHD/hls_fk/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN HD (Nacional)
+https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN HD (Nacional)[Opc.2]
 http://190.119.168.226:4000/play/a0e4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN HD (Nacional)[Opc.3]
-http://190.119.112.28:8000/play/a05w/index.m3u8
+http://181.225.68.39:20600/play/a03f/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN HD (LOCAL)
 http://181.78.121.15:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="DE TODO", TVN3 HD (Nacional)
@@ -859,21 +859,21 @@ https://vdochile.com:3922/live/egm20live.m3u8
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HxUZseV.png" group-title="DE TODO", U Los Lagos TV HD [Not 24/7] (Osorno - Los Lagos)
 https://tv.ulagos.cl/web/live.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe HD [Geo-Blocked]
 https://telefe.argtelemax.workers.dev/
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe SD
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe SD
 https://m3u.tvcluboficial.com/free/ReachBot/Kip/874.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Buenos Aires HD
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Rosario HD [Dailymotion] (Argentina) [Geo-Blocked]
+#EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Rosario HD [Dailymotion] (Argentina) [Geo-Blocked]
 https://www.dailymotion.com/video/xaekt76
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Salta HD [No 24/7] (Argentina)
 https://canal11saltatv.unpocodeawita.workers.dev/
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)
 http://190.60.60.114:8000/play/a00r/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.2]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.2]
 http://200.115.120.1:8000/play/ca016/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.3]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="DE TODO", Canal 2 Misiones (Misiones)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
@@ -895,9 +895,9 @@ https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yFbZj4/Captura.png" group-title="DE TODO",El Ocho Tucuman HD [No 24/7]
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="DE TODO", El Nueve HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="DE TODO", El Nueve HD [Geo-Blocked]
 http://15.204.246.24:8080/elnueveHD/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="DE TODO", El Nueve SD [Opc.2]
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="DE TODO", El Nueve SD [Opc.2]
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/353.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="DE TODO",Canal 9 Tele Vida Mendoza HD [Geo-Blocked]
 https://unlimited1-saopaulo.dps.live/televidaar/livestream1/chunks.m3u8
@@ -913,21 +913,21 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="DE TODO", Canal 12 Puerto Madryn (Chubut)
 https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/362.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD [Opc.2]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD [Opc.2]
 http://190.108.83.69:8000/play/a01d/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD [Opc.3]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD [Opc.3]
 http://200.7.99.59:8000/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="DE TODO", Canal 21 Posadas (Misiones)
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7]
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7]
 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7][Opc.2]
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7][Opc.2]
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="DE TODO", TN HD (Buenos Aires) No 24/7][Opc.2]
+#EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="DE TODO", TN HD (Buenos Aires) No 24/7][Opc.2]
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="DE TODO", Argentinisima Satelital SD (Nacional)
+#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="DE TODO", Argentinisima Satelital SD (Nacional)
 https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-logo="https://t5satelital.com/wp-content/uploads/2023/09/T5-Satelital-en-vivo-Online.png" group-title="DE TODO", T5 Satelital (Corrientes)
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
@@ -935,11 +935,11 @@ https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO", LAMIL35
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7]
 http://200.50.155.180:8010/play/a0h26/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.2]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.2]
 http://190.7.19.206:8098/play/a0mc/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="DE TODO", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3]
 http://200.219.40.1:8000/play/a02h/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="DE TODO", Litus TV [No 24/7](Santa Fe)
 https://edge.enhdtv.com/litustv/index.m3u8
@@ -947,19 +947,19 @@ https://edge.enhdtv.com/litustv/index.m3u8
 https://panel.host-live.com:19360/8012/8012.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="DE TODO",Tele Posadas [No 24/7]
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="DE TODO",CineAR [Geo-Blocked]
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="DE TODO",CineAR [Geo-Blocked]
 http://181.209.105.115:2525/play/cinear/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="DE TODO",CineAR [Opc.2]
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="DE TODO",CineAR [Opc.2]
 http://200.50.155.180:8010/play/a0h12/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD
 https://tv.mitvparaguay.com/hls?id=snt
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD [Opc.2]
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD [Opc.2]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD [Opc.3]
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="DE TODO",SNT Paraguay HD [Opc.3]
 http://45.170.130.224:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="DE TODO",Telefuturo Paraguay HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="DE TODO",Telefuturo Paraguay HD [Geo-Blocked]
 https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="DE TODO",Telefuturo Paraguay HD
+#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="DE TODO",Telefuturo Paraguay HD
 https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/chunks.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vEMnZF4.png" group-title="DE TODO",GEN Paraguay HD
 http://45.170.130.224:8000/play/a04j/index.m3u8
@@ -1019,7 +1019,7 @@ https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ah8n7jL.png" group-title="DE TODO"´,Canal Pro HD [No 24/7]
 https://www.desde-paraguay.com/pro.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="DE TODO" ,ABC TV HD [No 24/7]
+#EXTINF:-1 tvg-id="ABCTV.py" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="DE TODO" ,ABC TV HD [No 24/7]
 https://tv.mitvparaguay.com/hls?id=abctv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxPEZas.png" group-title="DE TODO" ,En Lengua de Senas TV HD [No 24/7]
 https://cloudtv.streaming.com.py/lenguasdesenas/lenguasdesenas/chunklist.m3u8
@@ -1199,6 +1199,8 @@ https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAYTVE/NEOGOGOPLAYTVE/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qgrWDIs.png" group-title="DE TODO", Univalle Televisión [No 24/7](Cochabamba)
 https://master.tucableip.com/univalletv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="DE TODO", UMSA TVU (La Paz)
+https://edge.enhdtv.com/8190/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="DE TODO", Unitel SCZ [Geo-Blocked]
 https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="DE TODO", Unitel LPZ [Geo-Blocked]
@@ -1564,7 +1566,9 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 #EXTINF:-1 tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/96f47b4f-6559-4b01-b3cb-4e5ea5d3ae36/channel-icon/2026/03/23/1774305986670-qtfeqq-primired.png" group-title="DE TODO",Primired Anime (América Latina)
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="DE TODO",Animash
-http://181.78.121.15:8000/play/a00h/index.m3u8
+http://38.7.195.44:8000/play/a0ce
+#EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="DE TODO",Animash [Opc.2]
+http://38.210.105.10:8000/play/a07p/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="DE TODO",Max Anime (América Latina)
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="AZTV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="DE TODO",Anime TV (América Latina)
@@ -1581,6 +1585,10 @@ https://janimotion.com/hls/janimotion/index.m3u8
 http://146.19.49.197:81/live/loco.m3u8
 #EXTINF:-1 tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="DE TODO",Canal Locomotion - Segunda señal [No 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="DE TODO",Canal Locomotion - Sereno TV [No 24/7]
+https://serenotv.com/canal-locomotion.m3u8
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="DE TODO",Canal Locomotion 90 - Sereno TV [No 24/7]
+https://serenotv.com/canal-locomotion-90.m3u8
 #EXTINF:-1 tvg-logo="http://animezonetv.net/aztv.png" group-title="DE TODO",AnimeZone TV [No 24/7](América Latina)
 http://animezonetv.net/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.iPAbU62fa2F3Pyeg0bHG-wHaEK?r=0&pid=Api" group-title="DE TODO", Anime XTV [No 24/7]
@@ -1841,8 +1849,6 @@ https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8
 https://v4.tustreaming.cl/atacamatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="DE TODO", Metro TV [No 24/7]
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/viJBL6f.png" group-title="DE TODO", Retrox TV [No 24/7]
-https://stream-retroxtv.site/w/fn6vEch01tmViLRA26XCWWRY.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="DE TODO", Retro Plus TV 3 [No 24/7]
 https://srt01.logicahost.com.br/senal3/index.m3u8?ChileTv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZDenyAE.png" group-title="DE TODO", TeleCinco Trelew [No 24/7](Chubut / Argentina)
@@ -1866,11 +1872,13 @@ http://190.61.101.11:7050/play/a068/index.m3u8?hls
 #EXTINF:-1 tvg-id="UniversalTV.sv" group-title="DE TODO" tvg-logo="https://i.imgur.com/jnjvR5f.png",Universal TV SD[Opc.3]
 http://181.143.237.211:85/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="UniversalPremiere.ni" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="DE TODO",Universal Premiere HD
-http://45.5.117.99:8000/play/a0i1/index.m3u8
+http://45.130.161.15:8000/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="UniversalPremiere.ni" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="DE TODO",Universal Premiere HD [Opc.2]
 http://45.167.1.139:8000/play/a064
-#EXTINF:-1 tvg-id="UniversalPremiere.ni" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="DE TODO",Universal Premiere SD [Opc.3]
-http://45.130.161.15:8000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="UniversalPremiere.ni" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="DE TODO",Universal Premiere HD [Opc.3]
+http://181.66.249.246:8000/play/a0dy/index.m3u8
+#EXTINF:-1 tvg-id="UniversalPremiere.ni" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="DE TODO",Universal Premiere West HD Dual [EN/LAT]
+http://45.130.161.15:8000/play/a03g/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.ni" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="DE TODO",Universal Cinema HD
 http://38.210.105.10:8000/play/a0hv/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.ni" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="DE TODO",Universal Cinema HD [Opc.2]
@@ -1901,8 +1909,8 @@ http://38.7.195.44:8000/play/a0g4
 http://181.79.87.131:8000/play/a0ei/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="DE TODO",HBO HD [Opc.3]
 http://186.148.196.100:8000/play/a002
-#EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="DE TODO",HBO2 HD [Opc.1]
-http://181.78.88.113:9800/play/a0fl/index.m3u8
+#EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="DE TODO",HBO2 HD
+http://167.250.223.26:9998/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="DE TODO",HBO2 HD [Opc.2]
 http://181.78.197.59:8000/play/a07e/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="DE TODO",HBO2 HD [Opc.3]
@@ -1919,16 +1927,16 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 http://200.59.191.177:8000/play/a0qv/index.m3u8?hls
 #EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="DE TODO",HBO Family HD
 http://190.108.83.69:8000/play/a03x/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="DE TODO",HBO Family HD(Opc.2)
-http://157.100.9.51:8000/play/a1tc
-#EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="DE TODO",HBO Family HD(Opc.3)
+#EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="DE TODO",HBO Family HD [Opc.2]
+http://168.194.103.219:2550/play/a04v/index.m3u8
+#EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="DE TODO",HBO Family HD [Opc.3]
 http://190.60.59.60:8000/play/a0tn/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtreme.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="DE TODO",HBO Xtreme HD
 http://190.108.83.69:8000/play/a03y/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtreme.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="DE TODO",HBO Xtreme HD (Opc.2)
+#EXTINF:-1 tvg-id="HBOXtreme.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="DE TODO",HBO Xtreme HD [Opc.2]
 http://200.59.191.177:8000/play/a0pr/index.m3u8?hls
-#EXTINF:-1 tvg-id="HBOXtreme.gt" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",HBO XTREME HD (Opc.3)
-http://157.100.9.51:8000/play/a1td
+#EXTINF:-1 tvg-id="HBOXtreme.gt" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",HBO XTREME HD [Opc.3]
+http://186.33.1.71:8000/play/a0l6/index.m3u8
 #EXTINF:-1 tvg-id="HBOMundi.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",HBO MUNDI SD (Opc.1)
 http://181.224.255.210:8001/play/a0rf/index.m3u8?hls
 #EXTINF:-1 tvg-id="HBOMundi.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",HBO MUNDI SD (Opc.2)
@@ -2459,7 +2467,7 @@ https://streamingcws30.com/tn8/videotn8/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8130/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212021.jpg?1788401363" group-title="DE TODO", Pixel Channel (Nicaragua)
 https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="DE TODO", Telemax (Argentina)
+#EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="DE TODO", Telemax (Argentina)
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BzQphbw.png" group-title="DE TODO", UCL (Uruguay)
 https://streamingmcbo.ddns.net:8081/ucltelevision/playlist.m3u8
@@ -2487,6 +2495,8 @@ https://airvuz-dronetv-1-eu.xiaomi.wurl.tv/playlist.m3u8
 https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
 #EXTINF:-1 tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="DE TODO", UMSA TVU Internacional (La Paz)
 https://live.enhdtv.com:8081/8026/index.m3u8
+#EXTINF:-1 tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="DE TODO", UMSA TVU Internacional (La Paz) [Opc.2]
+https://edge.enhdtv.com/8026/index.m3u8
 #EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/44.jpg" group-title="DE TODO", Telemix
 https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO", SumaQ
@@ -2581,6 +2591,8 @@ https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
 https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/6.jpg" group-title="DE TODO",Xphere Aventura
 https://stmv3.voxtvhd.com.br/aventurastv/aventurastv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="DE TODO",TALTAL TV Documentales
+https://183.giatvcdn.com/giatvplayout7/giatv-208260/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_atlas.png" group-title="DE TODO",FMH Atlas
 http://181.78.21.171:8000/play/a09c/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_atlas.png" group-title="DE TODO",FMH Atlas [Opc.2]
@@ -2699,6 +2711,8 @@ https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://chann
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-logo="https://i.postimg.cc/dV7RRh0d/Diseno-sin-titulo(11).png" group-title="DE TODO", Telefórmula (Nacional)
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="DE TODO",TALTAL TV Noticias
+https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AWLWu91.png" group-title="DE TODO", Canal Catorce SPR (Nacional)
 https://s5.mexside.net:1936/canal14/canal14/playlist.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="DE TODO", Justicia TV (Nacional)
@@ -2761,9 +2775,9 @@ https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="DE TODO", Santa María TV (Coyhaique - Aysén)
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="DE TODO", Canal 26 (Nacional)
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="DE TODO", Canal 26 (Nacional)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="DE TODO", Canal 22 (Argentina - Nacional)
+#EXTINF:-1 tvg-id="Canal22.mx" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="DE TODO", Canal 22 (Argentina - Nacional)
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/NdZ8NfhW/Oam-Bi-S5.png" group-title="DE TODO", Canal 6 Digital [No 24/7](Misiones)
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
@@ -2773,7 +2787,7 @@ https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bGoGiry.png" group-title="DE TODO", San Luis + (San Luis)
 https://stream.condoristream.com/live/gFNNZzfsW2e8VsnfRnqP2oHtOMK9V8GO/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="DE TODO", 24/7 Canal de Noticias (Neuquén)
+#EXTINF:-1 tvg-id="24/7CanaldeNoticias.ar" tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="DE TODO", 24/7 Canal de Noticias (Neuquén)
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="DE TODO", Canal Provincial (Buenos Aires)
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
@@ -2933,6 +2947,8 @@ https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/def4d6a960fc00da49db5898c4a41e48.webp" group-title="DE TODO",Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209343.png?1795989984" group-title="DE TODO",Retrotoons
+https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="DE TODO", Tiguerito TV (Rep. Dominicana)
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/209909.png?1785464841" group-title="DE TODO", MAXC KIDS TV
@@ -2987,9 +3003,9 @@ https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://video07.logicahost.com.br/oldieshits/oldieshits/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg" group-title="DE TODO", Oldies Hits SD (ES) [No 24/7]
 https://video03.logicahost.com.br/oldieshits_esp/oldieshits_esp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/MusicTop.jpg" group-title="DE TODO", MusicTop
+#EXTINF:-1 tvg-id="Musictop.ar" tvg-logo="https://telechancho.github.io/tvlogos/MusicTop.jpg" group-title="DE TODO", MusicTop
 http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
-#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/TierramiaTV.jpg" group-title="DE TODO", Tierramia TV
+#EXTINF:-1 tvg-id="TierraMiaTV.ar" tvg-logo="https://telechancho.github.io/tvlogos/TierramiaTV.jpg" group-title="DE TODO", Tierramia TV
 http://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
 #EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/Vorterix.jpg" group-title="DE TODO", Vorterix SD
 https://prepublish.f.qaotic.net/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_540p.m3u8
@@ -3559,7 +3575,7 @@ https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/vidaalmaximo11/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lVpDLVU.png" group-title="DE TODO",Unife TV (Perú)
 https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="DE TODO",Canal Orbe 21 (Argentina)
+#EXTINF:-1 tvg-id="Canal21.ar" tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="DE TODO",Canal Orbe 21 (Argentina)
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M0fMypR.png" group-title="DE TODO",TV Solidaria Remar (Argentina)
 https://canadaremar2.todostreaming.es/live/argentina-web.m3u8
