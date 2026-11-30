@@ -310,7 +310,7 @@ http://45.5.117.57:8200/play/a02i/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1JznRxPL/MC.png" group-title="DE TODO",MultiCinema[Opc.3]
 http://181.78.61.202:8000/play/a03o
 #EXTINF:-1 tvg-logo="https://i.imgur.com/300c1ZH.png" group-title="DE TODO",¡OPA! HD (Nacional)
-https://5fe2654d6127d.streamlock.net/genteopabackup/videogenteopabackup/playlist.m3u8
+https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OFSOvpd.jpg" group-title="DE TODO",TDtv TD+ HD (Nacional)
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1aNEo6U.png" group-title="DE TODO",Canal 14 HD (San Carlos)
@@ -523,10 +523,18 @@ https://live.arnoproducciones.com/hls/norte.m3u8
 http://131.221.41.94/hls/canal2.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zJAwnvd.png" group-title="DE TODO", CNC Bugavisión HD (Buga - Valle del Cauca)
 https://movil.ejeserver.com/live/cncbuga.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Santander de Quilichao SD (Cauca)
-http://181.66.249.246:8000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Santander de Quilichao SD (Cauca)[Opc.2]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Valledupar HD
+http://190.60.60.43:7081/play/a04h/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Valledupar HD [Opc.2]
+http://190.61.40.70:7085/play/a0aj/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Valledupar HD [Opc.3]
+http://45.172.218.130:8000/play/a17i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Medellin HD
+http://181.78.71.71:18000/play/a0ci/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Medellin HD [Opc.2]
 http://181.225.190.242:8000/play/a010
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="DE TODO", CNC Quindio HD
+http://181.78.15.155:9800/play/a00b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="DE TODO", El Mundo del Campo HD (Nacional)
 https://movil.ejeserver.com/live/elmundodelcampo.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="DE TODO", Canal TV3 HD  [No 24/7] (Valle del Cauca)
@@ -543,9 +551,9 @@ https://stream.vivetvcolombia.com/vivetv/index.m3u8
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="DE TODO",HOGAR TV
 http://200.60.124.25:8000/play/a0j1/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="DE TODO",HOGAR TV[Opc.2]
-http://190.83.9.222:8000/play/ca096/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="DE TODO",HOGAR TV[Opc.2]
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="DE TODO",HOGAR TV [Opc.2]
+http://181.78.21.171:8000/play/a02h/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="DE TODO",HOGAR TV [Opc.2]
 http://138.117.110.151:8000/play/a0dt/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="DE TODO", Ecuavisa (Nacional)
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa/.m3u8
@@ -872,7 +880,7 @@ https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)
 http://190.60.60.114:8000/play/a00r/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.2]
-http://200.115.120.1:8000/play/ca016/index.m3u8
+http://181.232.188.21:8282/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="DE TODO", Canal 2 Misiones (Misiones)
@@ -2055,8 +2063,8 @@ http://190.119.168.226:4000/play/a0dg/index.m3u8
 http://190.83.9.222:8000/play/ca049/index.m3u8
 #EXTINF:-1 tvg-id="DePelicula.sv" group-title="DE TODO" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película HD [Opc.3]
 http://45.5.118.152:8000/play/a089/index.m3u8
-#EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="DE TODO",CINE MEXICANO SD
-http://200.115.120.1:8000/play/ca083/index.m3u8
+#EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="DE TODO",CINE MEXICANO HD
+http://181.78.8.199:8000/play/a0e1/index.m3u8
 #EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="DE TODO",CINE MEXICANO HD [Opc.2]
 http://45.5.117.57:8200/play/a0i3/index.m3u8
 #EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="DE TODO",CINE MEXICANO SD [Opc.3]
@@ -2115,8 +2123,10 @@ http://45.70.201.81:8000/play/a011/index.m3u8
 http://181.79.92.47:18000/play/a00g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",CA1
 http://200.60.124.25:8000/play/a0kp/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal Holliwood BR SD
-http://5.134.87.3:8001/play/a03h/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="DE TODO",Bolliwood TV HD
+http://177.93.43.241:4567/play/bollywood
+#EXTINF:-1 tvg-logo="" group-title="DE TODO",OSN TV Movies Holliwood HD
+http://109.127.93.226:50107/play/a019
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal Holliwood BR HD
 http://144.64.90.239:8003/play/a00q/index.m3u8
 #EXTINF:-1 tvg-id="Univision.hn" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.1]
@@ -3265,8 +3275,6 @@ http://181.119.177.253:8000/play/a00u/index.m3u8
 http://190.61.101.11:7050/play/a04v/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="DE TODO",Claro Sports 2 HD (México) [Opc.3]
 http://201.207.54.159:8000/play/a06m/index.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/C7CqliIdMX5KGre69Aa8OYiMd2ujzMGQsRLvwzQnJoWDsK0FnheVAt22rB5go21uMiQ" group-title="DE TODO",Mundo Deportivo [No 24/7]
-http://181.78.50.91:8000/play/a069/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WLSauIE.png" group-title="DE TODO",SBT (BR)
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wLjSSo2.jpg" group-title="DE TODO", Multivisión Sports -Clasicos- (Guatemala) [No 24/7]
@@ -3347,11 +3355,11 @@ http://190.60.59.60:8000/play/a0sv/index.m3u8
 http://38.224.48.4:8000/play/a0x2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UXtjFtd.png" group-title="DE TODO",BUNDES LIGA
 http://186.33.1.71:8000/play/a045/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",Canal del Futbol (Ecuador)[Opc.1]
-http://179.60.191.102:8000/play/a0in
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",Canal del Futbol (Ecuador)[Opc.2]
-http://157.100.9.51:8000/play/a1vp
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",Canal del Futbol (Ecuador)[Opc.3]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",El Canal del Futbol (Ecuador)
+http://200.24.131.229:18080/play/a0bi/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",El Canal del Futbol (Ecuador)[Opc.2]
+http://181.225.101.11:4500/play/a01p/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="DE TODO",El Canal del Futbol (Ecuador)[Opc.3]
 http://181.79.87.132:8000/play/a0ca/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.gt" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png", TyC Sports (Internacional)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
@@ -3360,7 +3368,7 @@ http://45.186.254.75:8000/play/a08n/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.gt" group-title="DE TODO" tvg-logo="https://i.ibb.co/m52mt4N1/Ty-C-Sports.png", TyC Sports [Opc.2]
 http://181.79.87.130:8000/play/a0ck/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.gt" group-title="DE TODO" tvg-logo="https://i.ibb.co/m52mt4N1/Ty-C-Sports.png", TyC Sports [Opc.3]
-http://38.3.176.165:15002/play/a19i/index.m3u8
+http://38.49.138.194:8000/play/a032/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DE TODO",TNT Sports
 http://181.79.87.131:8000/play/a0e0/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DE TODO",TNT Sports[Opc.2]
@@ -3414,25 +3422,27 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6R9LNbwj/world-billiards-tv-mx.png" group-title="DE TODO", World Billiards TV (EE.UU.) [EN]
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=worldbilliardstv&channel_id=newid_003&mpf=57b62c7c-39af1962-091438e3&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=db7212dd-0d889b7d-fbfb03c7-7af801d1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports [Opc. 1]
-http://181.209.80.115:8000/play/dsports_hd
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports  [Opc. 2]
+http://38.252.208.34:40000/play/a0at/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports [Opc. 2]
 http://190.117.20.37:8000/play/a08d/index.m3u
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports  [Opc. 3]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports [Opc. 3]
 http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports  [Opc. 4]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports [Opc. 4]
 http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports (ECU) [Opc. 5]
-http://157.100.9.51:8000/play/a26e
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports [Opc. 5]
+http://190.119.218.82:8000/play/a098/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports 2
 http://201.240.104.137:8000/play/dtv2/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports 2  [Opc.2]
-http://157.100.9.51:8000/play/a25d
+http://38.252.208.34:40000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports 2  [Opc.3]
-http://38.3.176.165:15002/play/a19q/index.m3u8
+http://45.188.229.33:8000/play/a1ix/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports +
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports +  [Opc.2]
-http://157.100.9.51:8000/play/a26d
+http://38.252.208.34:40000/play/a0l7/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DE TODO",DSports +  [Opc.2]
+http://64.76.72.182:8000/play/a0hn/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="DE TODO",FOX + PREMIER LIGA
 http://190.61.101.11:7050/play/a08w/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="DE TODO",FOX Sport Premiumm
