@@ -790,9 +790,13 @@ http://190.108.83.69:8000/play/a03m/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red HD (Nacional)
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red SD (Nacional)[Opc.2]
-http://200.59.191.177:8000/play/a0o4/index.m3u8?hls
+http://181.78.88.113:9800/play/a09n/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red HD (Nacional)[Opc.3]
 http://38.7.197.119:4000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red 2 HD (Nacional)
+http://38.3.162.3:18009/play/a08r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="DE TODO", La Red 2 HD (Nacional)[Opc.2]
+http://38.7.197.119:4000/play/a01b/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="DE TODO",ChileVisión HD (Geo-Blocked)
 https://redirector.dps.live/hls/chv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="DE TODO",ChileVisión HD (Geo-Blocked)[Opc.2]
@@ -879,6 +883,8 @@ https://vdochile.com:3922/live/egm20live.m3u8
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HxUZseV.png" group-title="DE TODO", U Los Lagos TV HD [Not 24/7] (Osorno - Los Lagos)
 https://tv.ulagos.cl/web/live.m3u8
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.dm_SwP1-1qzO5fHy1UZT7AHaHa?r=0&pid=Api" group-title="DE TODO",Panoramica Informativa (Aysen)
+https://origin-cl.xtreamcast.co/panoramicatv/panoramicatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe HD [Geo-Blocked]
 https://telefe.argtelemax.workers.dev/
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe SD
@@ -889,6 +895,8 @@ http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 https://www.dailymotion.com/video/xaekt76
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Salta HD [No 24/7] (Argentina)
 https://canal11saltatv.unpocodeawita.workers.dev/
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="DE TODO",Telefe Salta HD [Kick] [No 24/7] (Argentina)
+https://kick.com/eloncetv
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)
 http://190.60.60.114:8000/play/a00r/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.2]
@@ -907,6 +915,8 @@ https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VwUiSVF.png" group-title="DE TODO", Canal 5 Pico Truncado [No 24/7](Santa Cruz)
 https://stream.arcast.com.ar/canal5picotruncado/canal5picotruncado/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="DE TODO", 5TV Corrientes (Corrientes)
+http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="DE TODO", Canal 7 Neuquén (Neuquén)[Geo-Blocked]
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iJMH0UK.png" group-title="DE TODO", Canal 7 Santiago del Estero (Santiago del Estero)
@@ -927,6 +937,8 @@ https://unlimited1-saopaulo.dps.live/televidaar/livestream2/chunks.m3u8
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO", Canal 9 Chabas [Kick]
 https://kick.com/canal9chabas
+#EXTINF:-1 tvg-logo="https://www.canaldiez.com.ar/wp-content/uploads/2022/09/canal-diez_80.png" group-title="DE TODO",Canal 10 de Junin HD [No 24/7]
+https://g5.vxral-hor.transport.edge-access.net/a10/ngrp:canal10junin-100056_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PmFBL7x.png" group-title="DE TODO", Lapacho Canal 11 Formosa (Formosa) [No 24/7]
 https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="DE TODO", Canal 11 de la Costa [No 24/7](Mar de Ajó - Buenos Aires)
@@ -942,10 +954,12 @@ http://200.7.99.59:8000/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="DE TODO", Canal 21 Posadas (Misiones)
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7]
-http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
-#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) No 24/7][Opc.2]
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) [No 24/7] [Opc.2]
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="DE TODO", TN HD (Buenos Aires) No 24/7][Opc.2]
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="DE TODO", Net TV HD (Buenos Aires) [No 24/7] [Opc.3]
+http://45.226.205.96:48000/play/a09p/index.m3u8
+#EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="DE TODO", TN HD (Buenos Aires) [No 24/7]
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="DE TODO", Argentinisima Satelital SD (Nacional)
 https://stream1.sersat.com/hls/argentinisima.m3u8
@@ -1261,8 +1275,6 @@ https://hls.tvabierta.net/hls/boliviatv.m3u8
 http://200.59.191.177:8000/play/a0m4/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="DE TODO",Bolivia TV [Opc.3]
 http://190.181.61.93:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-logo="https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png" group-title="DE TODO", Delta TV SD [No 24/7]
-https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="DE TODO", GigaVision (La Paz) [No 24/7]
 https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="DE TODO", GigaVision (Santa Cruz) [No 24/7]
