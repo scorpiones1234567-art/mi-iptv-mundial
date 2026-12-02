@@ -72,7 +72,7 @@ https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4
 #EXTINF:-1 tvg-logo="https://wowelsalvador.com/sitepad-data/uploads/2025/11/LOGO-WOW-TV-TU-CANAL-VERDE-DEGRADADO.png" group-title="DE TODO",WOW TV HD
 https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Geo-blocked]
-https://guastream.com:3172/stream/play.m3u8
+https://guastream.com:3274/stream/play.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Opc.2]
 http://181.119.177.253:8000/play/a03o/index.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Opc.3]
@@ -97,8 +97,12 @@ http://181.119.177.253:8000/play/a033/index.m3u8
 http://45.5.118.152:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="DE TODO",Canal 13 SD  (Nacional) [Opc.3]
 http://190.61.101.11:7050/play/a07f/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="DE TODO",TN23 SD  (Nacional)
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="DE TODO",TN23 SD (Nacional)
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="DE TODO",TN23 SD (Nacional) [Opc.2]
+https://guastream.com:3249/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="DE TODO",TVGT PLUS HD (Nacional)
+https://guastream.com:3905/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="DE TODO",A+ Guate HD
 http://179.60.224.196:8000/play/a0e2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="DE TODO",A+ Guate HD [Opc.2]
@@ -1281,6 +1285,8 @@ https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
 https://tv.bitstreaming.net:3348/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I7yB176.png" group-title="DE TODO", Red TV Shop [No 24/7]
 https://master.tucableip.com/redtvshop/index.m3u8
+#EXTINF:-1 tvg-logo="https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png" group-title="DE TODO", Delta TV SD [No 24/7]
+https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="DE TODO", La 1 de TVE (Nacional)
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="DE TODO", La 1 de TVE (Nacional)[Opc.2]
@@ -1598,19 +1604,23 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 #EXTINF:-1 tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/96f47b4f-6559-4b01-b3cb-4e5ea5d3ae36/channel-icon/2026/03/23/1774305986670-qtfeqq-primired.png" group-title="DE TODO",Primired Anime (América Latina)
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="DE TODO",Animash
-http://38.7.195.44:8000/play/a0ce
+http://181.78.121.15:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="DE TODO",Animash [Opc.2]
 http://38.210.105.10:8000/play/a07p/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="DE TODO",Max Anime (América Latina)
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="AZTV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="DE TODO",Anime TV (América Latina)
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="DE TODO",Anime TV (América Latina)
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://televisao.tv/images/anime-tv.jpg" group-title="DE TODO",Anime TV (BR)
+http://190.108.93.156:1234/play/estr/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/209474.png?1794536202" group-title="DE TODO",Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210634.png?1794536393" group-title="DE TODO",Delmi TV
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210596.png?1794536467" group-title="DE TODO",Delmi Galicia
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.lmS5ExjCXUs5uftZJyk1RgHaHa?r=0&pid=Api" group-title="DE TODO",Nica+
+https://cdn.kift.live/live/nica/index.m3u8
 #EXTINF:-1 tvg-logo="https://janimotion.com/brand/janimotion-mark.svg" group-title="DE TODO",Janimotion (América Latina)
 https://janimotion.com/hls/janimotion/index.m3u8
 #EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="DE TODO",Canal Locomotion - Primera señal [No 24/7]
@@ -2343,9 +2353,11 @@ http://186.148.182.83:8000/play/a08e/index.m3u8
 http://186.148.175.138:8000/play/a075
 #EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="DE TODO", CityTV SD [Opc.3]
 http://152.231.29.139:8000/play/a0fr/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rliwD3S.png" group-title="DE TODO",Canal 9 SD (Nicaragua)
+http://179.60.224.196:8000/play/a0ge/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal 9
 http://181.119.83.235:8000/play/C062/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal 9
+#EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal 9 [Opc.2]
 http://190.97.251.144:8000/play/a02g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",Nueve
 http://38.65.175.84:8000/play/a0ql/index.m3u8
