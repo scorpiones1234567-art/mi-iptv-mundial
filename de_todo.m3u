@@ -72,7 +72,7 @@ https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4
 #EXTINF:-1 tvg-logo="https://wowelsalvador.com/sitepad-data/uploads/2025/11/LOGO-WOW-TV-TU-CANAL-VERDE-DEGRADADO.png" group-title="DE TODO",WOW TV HD
 https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Geo-blocked]
-https://guastream.com:3274/stream/play.m3u8
+https://guastream.com:3210/stream/play.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Opc.2]
 http://181.119.177.253:8000/play/a03o/index.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="DE TODO",Canal 3 El Super Canal SD [Opc.3]
@@ -100,7 +100,7 @@ http://190.61.101.11:7050/play/a07f/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="DE TODO",TN23 SD (Nacional)
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="DE TODO",TN23 SD (Nacional) [Opc.2]
-https://guastream.com:3249/stream/play.m3u8
+https://guastream.com:3751/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="DE TODO",TVGT PLUS HD (Nacional)
 https://guastream.com:3905/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="DE TODO",A+ Guate HD
@@ -156,7 +156,9 @@ https://cdn.streamhispanatv.net:3989/live/tvolive.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="DE TODO", Canal 3 Regional [No 24/7] (Quetzaltenango)
 https://cdn.streamhispanatv.net:3833/live/canal3regionallive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="DE TODO", GTV HD [No 24/7] (Guatemala)
-https://live.teve.pro/live/propetario-josue-montoya/index.m3u8?cookieCheck=1
+https://guastream.com:3954/multi_live/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="DE TODO", GTV HD [No 24/7] (Guatemala) [Opc.2]
+https://guastream.com:3954/live/canalgtvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/INKZvlN.png" group-title="DE TODO", Canal 13 HD [No 24/7](Esquipulas)
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6bdj2BV.jpg" group-title="DE TODO", Multivisión Canal 3 [No 24/7]
@@ -185,8 +187,6 @@ http://181.119.177.253:8000/play/a03l/index.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
 #EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="DE TODO",Teleflix HD [No 24/7]
 http://167.250.223.26:9998/play/a04r/index.m3u8
-#EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.TwgOEKeqbEeHsqxxxxrBYAHaHa?r=0&pid=Api" group-title="DE TODO",Telecable Salcaja
-http://186.33.61.182:8000/play/a05p/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="DE TODO",World TV [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="DE TODO",HCH HD (Nacional)
@@ -282,15 +282,15 @@ https://streaming.imagenfm105-1.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png" group-title="DE TODO",Canal 1 HD (Nacional)
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Nn8BtH5.png" group-title="DE TODO",Canal 2 Repretel HD  (Nacional)[Geo-Blocked]
-https://d2hha8xu9trvi8.cloudfront.net/ts:abr.m3u8
-#EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="DE TODO",Canal 4 Repretel HD  (Nacional)[Geo-Blocked][Opc.1]
-https://dlhn7gdemxofz.cloudfront.net/ts:abr.m3u8
+https://d1z2wbg3v3ad8l.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="DE TODO",Canal 4 Repretel HD  (Nacional)[Geo-Blocked]
+https://d2pdmpypqinyd5.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="DE TODO",Canal 4 Repretel SD  (Nacional)[Opc.2]
 http://45.186.106.207:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="DE TODO",Canal 4 Repretel SD  (Nacional)[Opc.3]
 http://45.228.234.62:8000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="DE TODO",Canal 6 Repretel HD (Nacional)[Geo-Blocked][Opc.1]
-https://d3xpfoln9sj56.cloudfront.net/ts:abr.m3u8
+#EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="DE TODO",Canal 6 Repretel HD (Nacional)[Geo-Blocked]
+https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="DE TODO",Canal 6 Repretel SD (Nacional)[Opc.2]
 http://186.33.0.57:8000/play/a02o/index.m3u8
 #EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="DE TODO",Canal 6 Repretel SD (Nacional)[Opc.3]
@@ -302,7 +302,7 @@ https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TO6WQbW.png" group-title="DE TODO",Canal 10 HD (Nacional)
 https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="DE TODO",Canal 11 Repretel HD (Nacional)[Geo-Blocked][Opc.1]
-https://d3mstgwjcwqz1y.cloudfront.net/ts:abr.m3u8
+https://d6qmllupbc5d2.cloudfront.net/hls/ez84cni2g3hk/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="DE TODO",Canal 11 Repretel SD (Nacional)[Opc.2]
 http://45.5.117.188:8000/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="DE TODO",Canal 11 Repretel SD (Nacional)[Opc.3]
@@ -352,7 +352,7 @@ https://eu1.servers10.com:8081/cedrostv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sAYNKJ8.png" group-title="DE TODO",Garabito TV HD (Puntarenas)
 https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m3xu6Ms.png" group-title="DE TODO",TeleBrunca HD (Zona Sur)
-https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
+https://k4.usastreams.com/telebrunca/telebrunca/playlist.m3u8
 #EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://i.ibb.co/pF7gtSQ/las-estrellas-co.png" group-title="DE TODO", Las Estrellas HD (Nacional)[v1]
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://i.ibb.co/pF7gtSQ/las-estrellas-co.png" group-title="DE TODO", Las Estrellas HD (Nacional)[v1](Opc.2)
@@ -447,6 +447,8 @@ https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlis
 https://stream.unison.mx/hls/unisontvatem.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ndOGVXI.png" group-title="DE TODO", Vibe TV HD [No 24/7] (Guanajuato)
 https://5ca9af4645e15.streamlock.net/vibetv/videovibetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/28d1ca97-91d1-4d13-8b0c-34df7cc9f33e/logo1.png/:/rs=w:461,h:150,cg:true,m/cr=w:461,h:150/qt=q:95" group-title="DE TODO", MIMUTV HD [No 24/7]
+https://s.emisoras.tv:8081/mimutv/index.m3u8
 #EXTINF:-1 group-title="DE TODO" tvg-logo="https://i.imgur.com/5PhTaHp.png",RCN HD
 http://181.78.8.199:8000/play/a09l/index.m3u8
 #EXTINF:-1 group-title="DE TODO" tvg-logo="https://i.imgur.com/5PhTaHp.png",RCN SD [Opc.2]
