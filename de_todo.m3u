@@ -909,6 +909,8 @@ http://190.60.60.114:8000/play/a00r/index.m3u8
 http://181.232.188.21:8282/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="DE TODO",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="AmericaTV.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="DE TODO",America TV [YouTube]
+https://www.youtube.com/watch?v=zcWXboTnous
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="DE TODO", Canal 2 Misiones (Misiones)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bd2afET.png" group-title="DE TODO", Canal 3 Las Heras [No 24/7](Santa Cruz)
@@ -1956,7 +1958,7 @@ http://201.240.104.137:8000/play/a088/index.m3u8
 #EXTINF:-1 tvg-id="TNT.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT HD [Opc.3]
 http://190.60.60.114:8000/play/a02n/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="DE TODO",HBO HD
-http://38.7.195.44:8000/play/a0g4
+http://190.60.60.114:8000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="DE TODO",HBO HD [Opc.2]
 http://181.79.87.131:8000/play/a0ei/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="DE TODO",HBO HD [Opc.3]
@@ -2074,7 +2076,7 @@ http://186.33.1.71:8000/play/a0ij/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="DE TODO",Space HD
 http://45.228.234.62:8000/play/a06x/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.2]
-http://190.108.83.69:8000/play/a04e/index.m3u8
+http://201.240.104.137:8000/play/space/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.3]
 http://45.130.161.15:8000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD
@@ -2126,7 +2128,7 @@ http://45.167.1.136:8000/play/a02s
 #EXTINF:-1 tvg-id="TCM.sv" group-title="DE TODO" tvg-logo="https://i.imgur.com/QpDkrmT.png",TCM SD (Opc.3)
 http://186.148.182.83:8000/play/a09e/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="DE TODO",A3Cine HD
-http://69.30.249.42:8002/play/a001
+http://45.166.93.156:9999/play/a00h/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="DE TODO",A3Cine SD [Opc.2]
 http://45.5.117.57:8200/play/a0hq/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="DE TODO",A3Cine SD [Opc.3]
@@ -2138,13 +2140,13 @@ http://181.79.92.47:18000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="DE TODO",FMH reWIND [Opc.2]
 http://190.60.39.218:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="DE TODO",FMH reWIND [Opc.3]
-http://181.225.96.99:8000/play/a01z/index.m3u8
+http://190.60.39.219:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="DE TODO",FMH FlashBack
 http://201.186.41.99:8001/play/a06m/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="DE TODO",FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="DE TODO",FMH Movies [Opc.2]
-http://45.172.92.111:8000/play/a038/index.m3u8
+http://201.186.41.99:8001/play/a06e/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="DE TODO",FMH Movies [Opc.3]
 http://38.210.105.10:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="DE TODO",FMH Family
@@ -2171,8 +2173,6 @@ http://200.60.124.25:8000/play/a0kp/index.m3u8
 http://177.93.43.241:4567/play/bollywood
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",OSN TV Movies Holliwood HD
 http://109.127.93.226:50107/play/a019
-#EXTINF:-1 tvg-logo="" group-title="DE TODO",Canal Holliwood BR HD
-http://144.64.90.239:8003/play/a00q/index.m3u8
 #EXTINF:-1 tvg-id="Univision.hn" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.1]
 http://186.148.196.100:8000/play/a01p
 #EXTINF:-1 tvg-id="Univision.hn" group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.2]
