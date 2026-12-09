@@ -190,9 +190,9 @@ http://167.250.223.26:9998/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="DE TODO",World TV [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="DE TODO",HCH HD (Nacional)
-https://live.streamhch.com/live/streams/hch1.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="DE TODO",HCH SD (Nacional) [Opc.2]
-http://200.59.191.177:8000/play/a0m6/index.m3u8?hls
+http://190.97.183.101:8000/play/a07k
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="DE TODO",HCH SD (Nacional) [YouTube]
+https://www.youtube.com/watch?v=YpETdXwXnQ4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="DE TODO",HCH HD (Nacional) [Dailymotion]
 https://www.dailymotion.com/video/x81za5c
 #EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="DE TODO",Canal 5 El Líder HD (Nacional)
@@ -948,7 +948,7 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="DE TODO", Canal 11 de la Costa [No 24/7](Mar de Ajó - Buenos Aires)
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="DE TODO", Canal 12 Puerto Madryn (Chubut)
-https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
+https://nd106.republicaservers.com/hls/c7827/index.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD
 http://190.108.83.69:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="DE TODO", El Trece SD [Opc.2]
@@ -1276,7 +1276,7 @@ http://190.104.15.135/0.ts
 #EXTINF:-1 tvg-logo="" group-title="DE TODO",Red Chuquisaqueña
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="DE TODO",Bolivia TV SD
-http://200.59.191.177:8000/play/a0m4/index.m3u8?hls
+http://167.250.133.214:8000/play/a026
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="DE TODO",Bolivia TV  HD [Opc.3]
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="DE TODO",Bolivia TV 7.1 [Daylimotion]
@@ -3227,6 +3227,8 @@ https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://v2.tustreaming.cl/fantasiatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/planetaTV-music.png" group-title="DE TODO",Planeta TV [No 24/7](Chile)
 https://tls-cl.cdnz.cl/planetatv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="DE TODO", La Perla Radio TV (Ecuador) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a97MaV2.png" group-title="DE TODO", Radio Monumental TV (Ecuador) [Not 24/7]
 https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JqaW7Ei.png" group-title="DE TODO",MegaBox (Nicaragua) [No 24/7]
@@ -3282,7 +3284,7 @@ http://186.148.184.22:8000/play/a0i6/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="DE TODO",Sky Sports F1
 http://157.100.9.51:8000/play/a25q
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/0Wqdtb7VjWAc4Q==/c01bd1fb-966f-47e7-b382-fbbf9889e620/CHgQeDoFMS4xLjlAAQ==" group-title="DE TODO",FOX (TUBI CEAM)
-https://b.tubi1.apollo.adrise.io/live/fox-2-j8fvmx.m3u8
+https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8
 #EXTINF:-1 group-title="DE TODO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png", Fox (TUBI Internacional)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="DE TODO",FOX
