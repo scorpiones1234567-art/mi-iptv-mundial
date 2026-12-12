@@ -2607,6 +2607,12 @@ https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="DE TODO", Teleselva [No 24/7] (Perú - Satipo - Junín)
 https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KYtJp8F.png" group-title="DE TODO", Super Cable (Costa Rica - Grecia)
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="DE TODO", NSTV (Cúcuta / Norte de Santander / Colombia)
+https://vcp3.myplaytv.com/nstv/nstv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0jTwh5Mn/El-Pituco-TV.png" group-title="DE TODO", Pituco TV [No 24/7]
+https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="DE TODO", La Nueva Radio TV 97.7 [No 24/7](Ecuador - Imbabura)
 https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WptTs8HJ/bayres-tv-removebg-preview.png" group-title="DE TODO", Bayres TV [No 24/7] (Argentina)
