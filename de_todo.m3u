@@ -605,21 +605,19 @@ http://205.235.6.29:8000/play/a0z6/index.m3u8?hls
 http://200.59.191.177:8000/play/a0ls/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j5Vvxd5.png" group-title="DE TODO", Oromar TV SD  (Manabí)[Opc.4]
 http://181.224.255.210:8001/play/a0r4/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://cdn.teleon.tv/logo/vos-y-tv-ec.png" group-title="DE TODO", Vos y TV
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="DE TODO", Telerama SD  [No 24/7] (Azuay / Nacional)
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mZkW342.png" group-title="DE TODO", Manavisión SD  (Manabí)
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="DE TODO", VitoTVO HD (Guayas) [Geo-Blocked]
-http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="DE TODO", VitoTVO HD (Guayas) [Opc.2]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="DE TODO", VitoTVO HD (Guayas)
 http://181.119.97.124:8000/play/vitotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="DE TODO", Majestad Televisión (Santo Domingo)
 https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="DE TODO", Educa TV HD [No 24/7] (Nacional)
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" group-title="DE TODO", KCHTV HD (Guayas) [Geo-Blocked]
-http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" group-title="DE TODO", KCHTV SD (Guayas) [Opc.2]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" group-title="DE TODO", KCHTV SD (Guayas)
 http://181.119.97.124:8000/play/KchTv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F7ZPcvb.png" group-title="DE TODO", Telepremier Plus HD (Guayas)
 http://181.119.97.124:8000/play/telepremier/index.m3u8
@@ -2470,9 +2468,9 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6f8EYC2.jpeg" group-title="DE TODO", Quántica TV (Argentina - San Vicente - Buenos Aires)
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Ld46sscs/Miami-TVDJ.png" group-title="DE TODO",Miami TV DJ
-https://11c1368ec8294a8d8c7c079248909db4.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-dj/playlist.m3u8
+https://webstream.miamitv.com/miamitvDJ/_definst_/miamitvDJ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/PzznMmW1/Miami-TV-Music.png" group-title="DE TODO",Miami TV Music
-https://c234d2ca4266488cabe6eef411767d3b.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-Music/playlist.m3u8
+https://webstream.miamitv.com/miamitvmusic/_definst_/miamitvmusic/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://energy-tv.com/assets/img/canales/CanalDJ.jpg" group-title="DE TODO",Energy TV DJ
 https://59ec5453559f0.streamlock.net/energytvDJ/smil:WEB/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://energy-tv.com/assets/img/canales/CanalMusic.jpg" group-title="DE TODO",Energy TV Music
@@ -2482,7 +2480,7 @@ https://cloudvideo.servers10.com:8081/8024/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/TEFTV/picture?width=200&height=200" group-title="DE TODO",TEF (España)
 https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfyvCH5b/Miami-TV-Latino.png" group-title="DE TODO",Miami TV Latino
-https://77f7ee394fe8493493685681bfe14df3.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/VivaLive-Latino/playlist.m3u8
+https://webstream.miamitv.com/Latino/_definst_/Latino/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://energy-tv.com/assets/img/canales/CanalLatino.jpg" group-title="DE TODO",Energy TV Latino
 https://59ec5453559f0.streamlock.net/energytvlatino/smil:WEB/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://latinostvny.com/templates/yootheme/cache/87/Logo%20Latinos%20TV-8742edc6.webp" group-title="DE TODO",Latino TV NY
@@ -3474,7 +3472,7 @@ https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LXdk00YN/Sport-Max2.png" group-title="DE TODO",SportMax 2
 https://cdnlive.klicgo.net/hrmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rGp2ynmR/0-16x9-4.png" group-title="DE TODO", PowerNation (Internacional)
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-69814bbff871095eafc65925.m3u8?x-plex-token=aodMBFfiWQ9a_wrQtBsJ
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-69814bbff871095eafc65925.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PNnH6pjK/Diseno-sin-titulo(13).png" group-title="DE TODO", Motorvision TV (Internacional)
 https://d23obwy8cjdxix.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w27b5ewgr6d28/mv_es.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767645593708/be4c102c0389_480_270.jpg" group-title="DE TODO", Fierro a Fondo (Internacional)
