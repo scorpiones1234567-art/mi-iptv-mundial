@@ -159,7 +159,9 @@ https://cdn.streamhispanatv.net:3833/live/canal3regionallive.m3u8
 https://guastream.com:3954/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="DE TODO", GTV HD [No 24/7] (Guatemala) [Opc.2]
 https://guastream.com:3954/live/canalgtvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/INKZvlN.png" group-title="DE TODO", Canal 13 HD [No 24/7](Esquipulas)
+#EXTINF:-1 tvg-logo="" group-title="DE TODO", Canal 13 HD [No 24/7] (Chiquimula)
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/INKZvlN.png" group-title="DE TODO", Canal 13 HD [No 24/7] (Esquipulas)
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6bdj2BV.jpg" group-title="DE TODO", Multivisión Canal 3 [No 24/7]
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
@@ -1165,6 +1167,38 @@ https://stream.haislin.com/entelevision/index.m3u8
 https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/U9OsybQ.jpg" group-title="DE TODO", Entuno TV HD
 https://soportedvb.click:3442/live/entunotvlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3802-294x165-FFFFFF.jpg" group-title="DE TODO",Femenina TV HD
+https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="DE TODO",Fuego TV SD
+https://streamunoapp.com:3553/live/cromtvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="DE TODO",GalaxiATeVe HD
+https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
+#EXTINF:-1 tvg-logo="https://grupomediosdelnorte.com/iptv/galaxia.png" group-title="DE TODO",GH Television HD
+https://fox.hostlagarto.com:8081/ghtelevision/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/br9TNG8.png" group-title="DE TODO",GI Television HD
+https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/sGN1NbR.png" group-title="DE TODO",Global Social Television HD
+https://stream.castr.com/6809124f3f3e7e594c63cf15/live_8e5d0b50206a11f08690576446b3c082/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1rQaROm.png" group-title="DE TODO",Global TV HD
+https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PBgQi9a.png" group-title="DE TODO",Guaymate TV SD
+https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PBgQi9a.png" group-title="DE TODO",Haina Vision HD
+https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg" group-title="DE TODO",Hato del Yaque TV HD
+https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cbKgcGh.png" group-title="DE TODO",Hermanas Miraval HD [No 24/7]
+https://fox.hostlagarto.com:8081/hmtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0WBsAin.png" group-title="DE TODO",HTV Live HD
+https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/TmJaXrO.jpg" group-title="DE TODO",Informe TV HD
+https://edge.essastream.com/informetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/m9WCrlw.jpg" group-title="DE TODO",Jarabacoa TV HD
+https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png" group-title="DE TODO",JPD TV HD
+https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg" group-title="DE TODO",Junior Technologia TV HD
+https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="DE TODO",RTVD 4 HD
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="DE TODO",RTVD 4 HD [Opc.2]
@@ -1221,8 +1255,6 @@ https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
 https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uODDaEY.png" group-title="DE TODO",Mi Turno TV HD
 https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="DE TODO",Fuego TV SD
-https://streamunoapp.com:3553/live/cromtvlive.m3u8
 #EXTINF:-1 tvg-id="Telemicro.dr" tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="DE TODO",TeleMicro SD
 https://live2.telemicro.com.do/live/55/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://canaldelsol.com/img/logo-canaldelsol.png" group-title="DE TODO",Canal del Sol HD
@@ -1231,8 +1263,6 @@ https://stream.canaldelsol.com/sol26/master.m3u8
 https://edge.essastream.com/orbittv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G3GhhYgT/Orbit-TVHD.png" group-title="DE TODO",Orbit TV HD [No 24/7][Opc.2]
 https://cnn.hostlagarto.com/orbittv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/s9g2kyN0/HM33TVHD.png" group-title="DE TODO",Canal 33 HD [No 24/7]
-https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1Ei0kB8.png" group-title="DE TODO",Canal 8 Telenord HD [No 24/7]
 https://fox.hostlagarto.com:8081/telenord8/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1Ei0kB8.png" group-title="DE TODO",Canal 10 Telenord HD [No 24/7]
@@ -1307,16 +1337,20 @@ https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/U98Z5zn.png" group-title="DE TODO", Bolivisión LPZ (La Paz)
 http://190.181.61.93:8000/play/a00j/index.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209672.png?1791344674" group-title="DE TODO", SPC Canal 15
-https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="DE TODO", RTP (La Paz)
 https://rtp.noxun.net/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="DE TODO",GoGoPlay Max [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="DE TODO",GoGoPlay SD [no 24/7][Opc.2]
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="DE TODO",GoGoPlay SD [no 24/7] [Opc.2]
 https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="DE TODO",GoGoPlay TVE [no 24/7][Opc.2]
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="DE TODO",GoGoPlay TVE [no 24/7] [Opc.3]
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAYTVE/NEOGOGOPLAYTVE/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8LCNYCXp/mixboliviatv.png" group-title="DE TODO", Mix Bolivia TVE [No 24.7]
+https://183.giatvcdn.com/giatv/giatv-neogogoplaymix/neogogoplaymix/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8LCNYCXp/mixboliviatv.png" group-title="DE TODO", Mix Bolivia SD [No 24.7] [Opc.2]
+https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8LCNYCXp/mixboliviatv.png" group-title="DE TODO", Mix Bolivia HD [No 24.7] [Opc.3]
+https://183.giatvcdn.com/giatv/giatv-NEOMIXHD/NEOMIXHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qgrWDIs.png" group-title="DE TODO", Univalle Televisión [No 24/7](Cochabamba)
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="DE TODO", UMSA TVU (La Paz)
@@ -1345,7 +1379,7 @@ https://www.dailymotion.com/video/xbrsofi
 https://www.dailymotion.com/video/xbpxgda
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YOr1Oac.png" group-title="DE TODO", FTV (La Paz)
 https://master.tucableip.com/ftvhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kx70Dk3Z/ptv.jpg" group-title="DE TODO",PTV OnLine
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kx70Dk3Z/ptv.jpg" group-title="DE TODO",PTV OnLine [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" group-title="DE TODO", Unifranz [No 24/7]
 https://live.enhdtv.com:8081/8192/index.m3u8
@@ -1373,8 +1407,6 @@ https://master.tucableip.com/redtvshop/index.m3u8
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://abyayala.tv.bo/wp-content/uploads/2026/10/LOGO-528px.gif" group-title="DE TODO", AbyaYala TV HD [No 24/7]
 https://seo.tv.bo/hls/AbyaYala.m3u8
-#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/79-69e671c2d68f5.png" group-title="DE TODO", TVSXTV HD [No 24/7]
-https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="DE TODO", La 1 de TVE (Nacional)
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="DE TODO", La 1 de TVE (Nacional)[Opc.2]
