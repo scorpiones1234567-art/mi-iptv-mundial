@@ -9789,8 +9789,8 @@ https://streaming.onnethn.com/VTV/playlist.m3u8
 https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8
 #EXTINF:-1 tvg-id="VTVMor.hu@SD" tvg-logo="https://i.imgur.com/x8jstsh.png" group-title="Internacional | General",VTV Mor (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="Internacional | General",Waffi TV (240p)
-https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="Internacional | General",Waffi TV (1080p)
+https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="WaldivisionInternacional.hn@SD" tvg-logo="https://i.imgur.com/NB8pfpb.png" group-title="Internacional | General",Waldivision Internacional
 https://media.streambrothers.com:19360/8308/8308.m3u8
 #EXTINF:-1 tvg-id="WanLuoTV.ug@SD" tvg-logo="https://i.imgur.com/4PUUp3E.png" group-title="Internacional | General",Wan Luo TV (576p)
@@ -11363,6 +11363,10 @@ https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 https://wer.hopslan.com/tlcX/index.m3u8
 #EXTINF:-1 tvg-id="TLC.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Internacional | Lifestyle",TLC (Hungary)
 http://88.212.7.14/live/tlc_hungary/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png" group-title="Internacional | Lifestyle",TLC (India) (576p)
+http://45.251.32.131:8096/TLC/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png" group-title="Internacional | Lifestyle",TLC (India) HD (1080p)
+http://45.251.32.131:8096/TLC_HD/index.m3u8
 #EXTINF:-1 tvg-id="TLC.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Internacional | Lifestyle",TLC (Romania) (576i)
 http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-id="TLC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Internacional | Lifestyle",TLC (United States) (1080p)
@@ -14411,7 +14415,7 @@ http://115.42.65.142:9981/stream/channelid/750987367
 https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Internacional | News",Aaj Tak HD (1080p)
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-#EXTINF:-1 tvg-id="AbanteTV.ph@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg" group-title="Internacional | News",Abante TV (1080p)
+#EXTINF:-1 tvg-id="AbanteNewsTV.ph@HD" tvg-logo="https://i.imgur.com/1h0XQlb.png" group-title="Internacional | News",Abante News TV (1080p)
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="AbbTakk.pk@SD" tvg-logo="https://i.imgur.com/D6IHRrP.png" group-title="Internacional | News",Abb Takk (576p)
 http://115.42.65.142:9981/stream/channelid/852828604
@@ -22948,805 +22952,805 @@ https://archive.org/download/TheMostDangerousGame/TheMostDangerousGame_512kb.mp4
 #EXTINF:966 group-title="Movies: Animation" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Popeye_Meets_Sinbad.PNG/330px-Popeye_Meets_Sinbad.PNG" tvg-type="movie", Popeye the Sailor meets Sinbad the Sailor (1936)
 https://archive.org/download/Popeye_meetsSinbadtheSailor/Popeye_meetsSinbadtheSailor_512kb.mp4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6wblnpb20n8t.png" tvg-type="movie" group-title="Movies: Clásicos",007: El mundo no basta (1999) (1999)
-https://srregio.online/php/regioflix.php?play=1&id=6wblnpb20n8t&u=regio36&exp=1798214863&sig=5bd697ced3d532e8040dfcff03d4fa99124bf213cb4ffbe7d18e389abc06e237
+https://srregio.online/php/regioflix.php?play=1&id=6wblnpb20n8t&u=regio36&exp=1798245400&sig=b2733aadc29addddf7d149e60461781755dd23850d3c6daa67845fec8491d9b2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a9s9d8w5k444.png" tvg-type="movie" group-title="Movies: Clásicos",007: Goldeneye, el Regreso del Agente (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=a9s9d8w5k444&u=regio36&exp=1798214863&sig=961686b15d0ba36a4549d6c29336ee14fed6e6ded7809f17c31b90499e07e8aa
+https://srregio.online/php/regioflix.php?play=1&id=a9s9d8w5k444&u=regio36&exp=1798245400&sig=682d13272f40a97e788c2ba7b7a888b9035de16668b8fdddf06b5976fce9cca3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d0ybu5jpxcem.png" tvg-type="movie" group-title="Movies: Clásicos",007: Otro día para morir (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=d0ybu5jpxcem&u=regio36&exp=1798214863&sig=220c73ef2bc6a22bb0740780e2271858242332cdf3c2201f692e8f1e10dc0e75
+https://srregio.online/php/regioflix.php?play=1&id=d0ybu5jpxcem&u=regio36&exp=1798245400&sig=96f0abdbaa223f97f0f35c8ebafe009369e0f4abaee3e91258f21f9c3529d9b7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6uk6ko58eih0.png" tvg-type="movie" group-title="Movies: Clásicos",12 Horas para sobrevivir: El Inicio (2018) (2018)
-https://srregio.online/php/regioflix.php?play=1&id=6uk6ko58eih0&u=regio36&exp=1798214863&sig=4fa0fa218becb2d0187362fcf6692a7528f0e7254e8ce86794de2ecadaa97064
+https://srregio.online/php/regioflix.php?play=1&id=6uk6ko58eih0&u=regio36&exp=1798245400&sig=afd506619f8b0f0955c116e539ae98c5385ec69a2ed64bffe9fa89989971142f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9nofrji5p75x.png" tvg-type="movie" group-title="Movies: Clásicos",1984 (1984) (1984)
-https://srregio.online/php/regioflix.php?play=1&id=9nofrji5p75x&u=regio36&exp=1798214863&sig=77a0fe373119f3f65532dd00af02308f74826ab86005f0a501a5379a849b038f
+https://srregio.online/php/regioflix.php?play=1&id=9nofrji5p75x&u=regio36&exp=1798245400&sig=64265010fea950ccd7d755db814592b2e244b0c0f2f6e875fc21227eb8f12f9a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h4pmnlleiqyb.png" tvg-type="movie" group-title="Movies: Clásicos",21 gramos (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=h4pmnlleiqyb&u=regio36&exp=1798214863&sig=5de11d4a80a8799a957f0fe0b5ac5bcc8eba150270198db850851995689cccf8
+https://srregio.online/php/regioflix.php?play=1&id=h4pmnlleiqyb&u=regio36&exp=1798245400&sig=3c2bf2efc90728f15e3f0aad5142e9cb6272d55cb186b19e3096c7932e55cb0a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xs9bg7adkz7d.png" tvg-type="movie" group-title="Movies: Clásicos",A cualquier precio (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=xs9bg7adkz7d&u=regio36&exp=1798214863&sig=9fbf8c09890af1bc7dae2f69982579f5ccae55bd5786491cd461f0cd1a05af89
+https://srregio.online/php/regioflix.php?play=1&id=xs9bg7adkz7d&u=regio36&exp=1798245400&sig=d4e964863d2daeb9f3769dcc778a3305ac28a9caa35f6ecd1395c3b26141153b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/p4r64fvcipyi.png" tvg-type="movie" group-title="Movies: Clásicos",A Merry Marvel Christmas Carol (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=p4r64fvcipyi&u=regio36&exp=1798214863&sig=7d9e547d1a5ed0c4aff0b7628f5bf8bc16f8e08eb8d162da9a8065352d9be037
+https://srregio.online/php/regioflix.php?play=1&id=p4r64fvcipyi&u=regio36&exp=1798245400&sig=d607fef5cf6bead06ea7798dc4592236814dac6523493da062e4aedfbfec5115
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ytkvqyt0vgz0.png" tvg-type="movie" group-title="Movies: Clásicos",A prueba (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=ytkvqyt0vgz0&u=regio36&exp=1798214863&sig=3924220fb20033826ccc7919512e4f40776f6c7d686e701be6044773b1bac251
+https://srregio.online/php/regioflix.php?play=1&id=ytkvqyt0vgz0&u=regio36&exp=1798245400&sig=da27772abd6fc5ad0b0731a1fa5842ad35a625a1bc1233646d6c745a8be2d990
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7xw9rrwx5ta4.png" tvg-type="movie" group-title="Movies: Clásicos",Agente de Kung Fu (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=7xw9rrwx5ta4&u=regio36&exp=1798214863&sig=7e5b1972921f326dc440de25deca01f3d5b6efcf738202547454c86d7881c39f
+https://srregio.online/php/regioflix.php?play=1&id=7xw9rrwx5ta4&u=regio36&exp=1798245400&sig=cbce1907806caac12de8ffddf6d5622be16b64207b80bf25eaf1f0d3c3cf4079
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yb4p12izxafh.png" tvg-type="movie" group-title="Movies: Clásicos",Al servicio del Reich (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=yb4p12izxafh&u=regio36&exp=1798214863&sig=5cbe5151d03ae49d3769a4c3ecb81ac1fa2198dda22ecfd85b2877af7a9c72fb
+https://srregio.online/php/regioflix.php?play=1&id=yb4p12izxafh&u=regio36&exp=1798245400&sig=8a2cd7392b61fd995327e9014d2096a2293d2e6f4e39077a3bc2e25c0add980e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cx1fo3i08vzh.png" tvg-type="movie" group-title="Movies: Clásicos",Allan Quatermain y la ciudad de oro perdida (1986) (1986)
-https://srregio.online/php/regioflix.php?play=1&id=cx1fo3i08vzh&u=regio36&exp=1798214863&sig=491b666c695e6e586a7e7844f9a1c821ec8babdab4bc9a86e455dcc2998d6cb1
+https://srregio.online/php/regioflix.php?play=1&id=cx1fo3i08vzh&u=regio36&exp=1798245400&sig=63d25ee4b15052f4fa27c8e7103b4ba21d57eff4ea891b35fb5e2604d5f811ef
 #EXTINF:-1 tvg-logo="https://i.imgur.com/leyzi0ko46ru.png" tvg-type="movie" group-title="Movies: Clásicos",Allen (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=leyzi0ko46ru&u=regio36&exp=1798214863&sig=47527dbe50c26a0f76aab2cb925a18ffdc0ab0aa8363073cede4468d8a676db0
+https://srregio.online/php/regioflix.php?play=1&id=leyzi0ko46ru&u=regio36&exp=1798245400&sig=92e368ae3f001f186473771cae832de7803bf9e690779fd519185f0fac73fba0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ob3vkaadxs1h.png" tvg-type="movie" group-title="Movies: Clásicos",Alta Fidelidad (2000) (2000)
-https://srregio.online/php/regioflix.php?play=1&id=ob3vkaadxs1h&u=regio36&exp=1798214863&sig=d6da42e7fa4bbf9cc89b936ea3e348f36f325d2fba39975cba1c6fbb42f45c23
+https://srregio.online/php/regioflix.php?play=1&id=ob3vkaadxs1h&u=regio36&exp=1798245400&sig=7708944f12bae1d405a3bf931f3b85e70bc64eb8b5278f0b4511d50e95262415
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fjoztqn4ibda.png" tvg-type="movie" group-title="Movies: Clásicos",Amanecer sangriento (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=fjoztqn4ibda&u=regio36&exp=1798214863&sig=7deaa8d41304a1ab6b4e72a5c30c80d2eb05431709c44526f7b5f1654e0ea118
+https://srregio.online/php/regioflix.php?play=1&id=fjoztqn4ibda&u=regio36&exp=1798245400&sig=b49401b7713490ee1812cdcd7b433bacb909a4d6160d1ac16a2085df9618afb6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ouuv8yvewg0h.png" tvg-type="movie" group-title="Movies: Clásicos",Amigos Salvajes 4: Tontos por el susto (2015) (2015)
-https://srregio.online/php/regioflix.php?play=1&id=ouuv8yvewg0h&u=regio36&exp=1798214863&sig=1b2bba5a8c81cd2599d204a1c658b629e20188db5c50ad10bf67437ea637562c
+https://srregio.online/php/regioflix.php?play=1&id=ouuv8yvewg0h&u=regio36&exp=1798245400&sig=e89a154162bcea8c13617735ee098dd715b71a4eae7487bf55e057e8f72a31e6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/luew3r236phn.png" tvg-type="movie" group-title="Movies: Clásicos",Amor en Tiempos de Zombis (2015) (2015)
-https://srregio.online/php/regioflix.php?play=1&id=luew3r236phn&u=regio36&exp=1798214863&sig=62167084dd5a3a93e2593b36ab8a153cad4cf8c1f06c1931b042e060d240515c
+https://srregio.online/php/regioflix.php?play=1&id=luew3r236phn&u=regio36&exp=1798245400&sig=4aa9ec10c73959b65d620e8cbd3bb1d3035b9d80e98fd7909d2b8575ef81a849
 #EXTINF:-1 tvg-logo="https://i.imgur.com/haskrnt4phpr.png" tvg-type="movie" group-title="Movies: Clásicos",Amor y monstruos (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=haskrnt4phpr&u=regio36&exp=1798214863&sig=529c06191c5e688f9be91d72cbd591ef5497fb27f4374acfa035de68ac420506
+https://srregio.online/php/regioflix.php?play=1&id=haskrnt4phpr&u=regio36&exp=1798245400&sig=f66193de9fec70ea1045d2279559c286dcac360dfcc8ddca108fa37dd86348f3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zgycr7u8cwu8.png" tvg-type="movie" group-title="Movies: Clásicos",Amor y tesoro (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=zgycr7u8cwu8&u=regio36&exp=1798214863&sig=2983d56a5cf8c93aeccdc6ec97d32d2e878f26aa6223d899a9c481d6704b00f0
+https://srregio.online/php/regioflix.php?play=1&id=zgycr7u8cwu8&u=regio36&exp=1798245400&sig=af513832b2576d13ef121575eace619622947fa872898b4ac40551bd346e34ca
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pbja19kd04mm.png" tvg-type="movie" group-title="Movies: Clásicos",Amor, sexo y 30 velitas (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=pbja19kd04mm&u=regio36&exp=1798214863&sig=0dbc7fcfe8e5070057db94d6b141f29519f0e5c77479b762cfe8e6c9e47a693d
+https://srregio.online/php/regioflix.php?play=1&id=pbja19kd04mm&u=regio36&exp=1798245400&sig=957fc0640e3bebb83338a03c5d37980818a36391584a0a813b38cafc56cc4dde
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4wq88163csx1.png" tvg-type="movie" group-title="Movies: Clásicos",Angeles caidos Guerreros de la paz (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=4wq88163csx1&u=regio36&exp=1798214863&sig=45f963aa1600b03f3e0ff186e5d867ac940fa2d6d3609b4d66da400a2159b7c7
+https://srregio.online/php/regioflix.php?play=1&id=4wq88163csx1&u=regio36&exp=1798245400&sig=f160dda2245ed8e900c16f872aa11847a34eeace1d9eac29330c5ef4937a1488
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zzk6labe17xm.png" tvg-type="movie" group-title="Movies: Clásicos",Animales (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=zzk6labe17xm&u=regio36&exp=1798214863&sig=f255d00d36733659c5717729b91f67a768747a5980e448347469165d85e8b934
+https://srregio.online/php/regioflix.php?play=1&id=zzk6labe17xm&u=regio36&exp=1798245400&sig=aafcc78ba0938f70a93d825fff935e4febd0b6deebb4e25137cddd3fb89316ab
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n2i102pouboi.png" tvg-type="movie" group-title="Movies: Clásicos",Apocalipsis Z: Nuevo mundo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=n2i102pouboi&u=regio36&exp=1798214863&sig=0b7394e845ae0f7ba74d985f49d9618723192a463a7da3885ab6a6690f06bc30
+https://srregio.online/php/regioflix.php?play=1&id=n2i102pouboi&u=regio36&exp=1798245400&sig=eaa91a7d92d3c8604bffc6663b1841a1c340d611e75649bd80bebe0162c968b1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/y4luj4mlpcqh.png" tvg-type="movie" group-title="Movies: Clásicos",Asalto al tren del dinero (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=y4luj4mlpcqh&u=regio36&exp=1798214863&sig=018e6dac44640ec469072b6948307c37724537b29bf2371c6e4341f27c114a85
+https://srregio.online/php/regioflix.php?play=1&id=y4luj4mlpcqh&u=regio36&exp=1798245400&sig=2936aee87b0a7500ef7c0e2d4a1243222eafac257b2ec6968ca536bccba652e1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1f8ebsyo6ns3.png" tvg-type="movie" group-title="Movies: Clásicos",Asesinato en el Expreso de Oriente (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=1f8ebsyo6ns3&u=regio36&exp=1798214863&sig=a661566c3773997dff2237e8f73ea45d8e7ae0cb361f0a3d4cba24b99f6621f0
+https://srregio.online/php/regioflix.php?play=1&id=1f8ebsyo6ns3&u=regio36&exp=1798245400&sig=7701a8010089bfbb4c4e0d3ecf73f2711e3e07910b25df269b9f46ff8e37f557
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wqt38h96fa2t.png" tvg-type="movie" group-title="Movies: Clásicos",Azul extremo (2005) (2005)
-https://srregio.online/php/regioflix.php?play=1&id=wqt38h96fa2t&u=regio36&exp=1798214863&sig=13fe174af04fb0da89438f385637c89fbd0e5a5ca75d091704549099141ac2e4
+https://srregio.online/php/regioflix.php?play=1&id=wqt38h96fa2t&u=regio36&exp=1798245400&sig=34cf76a1540dbab8c30d069fb74cb79032ef9436f1eb642ca28225ccc4d14e3f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yyt73pshpatg.png" tvg-type="movie" group-title="Movies: Clásicos",Baby Obsession (2018) (2018)
-https://srregio.online/php/regioflix.php?play=1&id=yyt73pshpatg&u=regio36&exp=1798214863&sig=2abe822c6335f6b06b235f058c4cfa2d1f8a64c4a1a1b206cd8432f7a4e6c374
+https://srregio.online/php/regioflix.php?play=1&id=yyt73pshpatg&u=regio36&exp=1798245400&sig=feef322a5430f91ad01e85325be4db303889bfc5e53a2cbaffa1821c5acbc92b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3df18f7fki4i.png" tvg-type="movie" group-title="Movies: Clásicos",Bajo el hechizo del deseo 3 (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=3df18f7fki4i&u=regio36&exp=1798214863&sig=bd9e0e6c097a86939be84e6856a9848231b89d4cdff0130b8d424e77600a0902
+https://srregio.online/php/regioflix.php?play=1&id=3df18f7fki4i&u=regio36&exp=1798245400&sig=a6c874a1932a3467c099471936b2ab9d889b25b56aa5cecbb6f0742c402f96ab
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mxf72xsb6pgz.png" tvg-type="movie" group-title="Movies: Clásicos",Bajo Presión (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=mxf72xsb6pgz&u=regio36&exp=1798214863&sig=6a9e73f9fa3d77fc886a1576f950584e138c48bef9538b72b209fbe6534a7875
+https://srregio.online/php/regioflix.php?play=1&id=mxf72xsb6pgz&u=regio36&exp=1798245400&sig=1306cbd9b513ebb077d59c46e0978b09856401623455dc3fe5a127976d50f402
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tkgp2vidy4iq.png" tvg-type="movie" group-title="Movies: Clásicos",Bandidas (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=tkgp2vidy4iq&u=regio36&exp=1798214863&sig=1fd12828e372ba67a93c732959a79384ea41fa9a24249dde43aef80b922fd254
+https://srregio.online/php/regioflix.php?play=1&id=tkgp2vidy4iq&u=regio36&exp=1798245400&sig=c450708c8a2f6c1237dc6d6517e2ef0a57ed91760a28dfaab6ad00102493f421
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tempynk24lri.png" tvg-type="movie" group-title="Movies: Clásicos",Battle of the Undead (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=tempynk24lri&u=regio36&exp=1798214863&sig=2a231effbde2abda9ef1f52540197ce4bc0f3dcea6c650fa1f14d05852324724
+https://srregio.online/php/regioflix.php?play=1&id=tempynk24lri&u=regio36&exp=1798245400&sig=d388e2c2117f38b67203b7c094dcab09351a05fb5c984bf0a49e63b0b36ea9db
 #EXTINF:-1 tvg-logo="https://i.imgur.com/p3mi61691e0i.png" tvg-type="movie" group-title="Movies: Clásicos",Belle (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=p3mi61691e0i&u=regio36&exp=1798214863&sig=a601b873a7c8c5eba5cb2fea362cee9bc3a1557611f8a9d0cccbe8f406457920
+https://srregio.online/php/regioflix.php?play=1&id=p3mi61691e0i&u=regio36&exp=1798245400&sig=bd91ef200cae2e30475dcd0e9902c5f228f8a1018e1770b7ab7fce23e5edba2e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nkjknxum2f8n.png" tvg-type="movie" group-title="Movies: Clásicos",Beso Francés (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=nkjknxum2f8n&u=regio36&exp=1798214863&sig=0a1eddfba02ad506077314026a323d86a8c3884eaedc0f1897a230b845084bf5
+https://srregio.online/php/regioflix.php?play=1&id=nkjknxum2f8n&u=regio36&exp=1798245400&sig=6671ce54bf1dc4ebabeaf6e2173d7a6292b0d82c6bfee87ff2ed7468d868b690
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h55wjyhhvoch.png" tvg-type="movie" group-title="Movies: Clásicos",Bill y Ted 2: El Alucinante Viaje (1991) (1991)
-https://srregio.online/php/regioflix.php?play=1&id=h55wjyhhvoch&u=regio36&exp=1798214863&sig=d7758ddbe065ac4f1ba9eb27868bb9f7a781ee50d2fafaa0119ed963e0f12908
+https://srregio.online/php/regioflix.php?play=1&id=h55wjyhhvoch&u=regio36&exp=1798245400&sig=25d4daba92c88b70eabf7c23d32ba5b4ed35ff8832c60db50bda15d0f738fcae
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h722x3oht3cn.png" tvg-type="movie" group-title="Movies: Clásicos",Bob Esponja: Feliz Navidad, Sr. Plankton (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=h722x3oht3cn&u=regio36&exp=1798214863&sig=908d4edf8a8de8412030a39aa4a7c21ec4a35146ddd9708a0e8d33d2c9bccf0c
+https://srregio.online/php/regioflix.php?play=1&id=h722x3oht3cn&u=regio36&exp=1798245400&sig=88a7d39a7134eed6a497a246c2b996f346e24adc0c907de66992a55c723065d3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mur1ala02pej.png" tvg-type="movie" group-title="Movies: Clásicos",Boogie Nights: Juegos de placer (1997) (1997)
-https://srregio.online/php/regioflix.php?play=1&id=mur1ala02pej&u=regio36&exp=1798214863&sig=03ac796bf5de84b0d1639f710c8202c42cb7ad81e0563801c9c1764a9b8f92e9
+https://srregio.online/php/regioflix.php?play=1&id=mur1ala02pej&u=regio36&exp=1798245400&sig=741ec793e813560614f07fa4bcca380d5b775aebe4c4de579314a4d0260c6168
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zvhiowgd1gtw.png" tvg-type="movie" group-title="Movies: Clásicos",Boyhood: Momentos de una vida (2014) (2014)
-https://srregio.online/php/regioflix.php?play=1&id=zvhiowgd1gtw&u=regio36&exp=1798214863&sig=5cb40ac2bce1f36ea95fdf3b53a9814e2cfa36003dd61b17255c6827ead7e11e
+https://srregio.online/php/regioflix.php?play=1&id=zvhiowgd1gtw&u=regio36&exp=1798245400&sig=cc0d030cd85dee5577599e62bc66a4acdde0c0b1123ddcb0b488f3b76cd53210
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1seq2ia2lo6r.png" tvg-type="movie" group-title="Movies: Clásicos",Brigada 49 (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=1seq2ia2lo6r&u=regio36&exp=1798214863&sig=fca36a180f5ce6506e8c1fcedd3bbcd54c53c1b00967d82208ccded901a1b718
+https://srregio.online/php/regioflix.php?play=1&id=1seq2ia2lo6r&u=regio36&exp=1798245400&sig=e97b2dee66c1a334fe5c960b79d4ad2657270963dbe9f8ccc968cdd1fc000e97
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q6s2ksveocrf.png" tvg-type="movie" group-title="Movies: Clásicos",Básico y letal (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=q6s2ksveocrf&u=regio36&exp=1798214863&sig=be55a5f69c0165f87e59fc9fef44dc089e9e6bc5e869294b8163692d8a3ff011
+https://srregio.online/php/regioflix.php?play=1&id=q6s2ksveocrf&u=regio36&exp=1798245400&sig=0a6e4aed9aede1d68b1ceb93f340c337d0c245a9ec4ea11af3bbeba299bd3978
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bjr91rtw58gy.png" tvg-type="movie" group-title="Movies: Clásicos",Café Society (2016) (2016)
-https://srregio.online/php/regioflix.php?play=1&id=bjr91rtw58gy&u=regio36&exp=1798214863&sig=174833025b05a02c16729a7ad6852164b5b3e87802e3a6a99b3e6c90622dad3a
+https://srregio.online/php/regioflix.php?play=1&id=bjr91rtw58gy&u=regio36&exp=1798245400&sig=079567d2074339bf760bcade3abb2ffcd75dbff2ae6efa6c48ba40e327e927c3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ivymjilh6gp1.png" tvg-type="movie" group-title="Movies: Clásicos",Cangrejos asesinos (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=ivymjilh6gp1&u=regio36&exp=1798214863&sig=16ca9c81252cb0fdc39c28ad9462e66b4cbf8047fdc1c6ad05f1ebbe30d407dc
+https://srregio.online/php/regioflix.php?play=1&id=ivymjilh6gp1&u=regio36&exp=1798245400&sig=e08d8b9b0378c08c79d7727254882c7f6cfe96b849d7218f6ed4e4ecbec0c28b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/utlnulhfjayx.png" tvg-type="movie" group-title="Movies: Clásicos",Carrera contra el tiempo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=utlnulhfjayx&u=regio36&exp=1798214863&sig=0376f5f23ae5db1da722bf1f64182a640396fb22ba92e502652c8100ea37c86c
+https://srregio.online/php/regioflix.php?play=1&id=utlnulhfjayx&u=regio36&exp=1798245400&sig=c85ab3eb71c9cd8157d537f0ae253beeb8b73028d9b1a10d475a88dd4f316060
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xhzjnklimyyv.png" tvg-type="movie" group-title="Movies: Clásicos",Cartas a Julieta (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=xhzjnklimyyv&u=regio36&exp=1798214863&sig=4dafd569a1e9bcfdb2c5634224d7869e9ebc346422adcbc2308df92c2d09080a
+https://srregio.online/php/regioflix.php?play=1&id=xhzjnklimyyv&u=regio36&exp=1798245400&sig=cd05e5d9609d40db0e5692fb9313bd428d2ff7e94eca7fc9b4eb02b28c4912b4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aj084s4145go.png" tvg-type="movie" group-title="Movies: Clásicos",Cartas de Van Gogh (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=aj084s4145go&u=regio36&exp=1798214863&sig=09ab7bed239122bf94e186a85b246de2a0c061fc82188bfc12888464b1c56e5e
+https://srregio.online/php/regioflix.php?play=1&id=aj084s4145go&u=regio36&exp=1798245400&sig=bf7c98e635e4f4613d19601c3a5598ea31eba49d0392cea576228f5c7c078b57
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hjymcrk2yn96.png" tvg-type="movie" group-title="Movies: Clásicos",Casablanca (1943) (1943)
-https://srregio.online/php/regioflix.php?play=1&id=hjymcrk2yn96&u=regio36&exp=1798214863&sig=877961b3a12ad1155bb88d68f251271eb1ca63caf297c60f273c146ced6ff8b5
+https://srregio.online/php/regioflix.php?play=1&id=hjymcrk2yn96&u=regio36&exp=1798245400&sig=45fe2f74f592244e62893a1514268c639cbb3815afadfb26a597730fd5263923
 #EXTINF:-1 tvg-logo="https://i.imgur.com/snbp116qwmhw.png" tvg-type="movie" group-title="Movies: Clásicos",Clayface (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=snbp116qwmhw&u=regio36&exp=1798214863&sig=c218babb25557ac395704f349b742d7ffa32104d101271b7f65359c358dc491a
+https://srregio.online/php/regioflix.php?play=1&id=snbp116qwmhw&u=regio36&exp=1798245400&sig=5dd068a95185af2f3a1e30af7c7bb42d0fc920fb21d78192f233e87d59fa5459
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ab3v9zwpzno4.png" tvg-type="movie" group-title="Movies: Clásicos",Codigos de Guerra (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=ab3v9zwpzno4&u=regio36&exp=1798214863&sig=4d562eeb8773d359f0d975ef9e4d921402a9c1f2fe38aa2a465534385a2de9ca
+https://srregio.online/php/regioflix.php?play=1&id=ab3v9zwpzno4&u=regio36&exp=1798245400&sig=0e5782c0ebd50fb7326d3cb5e2901bf08593d0e46925dba77a0e3bfdfe387ac6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jezyv4nybrdy.png" tvg-type="movie" group-title="Movies: Clásicos",Cold Spring (2013) (2013)
-https://srregio.online/php/regioflix.php?play=1&id=jezyv4nybrdy&u=regio36&exp=1798214863&sig=19139ea21416ba2ee32020c4b5f820185836f689f61e2e72626f3c2f5550c730
+https://srregio.online/php/regioflix.php?play=1&id=jezyv4nybrdy&u=regio36&exp=1798245400&sig=9bfc8a45f128685b13b0b608bcd53ea9f5c7fd88d7e410187d6b2c348335d9d4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5xq92ft47k2c.png" tvg-type="movie" group-title="Movies: Clásicos",Colisión (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=5xq92ft47k2c&u=regio36&exp=1798214863&sig=342f7c8d50365af2b75568862152b71ea4581c729ff6a0193e4ee5877a662bdc
+https://srregio.online/php/regioflix.php?play=1&id=5xq92ft47k2c&u=regio36&exp=1798245400&sig=37df23c512b84b873eada0ebf38d2bb2c3e83875539d8cc4ab2386717a8630aa
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lk3iq4dnmd4t.png" tvg-type="movie" group-title="Movies: Clásicos",Como Perros y Gatos (2001) (2001)
-https://srregio.online/php/regioflix.php?play=1&id=lk3iq4dnmd4t&u=regio36&exp=1798214863&sig=5a9fd138dcad5df246a18499dd14d87ec5759e86d3d5cfeb1a6d28f5741c8255
+https://srregio.online/php/regioflix.php?play=1&id=lk3iq4dnmd4t&u=regio36&exp=1798245400&sig=32f08d9f2545d3ebb3720cce73c5be181e431bce47ef792641cf05d0b6c1df22
 #EXTINF:-1 tvg-logo="https://i.imgur.com/04e9ytmhmahp.png" tvg-type="movie" group-title="Movies: Clásicos",Como proteger a una estrella (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=04e9ytmhmahp&u=regio36&exp=1798214863&sig=97a7d1ebcde3ab0b2f7d6de40169be57dd1352946aaa0d8b17e8b95ce6878dac
+https://srregio.online/php/regioflix.php?play=1&id=04e9ytmhmahp&u=regio36&exp=1798245400&sig=de68620e3744e0ff75f021e99f5b432c60e2c5034929241af02918446d24d76f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tpexwgu4j91z.png" tvg-type="movie" group-title="Movies: Clásicos",Conexión Macabra (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=tpexwgu4j91z&u=regio36&exp=1798214863&sig=ae175004064dab6837bc2c82ead66ca70680d458d6eaafe540ca81eb25f687fb
+https://srregio.online/php/regioflix.php?play=1&id=tpexwgu4j91z&u=regio36&exp=1798245400&sig=cc5e4b1ae13966fc602c2bd699cb062d345df0268551fdd2223321a989746e42
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hlpyw656ut12.png" tvg-type="movie" group-title="Movies: Clásicos",Contra el huracán (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=hlpyw656ut12&u=regio36&exp=1798214863&sig=06c3aec128ca739f8abf701f2c3c8af030d2da574dd03aa8c0ea698f48413b08
+https://srregio.online/php/regioflix.php?play=1&id=hlpyw656ut12&u=regio36&exp=1798245400&sig=84eb2fbabdcf27c47bc20a820f2624278aed00955cb1581cc98f7624a0603496
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgfcni5t815k.png" tvg-type="movie" group-title="Movies: Clásicos",Contrabando (2012) (2012)
-https://srregio.online/php/regioflix.php?play=1&id=dgfcni5t815k&u=regio36&exp=1798214863&sig=068fdd7100bf8c5e3ec59ce36b7f7d8376e082317041f7612cd09205d551f471
+https://srregio.online/php/regioflix.php?play=1&id=dgfcni5t815k&u=regio36&exp=1798245400&sig=9cdcea0260fe3c6b3e885e1ff5e6b4425ffbae2483606556fa94bce5ba570769
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9t25lkgby8zy.png" tvg-type="movie" group-title="Movies: Clásicos",Corazón marchito (2007) (2007)
-https://srregio.online/php/regioflix.php?play=1&id=9t25lkgby8zy&u=regio36&exp=1798214863&sig=1e7c76ee876d90dac40628ff047debb4b0949493b8d7c83eeb0ed5487350933c
+https://srregio.online/php/regioflix.php?play=1&id=9t25lkgby8zy&u=regio36&exp=1798245400&sig=4f72615d2623bae191f9130daf4ba8a12835ad12bac9c86490e4430e7a615c26
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kiwoc3psvncf.png" tvg-type="movie" group-title="Movies: Clásicos",Corgi: Un perro real (2019) (2019)
-https://srregio.online/php/regioflix.php?play=1&id=kiwoc3psvncf&u=regio36&exp=1798214863&sig=a07eedefeee818dea7257ea02d1516437a8217bf61b5711db64d131ca6fe4f39
+https://srregio.online/php/regioflix.php?play=1&id=kiwoc3psvncf&u=regio36&exp=1798245400&sig=01bce76005da16f80439bd4307ce7db6b864112dadb9cb9bbfecb4b539117bec
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g1qusk1nbga0.png" tvg-type="movie" group-title="Movies: Clásicos",Coyote vs. Acme (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=g1qusk1nbga0&u=regio36&exp=1798214863&sig=955c80e401ccac6685e14aca1972d0a3c82d1e2f17e8a836ad56a2afa9d24d22
+https://srregio.online/php/regioflix.php?play=1&id=g1qusk1nbga0&u=regio36&exp=1798245400&sig=44eddb75833303db0146873677c5c43a5dbf58c397ba64fd6102aa752dd0e2b3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ick69urfyv9q.png" tvg-type="movie" group-title="Movies: Clásicos",Criatura Infernal (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=ick69urfyv9q&u=regio36&exp=1798214863&sig=5f0c0c3b99a8696afda6b2f20f0a875462b6507efe579797996b46911fec1c58
+https://srregio.online/php/regioflix.php?play=1&id=ick69urfyv9q&u=regio36&exp=1798245400&sig=c42439e7c9b68f5d790f56b4bfa35a742348a95ed697b2316d3e54808a4d1d6b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/svi8tbfm4vsr.png" tvg-type="movie" group-title="Movies: Clásicos",Cuarentena 2: Terminal (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=svi8tbfm4vsr&u=regio36&exp=1798214863&sig=01feb792714b73101f29103fe88e9d83a00ea6f73d7c73f93615d3393f334212
+https://srregio.online/php/regioflix.php?play=1&id=svi8tbfm4vsr&u=regio36&exp=1798245400&sig=fa56e08bd3e78abd5e8c319d63b2310ad39b5897fcdce434f1848446ceca117f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/txuul1g5iycj.png" tvg-type="movie" group-title="Movies: Clásicos",Cámara Policial (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=txuul1g5iycj&u=regio36&exp=1798214863&sig=ee0d15222173ad045b156909ac560bd55c8177616abe2b5020df7f73dcf3f2e1
+https://srregio.online/php/regioflix.php?play=1&id=txuul1g5iycj&u=regio36&exp=1798245400&sig=17cff086210eb08200b49327bd4ccbc4ea6b6720ebdf60a5fd8ca43961576ca5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ivhpnufacr2j.png" tvg-type="movie" group-title="Movies: Clásicos",Código Alfa (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=ivhpnufacr2j&u=regio36&exp=1798214863&sig=d8f59074dcf2e6e126c0c50893fc55e5615ca573e77dd7bca3a77e37a8452ea7
+https://srregio.online/php/regioflix.php?play=1&id=ivhpnufacr2j&u=regio36&exp=1798245400&sig=505594a3a41632374a629fad6745b9304d8405a724548594fc798abe8288c962
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c29z4u39qpwg.png" tvg-type="movie" group-title="Movies: Clásicos",Cómo robar un banco (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=c29z4u39qpwg&u=regio36&exp=1798214863&sig=9656c338a9c5d745208cd222b3292068d278fecf2a867a3feb46a4b06c199bda
+https://srregio.online/php/regioflix.php?play=1&id=c29z4u39qpwg&u=regio36&exp=1798245400&sig=46ad9603b38db53af00f030256d018e56317cd70860864578eeecf099aedcd0e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0u9cag7g8ixd.png" tvg-type="movie" group-title="Movies: Clásicos",Desastre en el ártico (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=0u9cag7g8ixd&u=regio36&exp=1798214863&sig=23322c8f1d452299e0054beab7a9135e88be2e3ef74838357c19d1a6a18088ef
+https://srregio.online/php/regioflix.php?play=1&id=0u9cag7g8ixd&u=regio36&exp=1798245400&sig=7bc7f41ef4f24c0a1aa2869fe14e42ab0eefbc2cdb5c6e19f4f3e29804354471
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pckcs6z0t37g.png" tvg-type="movie" group-title="Movies: Clásicos",Desconocido (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=pckcs6z0t37g&u=regio36&exp=1798214863&sig=29aecec08b1fe0c5f23d8f1e744231651b283340486ca8cba5de9f4521165426
+https://srregio.online/php/regioflix.php?play=1&id=pckcs6z0t37g&u=regio36&exp=1798245400&sig=d99acae583b52e55e88b4851065d96af4a8571371ea3a9cfb72097163005447d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/49p7fqhs1r3m.png" tvg-type="movie" group-title="Movies: Clásicos",Despertando a la Navidad (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=49p7fqhs1r3m&u=regio36&exp=1798214863&sig=17f49b76a007743d21bbc445546df016c545c8790497976f4049e73e602dfa12
+https://srregio.online/php/regioflix.php?play=1&id=49p7fqhs1r3m&u=regio36&exp=1798245400&sig=2c4eadf7645e86ad1ebbe47eef0464b2763012125ce4d849e9cf8a81335afc17
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h8oo1d41ppv0.png" tvg-type="movie" group-title="Movies: Clásicos",Detras De Las Paredes (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=h8oo1d41ppv0&u=regio36&exp=1798214863&sig=e25c01c28a0ebe4e7f4ddb92c17807616ebbe5f0d92ba0730a98d68d26ce6c1d
+https://srregio.online/php/regioflix.php?play=1&id=h8oo1d41ppv0&u=regio36&exp=1798245400&sig=2ef2480dc051cb143d82741622388c113101a85250620a6d8067e6a34569b7b2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7tc72odpse63.png" tvg-type="movie" group-title="Movies: Clásicos",Deuda de sangre (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=7tc72odpse63&u=regio36&exp=1798214863&sig=78cc49a432fe892b54c522ea1d605012a29715d06084fef4d03aec11093f1fc3
+https://srregio.online/php/regioflix.php?play=1&id=7tc72odpse63&u=regio36&exp=1798245400&sig=2e937b9f7eaca1325927ad7350efe814886c7a4ee0480de9ed3d04f87d109c0d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/swyo5j00kx37.png" tvg-type="movie" group-title="Movies: Clásicos",Dicen por ahí... (2005) (2005)
-https://srregio.online/php/regioflix.php?play=1&id=swyo5j00kx37&u=regio36&exp=1798214863&sig=0a0786d113469a06c119931ef746e16a0677b01c19fad78cdbef5d2896811eba
+https://srregio.online/php/regioflix.php?play=1&id=swyo5j00kx37&u=regio36&exp=1798245400&sig=1426eb81c5ebf1f3629123f117dc79d95be90ae6ab47c8e9c8cbebfabefd78e9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xbx4tpwxmwet.png" tvg-type="movie" group-title="Movies: Clásicos",Dientes de leche (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=xbx4tpwxmwet&u=regio36&exp=1798214863&sig=6dd7a2f4aaf2ccff4478d4b322d5796d7d5a0dc65606691a4b2299d01e443e63
+https://srregio.online/php/regioflix.php?play=1&id=xbx4tpwxmwet&u=regio36&exp=1798245400&sig=ae5c9dfc849e3743483198436b55bd0e32a90f6ccd1f810e6a228b80c4e37789
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7cdcvv3qabmk.png" tvg-type="movie" group-title="Movies: Clásicos",Dieta aterradora (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=7cdcvv3qabmk&u=regio36&exp=1798214863&sig=b14dd650cbec14b23f21d07cd0458549e4bcff465a58a24f52bb81d3e9a9bf83
+https://srregio.online/php/regioflix.php?play=1&id=7cdcvv3qabmk&u=regio36&exp=1798245400&sig=bdea5b83417665d57f8ae21fcddb1ddd645b927f738e3000d627f0cbb78f773a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c7d7ygaki6nc.png" tvg-type="movie" group-title="Movies: Clásicos",Donde las águilas se atreven (1968) (1968)
-https://srregio.online/php/regioflix.php?play=1&id=c7d7ygaki6nc&u=regio36&exp=1798214863&sig=b64b9c5612b1f4ac29b302740ca10fbce7f19314dc4421f5aff20d25aa24278a
+https://srregio.online/php/regioflix.php?play=1&id=c7d7ygaki6nc&u=regio36&exp=1798245400&sig=040c1e1ac6cd54b17562ceebd920a3f047affdc0833c202f8287b997c65be5e1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bvpnpttj1wsp.png" tvg-type="movie" group-title="Movies: Clásicos",Dos hombres y un destino (1969) (1969)
-https://srregio.online/php/regioflix.php?play=1&id=bvpnpttj1wsp&u=regio36&exp=1798214863&sig=d09dedc221ccc3724501743027128c940fd668e956cee734266950549907b655
+https://srregio.online/php/regioflix.php?play=1&id=bvpnpttj1wsp&u=regio36&exp=1798245400&sig=b3f5eea47eaeef5328375e361d82ddac0819bf4e40bff91920ad0c4ce749ac8e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/edurwyqpw56z.png" tvg-type="movie" group-title="Movies: Clásicos",Dragón Rojo (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=edurwyqpw56z&u=regio36&exp=1798214863&sig=38b87c98ca36a43123802286bb2d3fcb1c7e4ae2a4c9a6b55c89ca476ac89166
+https://srregio.online/php/regioflix.php?play=1&id=edurwyqpw56z&u=regio36&exp=1798245400&sig=06a4d85698d7a0bf98527410dd0ec29e3960633d7c1a874d80474d530e463939
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9dqys4bxi21j.png" tvg-type="movie" group-title="Movies: Clásicos",Dulce Destino (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=9dqys4bxi21j&u=regio36&exp=1798214863&sig=f031e6794be7c3e08520e55cda0677151ef6b114c08cc729c3efabc0172809eb
+https://srregio.online/php/regioflix.php?play=1&id=9dqys4bxi21j&u=regio36&exp=1798245400&sig=adcce2049e89662423e623e9990fa2d05754c9ae5b2896b91078acd2aa9a5f3c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6icbjor1ksc0.png" tvg-type="movie" group-title="Movies: Clásicos",Efecto paradoja (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=6icbjor1ksc0&u=regio36&exp=1798214863&sig=16f51cd914a5703a12cbaccf065f8b43b18ed962fb6d6bc8fbd0acea8a222433
+https://srregio.online/php/regioflix.php?play=1&id=6icbjor1ksc0&u=regio36&exp=1798245400&sig=26805d79f21f49920b3b491f2dc00532b0161779dea7818507ef47a69d39e8b2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j3mq9s2xugxe.png" tvg-type="movie" group-title="Movies: Clásicos",El amor de tu vida (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=j3mq9s2xugxe&u=regio36&exp=1798214863&sig=1c2c6a73ad4d30653dcfce645f6065e99efa34a0bc580714437d66dcd7a1d4ec
+https://srregio.online/php/regioflix.php?play=1&id=j3mq9s2xugxe&u=regio36&exp=1798245400&sig=355f70bba97e8b7664b69fd455d4061c16bedf84e90d9cb93b2f259f524fff37
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jhak8uss5fb0.png" tvg-type="movie" group-title="Movies: Clásicos",El barrendero (1982) (1982)
-https://srregio.online/php/regioflix.php?play=1&id=jhak8uss5fb0&u=regio36&exp=1798214863&sig=f0d42bd2391afb5cb98ce50e0c8fcbee310264f7cf91cf771a2eac0e6cb9fb49
+https://srregio.online/php/regioflix.php?play=1&id=jhak8uss5fb0&u=regio36&exp=1798245400&sig=57b59f885344f7b5f5372849cc4643265574847f5155ddafc976dec81eee1877
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wvzp71pupgz4.png" tvg-type="movie" group-title="Movies: Clásicos",El bombero atómico (1952) (1952)
-https://srregio.online/php/regioflix.php?play=1&id=wvzp71pupgz4&u=regio36&exp=1798214863&sig=e27b0414c958cf5dfc5e3de57619d2f03e93801d1528e261646eec5f63fe3dde
+https://srregio.online/php/regioflix.php?play=1&id=wvzp71pupgz4&u=regio36&exp=1798245400&sig=b46630b33739831e4dfdcce606f83dc8c26f118738e2536196262340eaa664c9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/plgfea3weog3.png" tvg-type="movie" group-title="Movies: Clásicos",El brujo y la serpiente blanca (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=plgfea3weog3&u=regio36&exp=1798214863&sig=a0160eb8a8db5e6dd415bb4cce233ef0fd8ecbbfc65863bf8786a6463334e1ca
+https://srregio.online/php/regioflix.php?play=1&id=plgfea3weog3&u=regio36&exp=1798245400&sig=8c44115f6ffcb3c4046b04103ed17ad41f8bc3ff6095c1de197385428b4942b9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rtlkpmv1tqr1.png" tvg-type="movie" group-title="Movies: Clásicos",El camino del pequeño guerrero (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=rtlkpmv1tqr1&u=regio36&exp=1798214863&sig=bdd325ddc4fb5322c2565aeaff1494ee5d10ef3ef78bb2f85278c1f20ffa5bef
+https://srregio.online/php/regioflix.php?play=1&id=rtlkpmv1tqr1&u=regio36&exp=1798245400&sig=0857abec7d18ef3b3f5477f2baa2a3f051f2ca5c415269dc0f64b4cf0a1f0096
 #EXTINF:-1 tvg-logo="https://i.imgur.com/birb8hl46uum.png" tvg-type="movie" group-title="Movies: Clásicos",El cazador de espiritus (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=birb8hl46uum&u=regio36&exp=1798214863&sig=77ed2c3adf95577272dd980986eaf7cdb7ef5ff1e78f548889f5e44714a3fc12
+https://srregio.online/php/regioflix.php?play=1&id=birb8hl46uum&u=regio36&exp=1798245400&sig=1c990f131c595bb8e0fd3325405df7c848ce4c93b23d83f530ecd6698b501a2e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fuksj66k8w53.png" tvg-type="movie" group-title="Movies: Clásicos",El Circo (1943) (1943)
-https://srregio.online/php/regioflix.php?play=1&id=fuksj66k8w53&u=regio36&exp=1798214863&sig=c792a7664e23441012514f369d95889a69cfb61d98e50ae2b21384778e8c3ddc
+https://srregio.online/php/regioflix.php?play=1&id=fuksj66k8w53&u=regio36&exp=1798245400&sig=2097fa9ab0c28bb85c24aeea8353eddefe55c1834f9c1bdb3fd08f72ae78377d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/x2bke0bfinog.png" tvg-type="movie" group-title="Movies: Clásicos",El Club del Pie Izquierdo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=x2bke0bfinog&u=regio36&exp=1798214863&sig=af8d8d66815dbd5c8757a23ef92a44de7c6cf9029897fad6902a42f26902eb8f
+https://srregio.online/php/regioflix.php?play=1&id=x2bke0bfinog&u=regio36&exp=1798245400&sig=f38113da0fc42f3faf78e8e77e3a7c4fad69507df6b957b8fddef3d5668c650e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1yw8z6t2l5zo.png" tvg-type="movie" group-title="Movies: Clásicos",El corazón de la bestia (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=1yw8z6t2l5zo&u=regio36&exp=1798214863&sig=b0682bb504947ae0fc84ed14c4dd1d4160a146337b2bf0421383d5fec4e96b47
+https://srregio.online/php/regioflix.php?play=1&id=1yw8z6t2l5zo&u=regio36&exp=1798245400&sig=8f29bbd14bf655c111503ed5082f9700bf5c323aff7ae176fdb6981ec7107737
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s2ahln8b0ia9.png" tvg-type="movie" group-title="Movies: Clásicos",El deseo de Navidad de Ángela (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=s2ahln8b0ia9&u=regio36&exp=1798214863&sig=417bc12e472aa03f4e92340662a24eb5345fe572af898dc56447006c9fed3fcf
+https://srregio.online/php/regioflix.php?play=1&id=s2ahln8b0ia9&u=regio36&exp=1798245400&sig=e7d93ccb79221ca6914aad94707681db70001875677bd6940b57b5f644546ba1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a00dg53pkikn.png" tvg-type="movie" group-title="Movies: Clásicos",El diablo metió la mano (1999) (1999)
-https://srregio.online/php/regioflix.php?play=1&id=a00dg53pkikn&u=regio36&exp=1798214863&sig=7facfaab3fa7f65afe28829e66679f6e6e3d7b14b13f7791238d64b7a58e6d79
+https://srregio.online/php/regioflix.php?play=1&id=a00dg53pkikn&u=regio36&exp=1798245400&sig=324ee2f2833ab0c78dac129a8e86d7ee64961d9c4118144e65813c909d169e32
 #EXTINF:-1 tvg-logo="https://i.imgur.com/httdsz53kwjx.png" tvg-type="movie" group-title="Movies: Clásicos",El diario de greg: La escapada de Navidad (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=httdsz53kwjx&u=regio36&exp=1798214863&sig=a3ce4ac516fbe360c5814d32fad7ce7919188ab8ebdfabdc02a0f38e0c7337cf
+https://srregio.online/php/regioflix.php?play=1&id=httdsz53kwjx&u=regio36&exp=1798245400&sig=18cae70ad73afeff8e5247c022410830489e61d9c807b95ebb4d6d7e19ef9bee
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5c4npuy8ji4g.png" tvg-type="movie" group-title="Movies: Clásicos",El Dictador (2012) (2012)
-https://srregio.online/php/regioflix.php?play=1&id=5c4npuy8ji4g&u=regio36&exp=1798214863&sig=8e99cf600aac24fd94a4e83c9166dc55bd79bedf3438c82644f533f3c0d51f47
+https://srregio.online/php/regioflix.php?play=1&id=5c4npuy8ji4g&u=regio36&exp=1798245400&sig=5b70af7d58b05aad95e9ff956846feb9af57b6e89f7e179572bbb9f5f8611151
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxwqaobsh56o.png" tvg-type="movie" group-title="Movies: Clásicos",El escondite maldito (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=oxwqaobsh56o&u=regio36&exp=1798214863&sig=4b58312dbbf75cc793e021bf0546552023f4ae1bc04049482fe2223907042b20
+https://srregio.online/php/regioflix.php?play=1&id=oxwqaobsh56o&u=regio36&exp=1798245400&sig=c8687f1e26da512e73fc643549f70e1ea9a4c9af2baa09a50335b7a7b95c7820
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0u9ksrnsofc3.png" tvg-type="movie" group-title="Movies: Clásicos",El Especialista (1994) (1994)
-https://srregio.online/php/regioflix.php?play=1&id=0u9ksrnsofc3&u=regio36&exp=1798214863&sig=0cf8ee57698711c212cb564aac60108f7237d4b68edda9cbadfb3c3f87cf6f01
+https://srregio.online/php/regioflix.php?play=1&id=0u9ksrnsofc3&u=regio36&exp=1798245400&sig=2e9d9a5fd24bd31412db29492f1922f0a95479e50a4b70483b899b4806ba7cf0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cjssml6gad7s.png" tvg-type="movie" group-title="Movies: Clásicos",El Experimento (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=cjssml6gad7s&u=regio36&exp=1798214863&sig=523f35d862443b44d47cd08901dd11b6a1982d73693f8e33eb53d7d3c102647e
+https://srregio.online/php/regioflix.php?play=1&id=cjssml6gad7s&u=regio36&exp=1798245400&sig=5cc8d2bbeb91e20c6b53eb33baae59615041fa9da7167686ea53c4448e34e4f5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/075rcasii8n7.png" tvg-type="movie" group-title="Movies: Clásicos",El Extra (1962) (1962)
-https://srregio.online/php/regioflix.php?play=1&id=075rcasii8n7&u=regio36&exp=1798214863&sig=50253c25cd2c5b418b5c3f93b1eb0df437f065d9a791b77235530a9f20eaa804
+https://srregio.online/php/regioflix.php?play=1&id=075rcasii8n7&u=regio36&exp=1798245400&sig=f047330c382081adbcd936d2aec752f3a52acd3119997f77e1cb98c72cfbcd31
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8m5djtdb04t1.png" tvg-type="movie" group-title="Movies: Clásicos",El final de la Calle Oak (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=8m5djtdb04t1&u=regio36&exp=1798214863&sig=dc816f7117b88ae4ac29e56dd45c3094dc5ea3206accba67c7b2475fc3422eff
+https://srregio.online/php/regioflix.php?play=1&id=8m5djtdb04t1&u=regio36&exp=1798245400&sig=39281d162d86af631c3ee53d38fe6cc3264f177ca0424366eb9efba93648049c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hrnv8owt7fdr.png" tvg-type="movie" group-title="Movies: Clásicos",El fondo del mar (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=hrnv8owt7fdr&u=regio36&exp=1798214863&sig=cc15e20ffc37deeb123763d8287f3037fe0b656d5fb2bfe13a1c88749de4f28a
+https://srregio.online/php/regioflix.php?play=1&id=hrnv8owt7fdr&u=regio36&exp=1798245400&sig=30764ebb24422eb2614e899b8f9a747cf0e9d88bb16c5c5b369f1a63108a26c4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/73ogbcbcciw3.png" tvg-type="movie" group-title="Movies: Clásicos",El frío que quema (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=73ogbcbcciw3&u=regio36&exp=1798214863&sig=4c9917c3f9a3fbf745d0cf661ef6644b661a9c1f7493b025532d0a753aa75933
+https://srregio.online/php/regioflix.php?play=1&id=73ogbcbcciw3&u=regio36&exp=1798245400&sig=b21f548a613d83422587998b94a80b0d67862d03b00335007543b27e2891681f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bs4hkfssy6m8.png" tvg-type="movie" group-title="Movies: Clásicos",El fugitivo (1993) (1993)
-https://srregio.online/php/regioflix.php?play=1&id=bs4hkfssy6m8&u=regio36&exp=1798214863&sig=095d0018c1c8ef402c8800c6bb3e41eeb9a7c387e44451b46301580a867af193
+https://srregio.online/php/regioflix.php?play=1&id=bs4hkfssy6m8&u=regio36&exp=1798245400&sig=313a4b5a260086e7e48edc98c17164137a0266ed2b7b41e2490203fa7496299d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vd0l2aoxap4t.png" tvg-type="movie" group-title="Movies: Clásicos",El grupo (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=vd0l2aoxap4t&u=regio36&exp=1798214863&sig=05e2cbd26f8e480654fe139a297d23da5ef45b927af8c5f422d267a5ebfd1f0a
+https://srregio.online/php/regioflix.php?play=1&id=vd0l2aoxap4t&u=regio36&exp=1798245400&sig=c82986b3ca82296ca6dd3e98be919b57a8ca9355b66b671f929f43c28becdd93
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mldnr51jg3go.png" tvg-type="movie" group-title="Movies: Clásicos",El hermano de Santa (2007) (2007)
-https://srregio.online/php/regioflix.php?play=1&id=mldnr51jg3go&u=regio36&exp=1798214863&sig=6e15614aa6bb3b1aa9b1d4a85f6c0df84dc3a0aa4acadf178ae19830d1916599
+https://srregio.online/php/regioflix.php?play=1&id=mldnr51jg3go&u=regio36&exp=1798245400&sig=72263005ab8df6f939dd3b9f1eb3e1169d4f005e24560a359ae813331f2f3a13
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t43yxgtce1ah.png" tvg-type="movie" group-title="Movies: Clásicos",El hombre que desafió al rey (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=t43yxgtce1ah&u=regio36&exp=1798214863&sig=ceea48995749ab56a0ebc1b9588af7aac15ee93cc3ffc4262523563865308bc0
+https://srregio.online/php/regioflix.php?play=1&id=t43yxgtce1ah&u=regio36&exp=1798245400&sig=ffe2bfbc578739501d5bd5c3a9f22bc1d71dc052e83423dd1eb518df1cc76b9f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1wlapfwxgj9g.png" tvg-type="movie" group-title="Movies: Clásicos",El Hombre Que Sabía Demasiado (1956) (1956)
-https://srregio.online/php/regioflix.php?play=1&id=1wlapfwxgj9g&u=regio36&exp=1798214863&sig=529bb8ab4cadcd74abeb9cd1a274b2a0ee3d33297bec80bb25db42b6484e11a8
+https://srregio.online/php/regioflix.php?play=1&id=1wlapfwxgj9g&u=regio36&exp=1798245400&sig=c09fb7a25277d1cf348458a58fa28548f8351a2d5f50b2ce2da548220dd84f32
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dcz55niikgew.png" tvg-type="movie" group-title="Movies: Clásicos",El implacable (2000) (2000)
-https://srregio.online/php/regioflix.php?play=1&id=dcz55niikgew&u=regio36&exp=1798214863&sig=0f5c57f66d777d620fadb6d3847ccd039481bbaeaaf2012ccee2930ccca52654
+https://srregio.online/php/regioflix.php?play=1&id=dcz55niikgew&u=regio36&exp=1798245400&sig=765ed66be01111aac63381a758c03580914de0bdb081eb88c83844221f38f201
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t3drd160zbar.png" tvg-type="movie" group-title="Movies: Clásicos",El Intercambio Navideño (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=t3drd160zbar&u=regio36&exp=1798214863&sig=e950ee6544f4926bdbccb4963b1d7ede2a98eb18b3addcf6ab557844d0751768
+https://srregio.online/php/regioflix.php?play=1&id=t3drd160zbar&u=regio36&exp=1798245400&sig=3d603872bb1c330d2f6c4996bf8fd02155d1b13db0bbca5a8bf38730411f7135
 #EXTINF:-1 tvg-logo="https://i.imgur.com/njv5zg2spxo5.png" tvg-type="movie" group-title="Movies: Clásicos",El ladrón de orquídeas (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=njv5zg2spxo5&u=regio36&exp=1798214863&sig=6e8eb4251a6b529ea2bb91aaed598043adc461ee6ea74058e8f28c308f363e42
+https://srregio.online/php/regioflix.php?play=1&id=njv5zg2spxo5&u=regio36&exp=1798245400&sig=d4dd8ff9f61a62963d4625b73d3ac1c91f1ba7cd7b094315b5f611cc9e4924f2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sh9hqudh6s0f.png" tvg-type="movie" group-title="Movies: Clásicos",El Mago (1949) (1949)
-https://srregio.online/php/regioflix.php?play=1&id=sh9hqudh6s0f&u=regio36&exp=1798214863&sig=b378e01c284d117aa32ecb27027ece222ff84cd4d228acd233c0970cd6f9a804
+https://srregio.online/php/regioflix.php?play=1&id=sh9hqudh6s0f&u=regio36&exp=1798245400&sig=2732f4434e52c4df983ce2f1c7e2fe86df189a30ac92f3a9bb78a8c7783a9618
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s48pjotrya4x.png" tvg-type="movie" group-title="Movies: Clásicos",El ministro y yo (1976) (1976)
-https://srregio.online/php/regioflix.php?play=1&id=s48pjotrya4x&u=regio36&exp=1798214863&sig=b3e5e1b419130fdbdd065d2f792ffcb3fbc83d7cba519b69432f0c7db73a497c
+https://srregio.online/php/regioflix.php?play=1&id=s48pjotrya4x&u=regio36&exp=1798245400&sig=799b6e6a267344ddeb753b4f39761cb5e01918e6f6fad0bdab7170ab18bddeea
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3vhdt6gk34b6.png" tvg-type="movie" group-title="Movies: Clásicos",El niño (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=3vhdt6gk34b6&u=regio36&exp=1798214863&sig=39e8fb0f9bf4d857cc5f3f620440ee96a3523d095e72082fc3a7a7aab519f202
+https://srregio.online/php/regioflix.php?play=1&id=3vhdt6gk34b6&u=regio36&exp=1798245400&sig=d41b00af64103592b205411c7777fbea683314b964af7a441dbaf470867a2f02
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wn4zbig91yxy.png" tvg-type="movie" group-title="Movies: Clásicos",El Ojo y El Muro (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=wn4zbig91yxy&u=regio36&exp=1798214863&sig=02c42ce3cc18ccd2d25e595dce7cbf2e19e98628b971c1751de13c189b192b4f
+https://srregio.online/php/regioflix.php?play=1&id=wn4zbig91yxy&u=regio36&exp=1798245400&sig=a52f5f6aacf700f345090a66de9c1792c6ad724796e69dd6d70e79eee8b42482
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3zpjob3iu75g.png" tvg-type="movie" group-title="Movies: Clásicos",El padrecito (1964) (1964)
-https://srregio.online/php/regioflix.php?play=1&id=3zpjob3iu75g&u=regio36&exp=1798214863&sig=af055911affdad758b36d7ddb1bf072647e72f90737413b0d3377bd629031592
+https://srregio.online/php/regioflix.php?play=1&id=3zpjob3iu75g&u=regio36&exp=1798245400&sig=a16284d12d1c5b9dfe8dc1841674b1debfb3091b05a5fc448e1b9ebcf2c44f42
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q0q6hgnxr13q.png" tvg-type="movie" group-title="Movies: Clásicos",El Patrullero 777 (1978) (1978)
-https://srregio.online/php/regioflix.php?play=1&id=q0q6hgnxr13q&u=regio36&exp=1798214863&sig=1f5ce55d9a8ded2b98a93d0652215eb438d5b80b97773cffdba885e1a68910c3
+https://srregio.online/php/regioflix.php?play=1&id=q0q6hgnxr13q&u=regio36&exp=1798245400&sig=d8a2dd8c5014acae68cd3da5984cb9f46c8f0c05c08c481b83da99e47bc89877
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ezm46w74rtva.png" tvg-type="movie" group-title="Movies: Clásicos",El poder de la red (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ezm46w74rtva&u=regio36&exp=1798214863&sig=b8a31a55bdea19d32e5365f819b8437241da85a45d0eec344fc31117a087f221
+https://srregio.online/php/regioflix.php?play=1&id=ezm46w74rtva&u=regio36&exp=1798245400&sig=fa2653e2b7cfe6bf9bd2f7be9632b66843cd69c1ecf89ceb9a546072359ab97f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hz1ksxpzedl6.png" tvg-type="movie" group-title="Movies: Clásicos",El poder del talismán (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=hz1ksxpzedl6&u=regio36&exp=1798214863&sig=e9fe9d072b184cdf70a1cdf512cea2e14ab19b8c831db85878f8630a435fdda4
+https://srregio.online/php/regioflix.php?play=1&id=hz1ksxpzedl6&u=regio36&exp=1798245400&sig=6bd6407e69f92c5e26f405287a85da00b813c85462a510dec4fb587f04d75251
 #EXTINF:-1 tvg-logo="https://i.imgur.com/33ghotwxd5j6.png" tvg-type="movie" group-title="Movies: Clásicos",El precio de una vida (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=33ghotwxd5j6&u=regio36&exp=1798214863&sig=ac76c85aa9c4f2b0d16ac76c0c576775e024021ba93053d03cfe40ceac04d831
+https://srregio.online/php/regioflix.php?play=1&id=33ghotwxd5j6&u=regio36&exp=1798245400&sig=f1978a458e2ba45ed984f5680c44cf13610bc688452aebee755ffac245986a22
 #EXTINF:-1 tvg-logo="https://i.imgur.com/shw6fdbtjcqs.png" tvg-type="movie" group-title="Movies: Clásicos",El Profe (1971) (1971)
-https://srregio.online/php/regioflix.php?play=1&id=shw6fdbtjcqs&u=regio36&exp=1798214863&sig=acc667542b0e20d9827ceee4d4ace034ac48611ec83ddb86030039b348b8f6f2
+https://srregio.online/php/regioflix.php?play=1&id=shw6fdbtjcqs&u=regio36&exp=1798245400&sig=e0be32acbab85892a21cab7d4f5ccc0f0d031e7d3901ea218f5f8c70d126fb7a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dvqswshv9sqp.png" tvg-type="movie" group-title="Movies: Clásicos",El Proyecto Colibrí (2019) (2019)
-https://srregio.online/php/regioflix.php?play=1&id=dvqswshv9sqp&u=regio36&exp=1798214863&sig=d5f0bb9ee5dfa5b6e61ec23755e485285875a6066b0756021b5c4c696ff3ee7e
+https://srregio.online/php/regioflix.php?play=1&id=dvqswshv9sqp&u=regio36&exp=1798245400&sig=4c7cf24d9ba62ad0b5f1cacef9962b107c22a2da8187615faf6e69e135d7a4a4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/omqgpwfxuzo9.png" tvg-type="movie" group-title="Movies: Clásicos",El Regreso de Whooper (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=omqgpwfxuzo9&u=regio36&exp=1798214863&sig=a12002cb0c1930691bfbbf25fbc7162360de88b8ad3542c3cda551126664a495
+https://srregio.online/php/regioflix.php?play=1&id=omqgpwfxuzo9&u=regio36&exp=1798245400&sig=b7fb3d9e149e7353dea7a0515a50f04e2fd6c774749cb36fb4461db01ecf76fe
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jthqw2h9zse9.png" tvg-type="movie" group-title="Movies: Clásicos",El rey pescador (1991) (1991)
-https://srregio.online/php/regioflix.php?play=1&id=jthqw2h9zse9&u=regio36&exp=1798214863&sig=68a2c7d52a9e3ec2515f95805a5b94b69064fa77cada078e2b0f28c6a48754bc
+https://srregio.online/php/regioflix.php?play=1&id=jthqw2h9zse9&u=regio36&exp=1798245400&sig=1be240e769cb74c0c7907e25a9e7c13f5c20ce5197d2befbaef40568056275c7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lk4lzy7xx3r0.png" tvg-type="movie" group-title="Movies: Clásicos",El Santo (1997) (1997)
-https://srregio.online/php/regioflix.php?play=1&id=lk4lzy7xx3r0&u=regio36&exp=1798214863&sig=412ac3a9f51e5878682a07acfde4ca60607a3f2c8642ac3a128e3968660df192
+https://srregio.online/php/regioflix.php?play=1&id=lk4lzy7xx3r0&u=regio36&exp=1798245400&sig=17332de05748a4b493bcebbe705c5344ad25dc2d4dfd97cb3c86cc439ebd2584
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1igqxvjnk5el.png" tvg-type="movie" group-title="Movies: Clásicos",El secreto de la calabaza mágica (2007) (2007)
-https://srregio.online/php/regioflix.php?play=1&id=1igqxvjnk5el&u=regio36&exp=1798214863&sig=5f0826a5da926dda0ab892f82de73001d17c93177de219713761c6ae2754b736
+https://srregio.online/php/regioflix.php?play=1&id=1igqxvjnk5el&u=regio36&exp=1798245400&sig=f76b88b89dab212280f25110c8317f6b689c11454f790f8c3744d4ab6e3ddbce
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l3ukf7v2p7hx.png" tvg-type="movie" group-title="Movies: Clásicos",El secreto de la colmena (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=l3ukf7v2p7hx&u=regio36&exp=1798214863&sig=e6bc787bdbf8f548cc5e1cc31203238ce92ee444cfee4d5098ceb90e1d8dfb7b
+https://srregio.online/php/regioflix.php?play=1&id=l3ukf7v2p7hx&u=regio36&exp=1798245400&sig=962e1101be3ff4233030e9e7dac07078da1b8e4ca335c98f59da5660c784e56a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/x7ebicvrutl4.png" tvg-type="movie" group-title="Movies: Clásicos",El señor del viento (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=x7ebicvrutl4&u=regio36&exp=1798214863&sig=ad965e8aa484930e33b71bd37ac16d27a782bd3ef6a0918e58bcba46d784cfc4
+https://srregio.online/php/regioflix.php?play=1&id=x7ebicvrutl4&u=regio36&exp=1798245400&sig=0cc0334383994b8e5a47487021371a4e2c3aa506b5a41a0b1167158b58577c0f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5guo9p4vq6og.png" tvg-type="movie" group-title="Movies: Clásicos",El Señor Doctor (1965) (1965)
-https://srregio.online/php/regioflix.php?play=1&id=5guo9p4vq6og&u=regio36&exp=1798214863&sig=e7e926fcf9e69fd8db2333321809aabaead28a24961af425d3a91c885bb196c2
+https://srregio.online/php/regioflix.php?play=1&id=5guo9p4vq6og&u=regio36&exp=1798245400&sig=529463c64e09ecf9ec1cb7512dbb2835a799db45906bb599e22b89f1ae73cdfc
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i9dgivis7ev7.png" tvg-type="movie" group-title="Movies: Clásicos",El Señor Fotógrafo (1953) (1953)
-https://srregio.online/php/regioflix.php?play=1&id=i9dgivis7ev7&u=regio36&exp=1798214863&sig=24a1dff2393fc1e76173464fd2ba398d4a4594647319ef73a67a21dfcace8844
+https://srregio.online/php/regioflix.php?play=1&id=i9dgivis7ev7&u=regio36&exp=1798245400&sig=ad36fed204313de798f5e975e6e91d858e276efdfea217552ef7323e0a0a779a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/33l9w1gk3k6d.png" tvg-type="movie" group-title="Movies: Clásicos",El Siete Machos (1951) (1951)
-https://srregio.online/php/regioflix.php?play=1&id=33l9w1gk3k6d&u=regio36&exp=1798214863&sig=58dee74f650c06c94c2cd4b02831fd74faaf5a9cde2c7dbb412406f85acfcd44
+https://srregio.online/php/regioflix.php?play=1&id=33l9w1gk3k6d&u=regio36&exp=1798245400&sig=85f359207010c2da20b326c3a22673e20a95ac83c741e874c54e499b639227c7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8squzho2my8h.png" tvg-type="movie" group-title="Movies: Clásicos",El soñador americano (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=8squzho2my8h&u=regio36&exp=1798214863&sig=c81b6468dc407a7cc1e01690f11c571d8ffb9c2eec19560ecb8fff3866916886
+https://srregio.online/php/regioflix.php?play=1&id=8squzho2my8h&u=regio36&exp=1798245400&sig=c5c936475a38a7a3d2c1422d1d32f90c8c2472ff97c491a8566a8dd354433670
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bb398mglyalz.png" tvg-type="movie" group-title="Movies: Clásicos",El Supersabio (1948) (1948)
-https://srregio.online/php/regioflix.php?play=1&id=bb398mglyalz&u=regio36&exp=1798214863&sig=f07790e46210b0fb40d2c52ebe75ba83b6626b159947a7edb65f1bcd88ed735f
+https://srregio.online/php/regioflix.php?play=1&id=bb398mglyalz&u=regio36&exp=1798245400&sig=62010642933897c528a2762ef6cffc0e17c05c75acc0a3e363dbe73a7c5a288c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qbcowzlhjlr7.png" tvg-type="movie" group-title="Movies: Clásicos",El teléfono (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=qbcowzlhjlr7&u=regio36&exp=1798214863&sig=e377938c306188b937fce4cee81cc05403b13dde11c2d56bc5badc4d20afdafd
+https://srregio.online/php/regioflix.php?play=1&id=qbcowzlhjlr7&u=regio36&exp=1798245400&sig=cb7fc0ffc826150783895ff4983c08c9b746fec5bc4fdee66f5edfb44b7bd049
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jzadobeadgsu.png" tvg-type="movie" group-title="Movies: Clásicos",El Templo del oro (1986) (1986)
-https://srregio.online/php/regioflix.php?play=1&id=jzadobeadgsu&u=regio36&exp=1798214863&sig=364c4f30b522787c141e260e91d0427e023d44c6d380e3da908c12a34dde1082
+https://srregio.online/php/regioflix.php?play=1&id=jzadobeadgsu&u=regio36&exp=1798245400&sig=6ab46431d5d55d748ee5297e6bc1fcc6ab621992265296f5f417fb8c1e1d39b8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5ox7g8owtfat.png" tvg-type="movie" group-title="Movies: Clásicos",El valle de la muerte (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=5ox7g8owtfat&u=regio36&exp=1798214863&sig=b119714e6cb54d13884d4371bd9278f2b6392631b7acf9e13954b6c5bc959210
+https://srregio.online/php/regioflix.php?play=1&id=5ox7g8owtfat&u=regio36&exp=1798245400&sig=0e6b543c05631d6ee3fa772844a3c971cb3a5707226210728d8fccf94279f59f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v1w8o8n06f51.png" tvg-type="movie" group-title="Movies: Clásicos",El vínculo (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=v1w8o8n06f51&u=regio36&exp=1798214863&sig=c403c0604218a74352a71e517951c66bb52206f8292f361b43a7d679c8c6521c
+https://srregio.online/php/regioflix.php?play=1&id=v1w8o8n06f51&u=regio36&exp=1798245400&sig=8d6e7e73cfaddbdb8a7b0c5324dc72ce0f49ff3259b3355a24f21ca5b6069367
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uhdci5sxxtu9.png" tvg-type="movie" group-title="Movies: Clásicos",El Árbol Mágico (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=uhdci5sxxtu9&u=regio36&exp=1798214863&sig=4e103d9ed2c71293d5dadd2fdaead76f7932e8e4a549515b44515de4f581ee01
+https://srregio.online/php/regioflix.php?play=1&id=uhdci5sxxtu9&u=regio36&exp=1798245400&sig=1889a4f97b6f7114a3e9eedbf640a93bba791fea9db8ce07dfe1c857a411d05d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xr6axo2ea5r0.png" tvg-type="movie" group-title="Movies: Clásicos",El último gran golpe (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=xr6axo2ea5r0&u=regio36&exp=1798214863&sig=31847b3d4253573b9b5a3591ef0e07cc58768e83cc6743e7318801f0466ac0c9
+https://srregio.online/php/regioflix.php?play=1&id=xr6axo2ea5r0&u=regio36&exp=1798245400&sig=0ad2a94b0a719c9a100d5827dab4acd92ebdaec7e48db48d80d606c4bf3f0cf0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/e9de9lrzgij2.png" tvg-type="movie" group-title="Movies: Clásicos",El único y gran Iván (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=e9de9lrzgij2&u=regio36&exp=1798214863&sig=cd58150520d9ae59ea6a17b9994b8e7fe20f8836f608ea6f6ee8068579f46fe6
+https://srregio.online/php/regioflix.php?play=1&id=e9de9lrzgij2&u=regio36&exp=1798245400&sig=86421acd7851dc279407eb6cc001d79e5ec8a070c696b69f8c72b73aa0269913
 #EXTINF:-1 tvg-logo="https://i.imgur.com/adzjj4wzl6hd.png" tvg-type="movie" group-title="Movies: Clásicos",En medio de ninguna parte (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=adzjj4wzl6hd&u=regio36&exp=1798214863&sig=1e1bda5a1fe2449aedc17c811143dd62ae1a9901926a1d76192921c71536062e
+https://srregio.online/php/regioflix.php?play=1&id=adzjj4wzl6hd&u=regio36&exp=1798245400&sig=e932e62f5cdd2ac93c2321e1b87ffe00e6397afbafdbcfdd4c22ac98316311d2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zg54rdlyyzmn.png" tvg-type="movie" group-title="Movies: Clásicos",En nombre de otro (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=zg54rdlyyzmn&u=regio36&exp=1798214863&sig=e36aaf47f65f0a9f65e726a61d83645ebb4a12347e96d4efc16f82e0d4e8b53e
+https://srregio.online/php/regioflix.php?play=1&id=zg54rdlyyzmn&u=regio36&exp=1798245400&sig=0c6165eafbe2d75093e1901e9019f1feb91fbee4009b39291bd72a0ca27eb27b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tddip9s2miz9.png" tvg-type="movie" group-title="Movies: Clásicos",En Ruta de Escape (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=tddip9s2miz9&u=regio36&exp=1798214863&sig=a968e70db505e710da0f6daec9609bc869f68a83a9d894f92ba24e77b8c5703b
+https://srregio.online/php/regioflix.php?play=1&id=tddip9s2miz9&u=regio36&exp=1798245400&sig=c4a0dfdf4c0ae138512d223707e75e1e25af20d7179ab2299c17cf65bdeeacec
 #EXTINF:-1 tvg-logo="https://i.imgur.com/b461atrxxfts.png" tvg-type="movie" group-title="Movies: Clásicos",Enemigo mío (1985) (1985)
-https://srregio.online/php/regioflix.php?play=1&id=b461atrxxfts&u=regio36&exp=1798214863&sig=8418cc0bd08427b489933e21e8bfe31bb9c4c83e0a5a8b4449fc5363e4109aa2
+https://srregio.online/php/regioflix.php?play=1&id=b461atrxxfts&u=regio36&exp=1798245400&sig=cb84854bf248d1fde8b47fc617c0a331ef682cb51357e337b0afc26c92ff35bd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l6l4v163yq0n.png" tvg-type="movie" group-title="Movies: Clásicos",Enfrentados: Marfil (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=l6l4v163yq0n&u=regio36&exp=1798214863&sig=06fefeb46748d1ceeb05424b3953b0c97fa7255e7d36be92a652bcd4c6601515
+https://srregio.online/php/regioflix.php?play=1&id=l6l4v163yq0n&u=regio36&exp=1798245400&sig=ce7c3b4fe59fbc294e14ccff8abebc125680966e6a29ccc101ea19852e03aa10
 #EXTINF:-1 tvg-logo="https://i.imgur.com/winzsq2prhwq.png" tvg-type="movie" group-title="Movies: Clásicos",Entre los vivos (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=winzsq2prhwq&u=regio36&exp=1798214863&sig=3e8ad1296950ece71b8124a96dd590472969fe7aba4a742b1df4b81d37a17aeb
+https://srregio.online/php/regioflix.php?play=1&id=winzsq2prhwq&u=regio36&exp=1798245400&sig=80c3ea5023a6d27281acdefc698f1fbc620de645946434933541059d311e6692
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pkh4d4exyr4t.png" tvg-type="movie" group-title="Movies: Clásicos",Entrega al límite (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=pkh4d4exyr4t&u=regio36&exp=1798214863&sig=f3e3c0798c5635a91278aa39b07ab4616969888feabc6d784932cf3b400f1ce0
+https://srregio.online/php/regioflix.php?play=1&id=pkh4d4exyr4t&u=regio36&exp=1798245400&sig=e8ecd3128a228ec815b7f659e32012b5e28efa317d4056428ff1d24646192807
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iazps8o0s8r4.png" tvg-type="movie" group-title="Movies: Clásicos",Entrega Inmediata (1963) (1963)
-https://srregio.online/php/regioflix.php?play=1&id=iazps8o0s8r4&u=regio36&exp=1798214863&sig=f1b97b0d74e4b8cec129f67db20dcf3849c6b1370751dea6a3c94a567f486f23
+https://srregio.online/php/regioflix.php?play=1&id=iazps8o0s8r4&u=regio36&exp=1798245400&sig=1f56a57c106d22b215157bef0501d32df69747933d4504e88175d64a70846720
 #EXTINF:-1 tvg-logo="https://i.imgur.com/z3d2nmaiqgrc.png" tvg-type="movie" group-title="Movies: Clásicos",Epidemia (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=z3d2nmaiqgrc&u=regio36&exp=1798214863&sig=1c8e2cedcf789497da4693631931f23f75115dfba1e09a9288bd57d1a41573b5
+https://srregio.online/php/regioflix.php?play=1&id=z3d2nmaiqgrc&u=regio36&exp=1798245400&sig=0b6a66db2e082deb329f7a17862859753e48bafaf01c782b192be6a3c3c9db46
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1qo7rn2vuhfv.png" tvg-type="movie" group-title="Movies: Clásicos",Escondida en mi cabeza (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=1qo7rn2vuhfv&u=regio36&exp=1798214863&sig=ea0dc1200e24b1e32fabba37148fafb503cbd91e4d5271f2d776f20f18e4de5d
+https://srregio.online/php/regioflix.php?play=1&id=1qo7rn2vuhfv&u=regio36&exp=1798245400&sig=a8b68e9031ed293eb3c9403204630357c744a6ccf6c5de24d0d79efc7e2e2713
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nlyug9y3pz5b.png" tvg-type="movie" group-title="Movies: Clásicos",Espías a escondidas (2019) (2019)
-https://srregio.online/php/regioflix.php?play=1&id=nlyug9y3pz5b&u=regio36&exp=1798214863&sig=6855948b0d692021604de28231e51a558e12338f9e375b64323cf130f3591655
+https://srregio.online/php/regioflix.php?play=1&id=nlyug9y3pz5b&u=regio36&exp=1798245400&sig=7cfcd79b3cd09a9381b043d4a277f47e9e60d537b62517c7db7cb9fb05f5bf6f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/00hipq5vq87g.png" tvg-type="movie" group-title="Movies: Clásicos",Espíritu salvaje (2000) (2000)
-https://srregio.online/php/regioflix.php?play=1&id=00hipq5vq87g&u=regio36&exp=1798214863&sig=ac66f5d08a3c728af759b609b03467617a4e081cd4b2be64482a64a2d1662f1d
+https://srregio.online/php/regioflix.php?play=1&id=00hipq5vq87g&u=regio36&exp=1798245400&sig=06671c240f787b40d47aa964caeed32b30435416ac19719ac6213e809b300979
 #EXTINF:-1 tvg-logo="https://i.imgur.com/co2fdask43kv.png" tvg-type="movie" group-title="Movies: Clásicos",Family Guy Happy Hell-o-ween (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=co2fdask43kv&u=regio36&exp=1798214863&sig=01e2eec8eec1cf8314fc1052f671c3721a22c43792bade6d5dcfe453c6fd4a2e
+https://srregio.online/php/regioflix.php?play=1&id=co2fdask43kv&u=regio36&exp=1798245400&sig=ea17f3d017027f5e9532f47082d9ed4514b7cff152d4529d17ec42638f0a6b9f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u8sdll04l6qj.png" tvg-type="movie" group-title="Movies: Clásicos",Fin de la línea (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=u8sdll04l6qj&u=regio36&exp=1798214863&sig=d044e4509fa73ecc73ff51e26f249c7357c283ba64c2115d2eb862a5b8679a55
+https://srregio.online/php/regioflix.php?play=1&id=u8sdll04l6qj&u=regio36&exp=1798245400&sig=68d0ba19a2d261299ee9a28cd85fd63c55cbf683852afc4dc0ca4ae67b4573a5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1ug5a717v7z8.png" tvg-type="movie" group-title="Movies: Clásicos",Flawless (1999) (1999)
-https://srregio.online/php/regioflix.php?play=1&id=1ug5a717v7z8&u=regio36&exp=1798214863&sig=b29c88404f55ebc3a50ac82ad144fc4b628c4d6ef6dac85d252c256be44917aa
+https://srregio.online/php/regioflix.php?play=1&id=1ug5a717v7z8&u=regio36&exp=1798245400&sig=e0658edd20a7be1cff1f60d9ba7c5250afb041a103f2cfda615dac9a3b68d6b6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lf99zkq7ig9f.png" tvg-type="movie" group-title="Movies: Clásicos",Flechas de la venganza (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=lf99zkq7ig9f&u=regio36&exp=1798214863&sig=166cb200d9956fe6759d5167bcd8b26ed713cdadce1bc4dc2c062dd5357f0ee7
+https://srregio.online/php/regioflix.php?play=1&id=lf99zkq7ig9f&u=regio36&exp=1798245400&sig=114721202a1924f2c7e89ede38805c9c343b579a96bd98366324e77fb228d09b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o7x4rrayalpn.png" tvg-type="movie" group-title="Movies: Clásicos",Flyboys: Caballeros del Aire (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=o7x4rrayalpn&u=regio36&exp=1798214863&sig=e9d8c113913d3ff2509d551bf87a01113638487dbf2aa19c183eba83db1bc368
+https://srregio.online/php/regioflix.php?play=1&id=o7x4rrayalpn&u=regio36&exp=1798245400&sig=a188a48060c388ebb8a4ecb2ddd4c7873d4ebdc7cd906b6989c83ca59718cdca
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ujsy4u28fb6d.png" tvg-type="movie" group-title="Movies: Clásicos",Fraggle Rock: El espíritu de las fiestas (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ujsy4u28fb6d&u=regio36&exp=1798214863&sig=8011fa50c25d348034c0550fce54b0360253765b05df13fccd01f9adc61a9b76
+https://srregio.online/php/regioflix.php?play=1&id=ujsy4u28fb6d&u=regio36&exp=1798245400&sig=00c77a927580fa83ad90e8a9068afb04c0f0d8cee79f21eb2572c00527772eef
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3paup2xo3ozr.png" tvg-type="movie" group-title="Movies: Clásicos",Frontera del Odio (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=3paup2xo3ozr&u=regio36&exp=1798214863&sig=4508ebf2f642b9dc705e88b241b46d1ff1705c9d01bf91a3e4922a45c799d422
+https://srregio.online/php/regioflix.php?play=1&id=3paup2xo3ozr&u=regio36&exp=1798245400&sig=efdba3add82b4693ef58e7a0acb12de73374fc374f9b6543f223ce738a3f4cdb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mb6r187u409u.png" tvg-type="movie" group-title="Movies: Clásicos",Fuera de pista 2 (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=mb6r187u409u&u=regio36&exp=1798214863&sig=396268506c009738d629c0320081cd3165b9f00fbec5d84e9facc0c90951a6f5
+https://srregio.online/php/regioflix.php?play=1&id=mb6r187u409u&u=regio36&exp=1798245400&sig=e26b3e5c25f0a105a69dcc6d48cb43fa5c6ea685f5075794b839f14df67cec4e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2pygwpo3sixt.png" tvg-type="movie" group-title="Movies: Clásicos",Fuerzas hostiles (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=2pygwpo3sixt&u=regio36&exp=1798214863&sig=a4286f97c406aaee3523a1f8d69f35e2129203c20875fdcf7d5e5f26b8238bab
+https://srregio.online/php/regioflix.php?play=1&id=2pygwpo3sixt&u=regio36&exp=1798245400&sig=ec3141bdd93a60a86488613f4067735e4b2244a615b7269812824db2041e6015
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xmt68bh0fj7s.png" tvg-type="movie" group-title="Movies: Clásicos",Game on Jugadores de élite (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=xmt68bh0fj7s&u=regio36&exp=1798214863&sig=858a23172d5faec98acbaf1e81e085ab454294bfd5d8d12f34ff86a0e183549b
+https://srregio.online/php/regioflix.php?play=1&id=xmt68bh0fj7s&u=regio36&exp=1798245400&sig=88cfcf59f2b0dcc44d6098422938441635ec749294b19809768de243b51c1ebd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/49j4wtm8suf0.png" tvg-type="movie" group-title="Movies: Clásicos",Ganando sin parar (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=49j4wtm8suf0&u=regio36&exp=1798214863&sig=d59ef58c009b040564031ecbc6d6cf28f2b5a6e68c3c0ad71c09094da23f05ad
+https://srregio.online/php/regioflix.php?play=1&id=49j4wtm8suf0&u=regio36&exp=1798245400&sig=c89b3c04f70d0d17940fb6a2eefda846e671799827fbae86121d1e528dbbdd44
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d7a9cluxhwn9.png" tvg-type="movie" group-title="Movies: Clásicos",Garfield 2 (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=d7a9cluxhwn9&u=regio36&exp=1798214863&sig=c2185de061f7bd42f21dee744b23d8c1173a2c2194ccafc1019acc414d5fb485
+https://srregio.online/php/regioflix.php?play=1&id=d7a9cluxhwn9&u=regio36&exp=1798245400&sig=796c1bca0bcbc7280baf2b3b032ab52ba1795ca336f35325741db54e63336fa8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yykclr0utut6.png" tvg-type="movie" group-title="Movies: Clásicos",Gary (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=yykclr0utut6&u=regio36&exp=1798214863&sig=50ab83090fd4d1f6b3655d19ba710809177836ca80bc6f84b1a88493b986eba9
+https://srregio.online/php/regioflix.php?play=1&id=yykclr0utut6&u=regio36&exp=1798245400&sig=1bad7dc134a68e2356a60691f18a235ad73cc4183ff63f7b952d22ab0c4d28d9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q13iwnlmnb0q.png" tvg-type="movie" group-title="Movies: Clásicos",Gattaca: Experimento Genético (1997) (1997)
-https://srregio.online/php/regioflix.php?play=1&id=q13iwnlmnb0q&u=regio36&exp=1798214863&sig=fd91382b6fe10f15569a1f008bd02e845df4a4a2f8d65214b87ad01b49e6fccb
+https://srregio.online/php/regioflix.php?play=1&id=q13iwnlmnb0q&u=regio36&exp=1798245400&sig=2493ee4137e2db46c9e60c31d3a36c9e686dd3e37385210ec82b7c5aef639273
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rnv56vtl755m.png" tvg-type="movie" group-title="Movies: Clásicos",Gods and Generals (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=rnv56vtl755m&u=regio36&exp=1798214863&sig=c6569167806ebcbf947e7522bf972670a2372a963734c31b3cfe90a85fa67009
+https://srregio.online/php/regioflix.php?play=1&id=rnv56vtl755m&u=regio36&exp=1798245400&sig=f6977e9f309dec25d012160ac9531013a4805e4b38771ceb7d363007a0a956cb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/012xj3f7zr3z.png" tvg-type="movie" group-title="Movies: Clásicos",Good Time: Viviendo al límite (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=012xj3f7zr3z&u=regio36&exp=1798214863&sig=6831b6ead2aff3af998dd354e7b596b56e289272ad8f5dfb86761a90d45e7365
+https://srregio.online/php/regioflix.php?play=1&id=012xj3f7zr3z&u=regio36&exp=1798245400&sig=9862bde55fa5c91360a811b4517377122147e3b4d4919e1be75851c089d2928e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bb8igej8ypk4.png" tvg-type="movie" group-title="Movies: Clásicos",Gracias, equipo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=bb8igej8ypk4&u=regio36&exp=1798214863&sig=e299209a54b2e572a21f930ced3b5952f89887b169e20e3c1389f1400277f508
+https://srregio.online/php/regioflix.php?play=1&id=bb8igej8ypk4&u=regio36&exp=1798245400&sig=1670e8888c897184ceb717061b7d6d8fe7b8e0df889fb6156b9b5ad6dacc625a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aeqq9z67qw3v.png" tvg-type="movie" group-title="Movies: Clásicos",Gran Hotel (1944) (1944)
-https://srregio.online/php/regioflix.php?play=1&id=aeqq9z67qw3v&u=regio36&exp=1798214863&sig=9efcd5428192f2ab93b60f162768d64b7742825def5aee6b85a8efcc0b0471ee
+https://srregio.online/php/regioflix.php?play=1&id=aeqq9z67qw3v&u=regio36&exp=1798245400&sig=9fa7c03b10febd229b0cc4fb12a58a551238136cd4030fb0ab9446bc173e6055
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nlfffbr25ezv.png" tvg-type="movie" group-title="Movies: Clásicos",Guadalupe: Madre de la Humanidad (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=nlfffbr25ezv&u=regio36&exp=1798214863&sig=52f38c6e7c4ae486b7635e09e0dbf70000d021d53740c4fb7af996c0f1e6a00d
+https://srregio.online/php/regioflix.php?play=1&id=nlfffbr25ezv&u=regio36&exp=1798245400&sig=b9ff636880a7c518dac667bcacf5195eab756c127aed6338faefc34c39b323cc
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0mxuddsz2ufd.png" tvg-type="movie" group-title="Movies: Clásicos",Happy Feet: El Pingüino 2 (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=0mxuddsz2ufd&u=regio36&exp=1798214863&sig=897d3b9152ac8f491bf842ad5d59538ef20ce4235c5dc8644dbb5de1fdec804c
+https://srregio.online/php/regioflix.php?play=1&id=0mxuddsz2ufd&u=regio36&exp=1798245400&sig=065b82924a1d4474647122b01761cf155ff3b39a951c4c8d74f6d131ea51322c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bf6k2bfpi6dz.png" tvg-type="movie" group-title="Movies: Clásicos",Harry Brown (2009) (2009)
-https://srregio.online/php/regioflix.php?play=1&id=bf6k2bfpi6dz&u=regio36&exp=1798214863&sig=9a716af70f716b450bb3924ab2760db2a4e976b688f4dfc016527cadb49fce5d
+https://srregio.online/php/regioflix.php?play=1&id=bf6k2bfpi6dz&u=regio36&exp=1798245400&sig=b3b8e2377bb665f5b5a5b9cfe4db2d867c27848b61ef03b3eba949fc4ddbce2a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/422jk1317z8o.png" tvg-type="movie" group-title="Movies: Clásicos",Hasta el Fin del Mundo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=422jk1317z8o&u=regio36&exp=1798214863&sig=57160fb10430c6b02dbe5bd762a360899a05fd6b1f66af9df2cc336fb5d23e76
+https://srregio.online/php/regioflix.php?play=1&id=422jk1317z8o&u=regio36&exp=1798245400&sig=55e546bbae60cf3ea1a660ae80301a8e2925b52bcf9ec0fbfc20cd498b5f12fb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4v3j7agz0es9.png" tvg-type="movie" group-title="Movies: Clásicos",He's Not Worth Dying For (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=4v3j7agz0es9&u=regio36&exp=1798214863&sig=d95c86126e8ee701b59447f22863ab1ac8bdcd36d0c3414c1ac46a56d9229258
+https://srregio.online/php/regioflix.php?play=1&id=4v3j7agz0es9&u=regio36&exp=1798245400&sig=aa7634e6a7795f15afee318eede0976683d5d0513f30c877fb119840b77b4a72
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0g1rsw5h4s4m.png" tvg-type="movie" group-title="Movies: Clásicos",Heartland (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=0g1rsw5h4s4m&u=regio36&exp=1798214863&sig=ef81083eca6d55e8986c2d5b28ef46e9e6e1ea5b33b8241aa67839434fd1794b
+https://srregio.online/php/regioflix.php?play=1&id=0g1rsw5h4s4m&u=regio36&exp=1798245400&sig=2851ff3d749494088b1735379861993963e216790182542e42c498e4adc15261
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7vf96y6y840z.png" tvg-type="movie" group-title="Movies: Clásicos",Hechizo de amor (1998) (1998)
-https://srregio.online/php/regioflix.php?play=1&id=7vf96y6y840z&u=regio36&exp=1798214863&sig=d937dc66cffb915d488983a428247c908b2b3767b654f5cc2f39ca828268c2f7
+https://srregio.online/php/regioflix.php?play=1&id=7vf96y6y840z&u=regio36&exp=1798245400&sig=17d3e5524505cf1d8be023960959aff91842a173678c4e2c52478812d2204933
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o8o9vsu48dji.png" tvg-type="movie" group-title="Movies: Clásicos",Hechizo de amor: La magia continúa (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=o8o9vsu48dji&u=regio36&exp=1798214863&sig=2e9b89e9a0c124055953d84211909c19bd3aa374c91b7a84f2f855c3a4abb104
+https://srregio.online/php/regioflix.php?play=1&id=o8o9vsu48dji&u=regio36&exp=1798245400&sig=46dcd0f10682da11d56639bd5b664473e7bf7c85aeff0281bf170330220f25bb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zf96om1g6krn.png" tvg-type="movie" group-title="Movies: Clásicos",Hermanastras (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=zf96om1g6krn&u=regio36&exp=1798214863&sig=852c8d56c650412644c55d06bbe67b1c6a069a6d3d92c1f370cbf5136964492f
+https://srregio.online/php/regioflix.php?play=1&id=zf96om1g6krn&u=regio36&exp=1798245400&sig=4fba32e89ad6a4943e159cead9726abccfa9d79556a6ae1dcf280bda288b93f3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/76clwwsy7bia.png" tvg-type="movie" group-title="Movies: Clásicos",Hermosa Venganza (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=76clwwsy7bia&u=regio36&exp=1798214863&sig=e0b96a42a00efee127cac3d14382000cb551c3198d8854e14cbee5510f301527
+https://srregio.online/php/regioflix.php?play=1&id=76clwwsy7bia&u=regio36&exp=1798245400&sig=1a77ab478c2966a5a7ecc14039e8fa763015d9ce4245814c510edd5b03adddba
 #EXTINF:-1 tvg-logo="https://i.imgur.com/63dq5ueyb50h.png" tvg-type="movie" group-title="Movies: Clásicos",Hillbilly, una elegía rural (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=63dq5ueyb50h&u=regio36&exp=1798214863&sig=73a3d93fa6b3bf433c8f21c0bbfc086e5542f7b3c0fe5366206fcc671b45da85
+https://srregio.online/php/regioflix.php?play=1&id=63dq5ueyb50h&u=regio36&exp=1798245400&sig=fb72897c20f93953c70d1f44bb320704125ab00fc48795eef169b062a27c6483
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g7g5uonoh3ee.png" tvg-type="movie" group-title="Movies: Clásicos",Historias de terror de Vietnam (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=g7g5uonoh3ee&u=regio36&exp=1798214863&sig=9939379a26d4f6b95d58e1772471bd577c0877d7c1dfab63cab6a66266cb938c
+https://srregio.online/php/regioflix.php?play=1&id=g7g5uonoh3ee&u=regio36&exp=1798245400&sig=250fd504f88f09ff1154b44cffde21b44d3671a1db1076f446f6b8927c0eb19b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o7963hawiuf0.png" tvg-type="movie" group-title="Movies: Clásicos",Hombre con H (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=o7963hawiuf0&u=regio36&exp=1798214863&sig=92d0769ce289b143019b29677bb739558882a5716eeda53fcd437257a9fd59c4
+https://srregio.online/php/regioflix.php?play=1&id=o7963hawiuf0&u=regio36&exp=1798245400&sig=d9c5cb606d7ae4bca759a280465d144ecdd12d4a3ed4a58d08b27040c6bc6410
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8863ovdnhxh5.png" tvg-type="movie" group-title="Movies: Clásicos",Hombre de familia (2000) (2000)
-https://srregio.online/php/regioflix.php?play=1&id=8863ovdnhxh5&u=regio36&exp=1798214863&sig=45a3a389a1b66a5282784e74cd127f899121bf633f70377181708d02eaf3612d
+https://srregio.online/php/regioflix.php?play=1&id=8863ovdnhxh5&u=regio36&exp=1798245400&sig=d84206b55e23997967340418688dd72e687f742103b7009a6bf897a648284620
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8jia80x46m7e.png" tvg-type="movie" group-title="Movies: Clásicos",Hombres de mentes (2009) (2009)
-https://srregio.online/php/regioflix.php?play=1&id=8jia80x46m7e&u=regio36&exp=1798214863&sig=c2ef6c0f91a595f1e07066a3967878d2673550cdcf5809d6ed698f480ff3aee4
+https://srregio.online/php/regioflix.php?play=1&id=8jia80x46m7e&u=regio36&exp=1798245400&sig=5d55d7e32de09d4d9aabfa3a5c398638c3238116c0a434b8f34440498aa95401
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yltyef25qozo.png" tvg-type="movie" group-title="Movies: Clásicos",Hombres de negro (1997) (1997)
-https://srregio.online/php/regioflix.php?play=1&id=yltyef25qozo&u=regio36&exp=1798214863&sig=19b2a497400a2ea753605a4434302905c89df8e33de8b7a32eb58a86df9b0f35
+https://srregio.online/php/regioflix.php?play=1&id=yltyef25qozo&u=regio36&exp=1798245400&sig=3a3860a72b14571587388179a7ef8881dfdf936541d02117ce9f084c34efa715
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7gimqqg3h1pb.png" tvg-type="movie" group-title="Movies: Clásicos",Hombres de Negro 2 (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=7gimqqg3h1pb&u=regio36&exp=1798214863&sig=bd542f8a1ae7604dcec11138300788a5471f7e15037a04a332d04ff233a89dba
+https://srregio.online/php/regioflix.php?play=1&id=7gimqqg3h1pb&u=regio36&exp=1798245400&sig=4283792b831bf95c38cec794da203a9e9af3c2647a090384f7bef09554b054ec
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s8zgtkoq6g39.png" tvg-type="movie" group-title="Movies: Clásicos",Hook (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=s8zgtkoq6g39&u=regio36&exp=1798214863&sig=4caaa3c94c991e0eed9e6adb9b452a017c10061b6ef5c0ecaf3f7d9f6f237b28
+https://srregio.online/php/regioflix.php?play=1&id=s8zgtkoq6g39&u=regio36&exp=1798245400&sig=ea14e549579d54f12c07a441aadd91c6af95c73e194af82de3de337818c4a64d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m38sitblribp.png" tvg-type="movie" group-title="Movies: Clásicos",Hope: El primer impacto (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=m38sitblribp&u=regio36&exp=1798214863&sig=3dc975fbb3d688ecd80f19cd38cbf9b7d360cb74c2376c65e2c0ea47656d5384
+https://srregio.online/php/regioflix.php?play=1&id=m38sitblribp&u=regio36&exp=1798245400&sig=6d4bbb8a08737eff25505072c0eb3fa9c574440b970c8a48c05cea51c79cc7e5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oywxyeigrkrm.png" tvg-type="movie" group-title="Movies: Clásicos",Hostiles: Violencia americana (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=oywxyeigrkrm&u=regio36&exp=1798214863&sig=9b25a1bd467950579599dbdecf6ba21424cbc4cbd2fda7cf10a2816bbe38e3ec
+https://srregio.online/php/regioflix.php?play=1&id=oywxyeigrkrm&u=regio36&exp=1798245400&sig=ed175d1b67b40b165f82045f616517cc9a636a9a84a55cce275286338e1a84bd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zac4yh9w35ch.png" tvg-type="movie" group-title="Movies: Clásicos",Huracán (1999) (1999)
-https://srregio.online/php/regioflix.php?play=1&id=zac4yh9w35ch&u=regio36&exp=1798214863&sig=a7384877ec414a3e91290952c9dfe8a1e1c1f3cc476a7e28a74c5e325b3450d7
+https://srregio.online/php/regioflix.php?play=1&id=zac4yh9w35ch&u=regio36&exp=1798245400&sig=575dff0f75e6b3643d2ed1c4e36ecdb53d832d0302426cb156e3e6456e87cea3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ehlx2ss1beby.png" tvg-type="movie" group-title="Movies: Clásicos",In a Holidaze (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ehlx2ss1beby&u=regio36&exp=1798214863&sig=c77dc1d949a9f6ef92ff00d69c6b9be31d9f4f03492cbad3d6273aeac63030e2
+https://srregio.online/php/regioflix.php?play=1&id=ehlx2ss1beby&u=regio36&exp=1798245400&sig=80b75e403f2bb5ba5d0d9939f2b93e0da9af6094521e2f7a2a3fabd732cff524
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jyoosd0fpzya.png" tvg-type="movie" group-title="Movies: Clásicos",Infiltrado en la mafia (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=jyoosd0fpzya&u=regio36&exp=1798214863&sig=70be5137ac582f9e04c1ff5fd71c594c4fdaa35f0376f0aa772f1775d0e36ff0
+https://srregio.online/php/regioflix.php?play=1&id=jyoosd0fpzya&u=regio36&exp=1798245400&sig=f650a36a8ff27822f5515b74485075a46e87982bbd61ab2aff76f2a39f275757
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2d266unp6jqd.png" tvg-type="movie" group-title="Movies: Clásicos",Intriga internacional (1959) (1959)
-https://srregio.online/php/regioflix.php?play=1&id=2d266unp6jqd&u=regio36&exp=1798214863&sig=8f5779e030be683ea7a50d80f46d6af6aba216837072f7d478c6671b42df4861
+https://srregio.online/php/regioflix.php?play=1&id=2d266unp6jqd&u=regio36&exp=1798245400&sig=1f2eff1669237368991f110a6027d7d70883942e22491d47fc19de49a8531590
 #EXTINF:-1 tvg-logo="https://i.imgur.com/obc9foaxb1ul.png" tvg-type="movie" group-title="Movies: Clásicos",Jamaica Bajo Cero (1993) (1993)
-https://srregio.online/php/regioflix.php?play=1&id=obc9foaxb1ul&u=regio36&exp=1798214863&sig=673e779b0b5c8776a93e4a56a52a74e0b71344f7dcdd0877ed93c0790d9c927e
+https://srregio.online/php/regioflix.php?play=1&id=obc9foaxb1ul&u=regio36&exp=1798245400&sig=157c4d688b1bd8052e5d68e43aa53753e643d324934af1a19ca4a9a3a0416840
 #EXTINF:-1 tvg-logo="https://i.imgur.com/df9pvp8j3p5d.png" tvg-type="movie" group-title="Movies: Clásicos",Jim y el durazno gigante (1996) (1996)
-https://srregio.online/php/regioflix.php?play=1&id=df9pvp8j3p5d&u=regio36&exp=1798214863&sig=2ebaf1a40e864557ef57276e34cd5a31585f97fb8cd366a07d7f31d9d6ea84de
+https://srregio.online/php/regioflix.php?play=1&id=df9pvp8j3p5d&u=regio36&exp=1798245400&sig=5e62903f7c0d54aff311fa03471010ed0b49cd5c8cfa3f1f059ddbfbbb3e208a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ppk96gvm0enk.png" tvg-type="movie" group-title="Movies: Clásicos",Jimmy Neutrón: El niño genio (2001) (2001)
-https://srregio.online/php/regioflix.php?play=1&id=ppk96gvm0enk&u=regio36&exp=1798214863&sig=15c7a25cc79e5c2f5a0d80a6b237b74706a835a4870b35b58cecbaf3069d5633
+https://srregio.online/php/regioflix.php?play=1&id=ppk96gvm0enk&u=regio36&exp=1798245400&sig=445018d91903dcf65cd94164859a481b7f6cda7cf9f4cdd659a844c4f1a91762
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0x7v9q9v7s2q.png" tvg-type="movie" group-title="Movies: Clásicos",Joe contra el volcán (1990) (1990)
-https://srregio.online/php/regioflix.php?play=1&id=0x7v9q9v7s2q&u=regio36&exp=1798214863&sig=20ff9dfc4f354f40c2dbcac9fbf29eaa50bac6b12bcad8ff1e7e9eb532ab43c8
+https://srregio.online/php/regioflix.php?play=1&id=0x7v9q9v7s2q&u=regio36&exp=1798245400&sig=0ef4421fdfc3fb4a5092920f9d2bf6353cafc9922b084599d67c7703fd36115d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r8op2vjn3ebi.png" tvg-type="movie" group-title="Movies: Clásicos",Johnny English (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=r8op2vjn3ebi&u=regio36&exp=1798214863&sig=c7c816a34092b1b73869424a5a407399aba5190b5d8b4b2b71a3d8b92071946d
+https://srregio.online/php/regioflix.php?play=1&id=r8op2vjn3ebi&u=regio36&exp=1798245400&sig=d9dd31c32839f960aa664c08297a244f8c581d27585408211b3b69e9b73edfea
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r1pbh06ktuwj.png" tvg-type="movie" group-title="Movies: Clásicos",Johnny English 2: Recargado (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=r1pbh06ktuwj&u=regio36&exp=1798214863&sig=718d1009067195a6c0b16f0f625506926307ad8a4cc67d432fd14a9d0292fadc
+https://srregio.online/php/regioflix.php?play=1&id=r1pbh06ktuwj&u=regio36&exp=1798245400&sig=54dc09e30f90f5ccfa57f4f83ce0eed65ecd67014df62da11f04a03bba8ddc96
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sb17zzlvp2hc.png" tvg-type="movie" group-title="Movies: Clásicos",Juego de brujas (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=sb17zzlvp2hc&u=regio36&exp=1798214863&sig=e8c5caebf5388b743cd0b1e70e90a586fe27f699b95410f9ecc8d7cd4296d236
+https://srregio.online/php/regioflix.php?play=1&id=sb17zzlvp2hc&u=regio36&exp=1798245400&sig=db90a5300d9f799b4d9f1af225792fede7a4f93d98385b57f351b1bc421252a2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2k5352r3hush.png" tvg-type="movie" group-title="Movies: Clásicos",Kramer vs. Kramer (1979) (1979)
-https://srregio.online/php/regioflix.php?play=1&id=2k5352r3hush&u=regio36&exp=1798214863&sig=548845347c992e708db5e64f97f846d7663e1cc83c835d2291332bb85f334a91
+https://srregio.online/php/regioflix.php?play=1&id=2k5352r3hush&u=regio36&exp=1798245400&sig=b14b172a8cda056ba85fe23f6ec11f9bd3db3055a1ef6717f8178d306dfa39ea
 #EXTINF:-1 tvg-logo="https://i.imgur.com/10hss7sjnih7.png" tvg-type="movie" group-title="Movies: Clásicos",L'esigenza di unirmi ogni volta con te (2015) (2015)
-https://srregio.online/php/regioflix.php?play=1&id=10hss7sjnih7&u=regio36&exp=1798214863&sig=6b0074bc54c05f427be4fc60e6bd56852d7815f8f18d1d1bc1de50bbf92eccc0
+https://srregio.online/php/regioflix.php?play=1&id=10hss7sjnih7&u=regio36&exp=1798245400&sig=6c7f9da0e66d50939998ab9f12da6acd2d55bdc96a5adac1bc5ace8d297524f1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bxosyf2i3o51.png" tvg-type="movie" group-title="Movies: Clásicos",La 8ª Noche (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=bxosyf2i3o51&u=regio36&exp=1798214863&sig=e0d6e598e2f3a90dbc4a60c497e9af0f20ab04a99604b3bd69902d08b5b6ca6a
+https://srregio.online/php/regioflix.php?play=1&id=bxosyf2i3o51&u=regio36&exp=1798245400&sig=7dac595e8d4f398d56295c14929e5508ed3b6fb9ea0ad6e97002cd1471f191eb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ftt6fuv3f2zu.png" tvg-type="movie" group-title="Movies: Clásicos",La Bamba (1987) (1987)
-https://srregio.online/php/regioflix.php?play=1&id=ftt6fuv3f2zu&u=regio36&exp=1798214863&sig=fe34269f47e66b9e5117877522a84afa1bd4e3bc9932f6eefecf369ba2da495c
+https://srregio.online/php/regioflix.php?play=1&id=ftt6fuv3f2zu&u=regio36&exp=1798245400&sig=c956df97d58d6e4b220d28aef6e773eb5878590a827b69fa6ed4e43d05f27cba
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qkrrwrtl3t1i.png" tvg-type="movie" group-title="Movies: Clásicos",La captura (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=qkrrwrtl3t1i&u=regio36&exp=1798214863&sig=0c56baf7da2a6613051946b7c37935be571afdc223dc70861a9baed0a394c35c
+https://srregio.online/php/regioflix.php?play=1&id=qkrrwrtl3t1i&u=regio36&exp=1798245400&sig=75a27ca365900cfa889c3c7f87b2adc945ae3c0f709c29182cd3af08f5d0d4b5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vvm547hej28p.png" tvg-type="movie" group-title="Movies: Clásicos",La carga más preciada (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=vvm547hej28p&u=regio36&exp=1798214863&sig=1c8373edc8df9816c91e2ed060e61f7f0aee7aaf06cb9691a376195c5b633fe3
+https://srregio.online/php/regioflix.php?play=1&id=vvm547hej28p&u=regio36&exp=1798245400&sig=76b7cd76bcc056edc8483f0586132fbd18c5aa315037a4bc61d243999d4ead45
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hj7fgnpcg2cb.png" tvg-type="movie" group-title="Movies: Clásicos",La Casa del Lago (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=hj7fgnpcg2cb&u=regio36&exp=1798214863&sig=d40d9e7263a7666616b5ff74d572c92a2a46f620ba776985f2d59939313b968c
+https://srregio.online/php/regioflix.php?play=1&id=hj7fgnpcg2cb&u=regio36&exp=1798245400&sig=d5e5cb96afa67e7824e62e5131fbe8d1a9db1ddb91358875fd89ea545e8fbbe8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xw5infeh4ij3.png" tvg-type="movie" group-title="Movies: Clásicos",La casa sangrienta (2014) (2014)
-https://srregio.online/php/regioflix.php?play=1&id=xw5infeh4ij3&u=regio36&exp=1798214863&sig=dd10802b7cdb825173f2e35a6d97748b8bdfb1e873ebce6a2264dfc427abc0c6
+https://srregio.online/php/regioflix.php?play=1&id=xw5infeh4ij3&u=regio36&exp=1798245400&sig=bc79b16b65d07140a5f9b14f6b40f108fcdf34ff96363907b533ca6d07bda133
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8qk9cev8uoem.png" tvg-type="movie" group-title="Movies: Clásicos",La caída de la ballena (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=8qk9cev8uoem&u=regio36&exp=1798214863&sig=7b4514fe23527508bd79cc4498dbf5140c5ccb062216d15f14b48a472794e456
+https://srregio.online/php/regioflix.php?play=1&id=8qk9cev8uoem&u=regio36&exp=1798245400&sig=99346d910139ef182494003a79e52ad97ef369a12f67292cf1dc5b6f5d50b49c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qcvjfv2k8aff.png" tvg-type="movie" group-title="Movies: Clásicos",La chica terremoto (1972) (1972)
-https://srregio.online/php/regioflix.php?play=1&id=qcvjfv2k8aff&u=regio36&exp=1798214863&sig=71d3f72fc1a9aa093aa63fc54b0c2ceda9432a1a57c848ee7c155a248a25de74
+https://srregio.online/php/regioflix.php?play=1&id=qcvjfv2k8aff&u=regio36&exp=1798245400&sig=34f97058f35b84657d3c7d2a1d64939fa5628c168ad03ef1a0eb15c869ad77b7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/no2ojq5cz3km.png" tvg-type="movie" group-title="Movies: Clásicos",La dama del cielo (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=no2ojq5cz3km&u=regio36&exp=1798214863&sig=26e1738acda9e078ef3d809d4d797bddd3139cf2bad3730073432bff9af8cfe7
+https://srregio.online/php/regioflix.php?play=1&id=no2ojq5cz3km&u=regio36&exp=1798245400&sig=c718b5fdfe60964e76f8e0382e20e143acee412f33d8bc1b06b608f3ce4f64cc
 #EXTINF:-1 tvg-logo="https://i.imgur.com/y3s7r4uat89k.png" tvg-type="movie" group-title="Movies: Clásicos",La duquesa vengadora (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=y3s7r4uat89k&u=regio36&exp=1798214863&sig=8db528fe9231aedb5129715b4535fdfe76f14754f77ad283a023225a8ce22d2a
+https://srregio.online/php/regioflix.php?play=1&id=y3s7r4uat89k&u=regio36&exp=1798245400&sig=af172fbd6372babf1612d2d51c2027a98113c0e104b53e4f2f48c18f6840daa1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pp2z1h840oso.png" tvg-type="movie" group-title="Movies: Clásicos",La envidia mata (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=pp2z1h840oso&u=regio36&exp=1798214863&sig=d6c0bde0e05ddcef212b2e25cf5bc854a2dda6d7f12ee5ebdb7eb5c8c7e40c76
+https://srregio.online/php/regioflix.php?play=1&id=pp2z1h840oso&u=regio36&exp=1798245400&sig=70a7b82125819776ad840db2200fea6858fe83d8f46382c84131edbe51bcabe6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u5vyyv2oc6ds.png" tvg-type="movie" group-title="Movies: Clásicos",La Estafa Maestra (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=u5vyyv2oc6ds&u=regio36&exp=1798214863&sig=01866150255cbb746ea093736dea34e356f8afa1137c3548a26eab2db1ebae46
+https://srregio.online/php/regioflix.php?play=1&id=u5vyyv2oc6ds&u=regio36&exp=1798245400&sig=e429c4e4377695eaf932a8a99149b125bccc579e5cfc314a8901bc988c74abac
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w57f6358kum1.png" tvg-type="movie" group-title="Movies: Clásicos",La familia Mitchell vs. las máquinas (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=w57f6358kum1&u=regio36&exp=1798214863&sig=4536dde6b4666638045dc101227d3d40fe8c14b01fe71e0bffd66f182900368f
+https://srregio.online/php/regioflix.php?play=1&id=w57f6358kum1&u=regio36&exp=1798245400&sig=23bf162679d958296662dc7bab96f9b69da0b5f452e17fa1c54b195af3857221
 #EXTINF:-1 tvg-logo="https://i.imgur.com/su5neszijuj9.png" tvg-type="movie" group-title="Movies: Clásicos",La Furia de los Thundermans (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=su5neszijuj9&u=regio36&exp=1798214863&sig=1d07f472703f559bc27a0c5c8f96fa3360d96d639ac4b47e9138e396c479fe94
+https://srregio.online/php/regioflix.php?play=1&id=su5neszijuj9&u=regio36&exp=1798245400&sig=43d5747eadec1c79f44602bd556bb6d370c3c7a7c260bef45a9a7b3fe34cc50b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xevupgrizv6z.png" tvg-type="movie" group-title="Movies: Clásicos",La galerista (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=xevupgrizv6z&u=regio36&exp=1798214863&sig=036b7e62080b100231cbe6ed9704bee8d64a6e1e47df9959ca02504016823d93
+https://srregio.online/php/regioflix.php?play=1&id=xevupgrizv6z&u=regio36&exp=1798245400&sig=b213b66d630dcd30e737898372c8257208302489389106b210014fccc1e1a7f3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5nyyap3qwrqj.png" tvg-type="movie" group-title="Movies: Clásicos",La guardería de Papá (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=5nyyap3qwrqj&u=regio36&exp=1798214863&sig=49b6648277243da9b95e85c898409d93d59b8cbca5f3e0e1aac5272af0d81567
+https://srregio.online/php/regioflix.php?play=1&id=5nyyap3qwrqj&u=regio36&exp=1798245400&sig=85e7880912ba4a1aeb251499d6f90450da2276995a337c35d53e60014275a7c5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sqprm1th0g8j.png" tvg-type="movie" group-title="Movies: Clásicos",La guerra de los mundos (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=sqprm1th0g8j&u=regio36&exp=1798214863&sig=9ce67284883b28deceb4e2e802b1835fab308f68448b68764b4bf66f17d2c463
+https://srregio.online/php/regioflix.php?play=1&id=sqprm1th0g8j&u=regio36&exp=1798245400&sig=6f601e6224421fccacf99487d248ccfc9dc8bc81e14ba8ef1b455b3c8fe98369
 #EXTINF:-1 tvg-logo="https://i.imgur.com/smac23kzmbua.png" tvg-type="movie" group-title="Movies: Clásicos",La guerra de los últimos (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=smac23kzmbua&u=regio36&exp=1798214863&sig=6fc9c6f72159920cdb8cd50dca52dbc3a05fc62f6cd3fb84f25bc7dea708d985
+https://srregio.online/php/regioflix.php?play=1&id=smac23kzmbua&u=regio36&exp=1798245400&sig=1a0ebe38add4b5032eec7a43db309bfe57e1aa96ffdb2aacbdd7042e176d58e7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d15lpnn0c64w.png" tvg-type="movie" group-title="Movies: Clásicos",La hipótesis del amor (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=d15lpnn0c64w&u=regio36&exp=1798214863&sig=542356f181e8865c79580c0e1c03f71ae3dddf0a2adb919bf2f2cd233517d55f
+https://srregio.online/php/regioflix.php?play=1&id=d15lpnn0c64w&u=regio36&exp=1798245400&sig=fa770c8bff7c8cf5d6535d5118a8d5d90c9aa0608d4707729397a9271a84f0d0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/teopokwdht9w.png" tvg-type="movie" group-title="Movies: Clásicos",La isla olvidada (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=teopokwdht9w&u=regio36&exp=1798214863&sig=45f7c59fe6a991e974dd1621e964b252b38194ebf9a309d6c22456757148fb9c
+https://srregio.online/php/regioflix.php?play=1&id=teopokwdht9w&u=regio36&exp=1798245400&sig=7af668814223902aec414bec5e2d0febc5fc1183476b11b4142b77e8f6e8f23d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w0qt9aql3lx7.png" tvg-type="movie" group-title="Movies: Clásicos",La Ley de Herodes (1999) (1999)
-https://srregio.online/php/regioflix.php?play=1&id=w0qt9aql3lx7&u=regio36&exp=1798214863&sig=d38ee473283028264d37966ed6e40df1a75d6d6f0a0e5a47e09d137ce2721fa6
+https://srregio.online/php/regioflix.php?play=1&id=w0qt9aql3lx7&u=regio36&exp=1798245400&sig=f8a35b5628df682ac0f81b2639b4906df46b86fc629ae458f4e7f788b7458ed3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wy9dajqn7yqf.png" tvg-type="movie" group-title="Movies: Clásicos",La leyenda de Saint Joseph (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=wy9dajqn7yqf&u=regio36&exp=1798214863&sig=695c98d5607b1865e6ed0871eb3227532042ddb706ffba141a933c8c699cbc5f
+https://srregio.online/php/regioflix.php?play=1&id=wy9dajqn7yqf&u=regio36&exp=1798245400&sig=4e4b99492e9e3aba923bdc2d79de86104c425a6376788a80ae84d902f28387f8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hw5kjtl9tri9.png" tvg-type="movie" group-title="Movies: Clásicos",La leyenda del indomable (1967) (1967)
-https://srregio.online/php/regioflix.php?play=1&id=hw5kjtl9tri9&u=regio36&exp=1798214863&sig=c9bd679f932dd3c09ac40d22cd4ee1faf21b2b8c4b5280928e33d56ea2bcd7c2
+https://srregio.online/php/regioflix.php?play=1&id=hw5kjtl9tri9&u=regio36&exp=1798245400&sig=6c665d36686963b5c41c784261d4b4c66b5317cf34466318920915520b5b8eb1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ovdbg0o4ae3k.png" tvg-type="movie" group-title="Movies: Clásicos",La Mafia No Perdona (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=ovdbg0o4ae3k&u=regio36&exp=1798214863&sig=5d6588308d64e14a99e2986c9fe049777e85a73b10a7729137635b1f5922f53c
+https://srregio.online/php/regioflix.php?play=1&id=ovdbg0o4ae3k&u=regio36&exp=1798245400&sig=5321aa2709bd7231bcb54cc7820b882b8e3cfd2724800ddb889f19b0d5ccb5de
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fvyhj4pyxyak.png" tvg-type="movie" group-title="Movies: Clásicos",La manzana podrida (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=fvyhj4pyxyak&u=regio36&exp=1798214863&sig=81ab3a16f48c35129a66f30d1b51d26b0e36b8bc106f95b17e5afc41e6969850
+https://srregio.online/php/regioflix.php?play=1&id=fvyhj4pyxyak&u=regio36&exp=1798245400&sig=16fdd4513a901fddafc0255043a893531c8e0d8d4eea0c586c19c27498d633fb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gjtkg38deguk.png" tvg-type="movie" group-title="Movies: Clásicos",La marca de la horca (1968) (1968)
-https://srregio.online/php/regioflix.php?play=1&id=gjtkg38deguk&u=regio36&exp=1798214863&sig=83dc19824c70a34eb77c8ee170161f6b99e13d98488f0441cd2dfa5095efdfdf
+https://srregio.online/php/regioflix.php?play=1&id=gjtkg38deguk&u=regio36&exp=1798245400&sig=f4f3bec5a7f422e15e3fa31536900ba2afe7e2d24a8d5ce9c8b0083988089304
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9y15avvii4bj.png" tvg-type="movie" group-title="Movies: Clásicos",La Navidad de Ángela (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=9y15avvii4bj&u=regio36&exp=1798214863&sig=96a98fb4b7dce1b891f50ba16c9ff7622544c809d62477dc29187c53878c97bc
+https://srregio.online/php/regioflix.php?play=1&id=9y15avvii4bj&u=regio36&exp=1798245400&sig=785b847b488b15bf70eaddd5d4ef1d47790039e23fd49cfb219e3795cf0ef39e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n74ixjw4gkhz.png" tvg-type="movie" group-title="Movies: Clásicos",La noche del demonio: Están entre nosotros (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=n74ixjw4gkhz&u=regio36&exp=1798214863&sig=9a71257a19ef02610109441b3e92adeae2520d98b9073aa9e35029c65ea82181
+https://srregio.online/php/regioflix.php?play=1&id=n74ixjw4gkhz&u=regio36&exp=1798245400&sig=1772b9dbd35a4c418689aa70447f0ef1d3b911c418d2f5032ad6cfb9cee4721e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yyqv5s28xt4l.png" tvg-type="movie" group-title="Movies: Clásicos",La novicia rebelde (1965) (1965)
-https://srregio.online/php/regioflix.php?play=1&id=yyqv5s28xt4l&u=regio36&exp=1798214863&sig=487f84ae44b4eaf727a33b715a8577f107e5c69d73d4d3e7c13b580b4a69e1f3
+https://srregio.online/php/regioflix.php?play=1&id=yyqv5s28xt4l&u=regio36&exp=1798245400&sig=59e478c009ade6972e25836cb6026a331ee206ca1355b191ffa4bf6071638ec1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m62pdrnlvwpw.png" tvg-type="movie" group-title="Movies: Clásicos",La Odisea (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=m62pdrnlvwpw&u=regio36&exp=1798214863&sig=53b7f30d11aa9770c836ac64b211ccc9dfa4b74c75a5bbdd380cae6c42ca8a79
+https://srregio.online/php/regioflix.php?play=1&id=m62pdrnlvwpw&u=regio36&exp=1798245400&sig=da8caeaa18206d8952105378a7a8001423af47305e4da17df644628756eab2ab
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4k32yd3gqmcj.png" tvg-type="movie" group-title="Movies: Clásicos",La Odisea: El Regreso (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=4k32yd3gqmcj&u=regio36&exp=1798214863&sig=bcc63abf0574e322d1c431d25ab327377ca77bdfcc7fcd39172ee2ab835765cc
+https://srregio.online/php/regioflix.php?play=1&id=4k32yd3gqmcj&u=regio36&exp=1798245400&sig=b5cb513e2158ffde09a222d98aa6a83cef6f3d893e8f9acea18841c36d479f5b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cuhs135ofznv.png" tvg-type="movie" group-title="Movies: Clásicos",La Pandilla Newton (1998) (1998)
-https://srregio.online/php/regioflix.php?play=1&id=cuhs135ofznv&u=regio36&exp=1798214863&sig=9b045f5feef55f36236d01d5956dd48cd0e0d879f72064af95dbc056c87bf121
+https://srregio.online/php/regioflix.php?play=1&id=cuhs135ofznv&u=regio36&exp=1798245400&sig=55a5b578f8a7259c23927db2e2f721cf34ce1a8bafaf0543348151306e03fe96
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0fut5mtisqd5.png" tvg-type="movie" group-title="Movies: Clásicos",La razón de estar contigo: Una Navidad perfecta (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=0fut5mtisqd5&u=regio36&exp=1798214863&sig=f6d28807bef0a532d9bf89a7b90fcd8b42629c5825d5e16ab1f458f36a510b6b
+https://srregio.online/php/regioflix.php?play=1&id=0fut5mtisqd5&u=regio36&exp=1798245400&sig=690a00cf63423d40c13c536ad73d89ce44d13bc340a5809c850c89170c4ea614
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pm11x13726qa.png" tvg-type="movie" group-title="Movies: Clásicos",La red del tráfico (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=pm11x13726qa&u=regio36&exp=1798214863&sig=3c0ee6d41c8e305f0cf25debdd08a2b6c60115488b22b4e8b833191ef96e4efc
+https://srregio.online/php/regioflix.php?play=1&id=pm11x13726qa&u=regio36&exp=1798245400&sig=8e9f8e07b2db9d6e5c062791388f064bf353d18337072b4b9e986b4c055bd464
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cd1t3c1p8l9a.png" tvg-type="movie" group-title="Movies: Clásicos",La reunión del diablo (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=cd1t3c1p8l9a&u=regio36&exp=1798214863&sig=1a695ae35c9f66892b8a5089b6d5ba189ec8341970291859ba1e33b17e720de8
+https://srregio.online/php/regioflix.php?play=1&id=cd1t3c1p8l9a&u=regio36&exp=1798245400&sig=d2165d867d2fb59814de05175c6c70ee9d5491e1e5b405b4920b898899ea071b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r53rmiao7d99.png" tvg-type="movie" group-title="Movies: Clásicos",La Revolución Rumana (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=r53rmiao7d99&u=regio36&exp=1798214863&sig=70fc15082e993061f87f0cbb49abe2d6729e61676d15aaf7b7d4565893413554
+https://srregio.online/php/regioflix.php?play=1&id=r53rmiao7d99&u=regio36&exp=1798245400&sig=12f47935367fc0a6675392d22f04bf592edd7aea16aee1e3f13c442b29602501
 #EXTINF:-1 tvg-logo="https://i.imgur.com/la1mgxfh7h3o.png" tvg-type="movie" group-title="Movies: Clásicos",La tienda (1993) (1993)
-https://srregio.online/php/regioflix.php?play=1&id=la1mgxfh7h3o&u=regio36&exp=1798214863&sig=9d7a2d1374b619babfa01b404ab53c83c865760f09bf2649469d5e29b4ef5f00
+https://srregio.online/php/regioflix.php?play=1&id=la1mgxfh7h3o&u=regio36&exp=1798245400&sig=a15f157f19656a0eeae0af00b6eda0db4122cc0740b567a7e41fa00bb6fce542
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zgmtm5haol4j.png" tvg-type="movie" group-title="Movies: Clásicos",La Ultima Escena [Öngörü] (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=zgmtm5haol4j&u=regio36&exp=1798214863&sig=bc2606758a6d6bfc68ae1126ea8e7ba3a041c8727d6fbb913a80249ec0e177e1
+https://srregio.online/php/regioflix.php?play=1&id=zgmtm5haol4j&u=regio36&exp=1798245400&sig=6e8685669e56eb3f8218fb021b13f2a4a185f307236a79df01e012cd1f3d87a6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xs4jes9pmf9f.png" tvg-type="movie" group-title="Movies: Clásicos",La vendedora de rosas (1998) (1998)
-https://srregio.online/php/regioflix.php?play=1&id=xs4jes9pmf9f&u=regio36&exp=1798214863&sig=6192cba8d9833859f07666f190688ecc0224b135445e251d31b8bd96c3f76afc
+https://srregio.online/php/regioflix.php?play=1&id=xs4jes9pmf9f&u=regio36&exp=1798245400&sig=a772538fec3c30bf9f7995c80eef5670c00455af2f909621e8113bfb68460968
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qf34vhlpvzht.png" tvg-type="movie" group-title="Movies: Clásicos",Lara Croft: Tomb Raider (2001) (2001)
-https://srregio.online/php/regioflix.php?play=1&id=qf34vhlpvzht&u=regio36&exp=1798214863&sig=6bc931b0f19276ccba8e6a508c2ccfd9089a2e19a168a0f730a3a1856d2986e5
+https://srregio.online/php/regioflix.php?play=1&id=qf34vhlpvzht&u=regio36&exp=1798245400&sig=4e041ebf9fab44661ce09f6387a6830c627afbb4759c530e4b90e8b65cf83447
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6pwm6pdlqqfy.png" tvg-type="movie" group-title="Movies: Clásicos",Las locuras de mi novia feminista (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=6pwm6pdlqqfy&u=regio36&exp=1798214863&sig=e3b43e4f99805e55c0ef48b3e46ebc9af97ceb467bf323f0f87013186b48d091
+https://srregio.online/php/regioflix.php?play=1&id=6pwm6pdlqqfy&u=regio36&exp=1798245400&sig=6c830133e0171dd5eade47dfdb191715cc07d6cb22eae47bc0179acbc67b1ef7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/b0mppphlt0o3.png" tvg-type="movie" group-title="Movies: Clásicos",Las Mejores (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=b0mppphlt0o3&u=regio36&exp=1798214863&sig=c715356d4ef38f0bfc5bbe8c346bebbd09b65945c006c5973f664d8db3b5bf8e
+https://srregio.online/php/regioflix.php?play=1&id=b0mppphlt0o3&u=regio36&exp=1798245400&sig=a1a6bce0b87ea9a2beec6fd2f93ca779ffc11eaaa1ce546613c6c2cb9df783cd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tomn7ghj1bqe.png" tvg-type="movie" group-title="Movies: Clásicos",LEGO Star Wars: The Mandalorian (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=tomn7ghj1bqe&u=regio36&exp=1798214863&sig=ee6bc378d7237c464a9dd79f48f5def7158b5d260766ad5b5d659cbc9695ae88
+https://srregio.online/php/regioflix.php?play=1&id=tomn7ghj1bqe&u=regio36&exp=1798245400&sig=06c05ab8665732545efea293c619a504cacda027cc9c4a005da316893b809faa
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rd1trnvf6c0k.png" tvg-type="movie" group-title="Movies: Clásicos",Llamado nocturno (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=rd1trnvf6c0k&u=regio36&exp=1798214863&sig=0d7548c478736466dd13a7da838d0ce117311f43f1717ae2de1c6f97f76a842e
+https://srregio.online/php/regioflix.php?play=1&id=rd1trnvf6c0k&u=regio36&exp=1798245400&sig=90c36f68450e37ccaf487e23e70611391bb8ae0925c63b52266e3ae1b48418a3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ttckprw5y20c.png" tvg-type="movie" group-title="Movies: Clásicos",Lo dejamos acá (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ttckprw5y20c&u=regio36&exp=1798214863&sig=21f91b235ae86e2f27c38f3993dfbef2fac8d9ac8cac937d5888d3da443896ad
+https://srregio.online/php/regioflix.php?play=1&id=ttckprw5y20c&u=regio36&exp=1798245400&sig=b8aad976c4ff684b68c33635eb6a84b061aa8921fa67282ab832f4d50adda2fb
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nx4bi9infnd1.png" tvg-type="movie" group-title="Movies: Clásicos",Locura de amor en Las Vegas (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=nx4bi9infnd1&u=regio36&exp=1798214863&sig=d463a5c7e1a9dcfa751f3e0fa9eecbc715165ea3844458e98c129f0afd6ba2b5
+https://srregio.online/php/regioflix.php?play=1&id=nx4bi9infnd1&u=regio36&exp=1798245400&sig=09447182190b769d813deea8e68d02fe44a189fdcc5c8378894a6eaed1deea8f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7xa5sq19z0t7.png" tvg-type="movie" group-title="Movies: Clásicos",Los Hermanos Grimm (2005) (2005)
-https://srregio.online/php/regioflix.php?play=1&id=7xa5sq19z0t7&u=regio36&exp=1798214863&sig=601494fbcad23430b704df7464924afbf12b6246f2429082315f3cca7e27e771
+https://srregio.online/php/regioflix.php?play=1&id=7xa5sq19z0t7&u=regio36&exp=1798245400&sig=feed4562857707817b33f3e74121ff24b262a3fccf8210b2307606b5e1f60be9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m9l679zadwgc.png" tvg-type="movie" group-title="Movies: Clásicos",Los Jovenes Titanes: Misión Tokio (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=m9l679zadwgc&u=regio36&exp=1798214863&sig=322fb0167655757b810541006692fd1e587f7bdc55085d7fef16c67d12c883c6
+https://srregio.online/php/regioflix.php?play=1&id=m9l679zadwgc&u=regio36&exp=1798245400&sig=79e4469c3c4a622edb697cd7d3f5e54b191264edbcfbb4e950ad3c893e083cbc
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7q1gmqn0ffl9.png" tvg-type="movie" group-title="Movies: Clásicos",Los Radley (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=7q1gmqn0ffl9&u=regio36&exp=1798214863&sig=86d05b8b22dec19a287a6e09647096482e87c20c2576b40b1d18970e465d5127
+https://srregio.online/php/regioflix.php?play=1&id=7q1gmqn0ffl9&u=regio36&exp=1798245400&sig=4e4041a2d47af70377a3eb1a8489a3c85f1c0589b57836190df41b83d375cc67
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t4n193bgqd8u.png" tvg-type="movie" group-title="Movies: Clásicos",Los Simpson: Extreme Makeover: Edición Homero (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=t4n193bgqd8u&u=regio36&exp=1798214863&sig=c6a97a70a2b9842e959bc0578bf18e016248fbda227c6e6abe5b8da03193ff6f
+https://srregio.online/php/regioflix.php?play=1&id=t4n193bgqd8u&u=regio36&exp=1798245400&sig=570cae1aef158546306ac59cd4f5e2fd2f916301cbd6b8fda687295669c25920
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n1y8pdhcw20s.png" tvg-type="movie" group-title="Movies: Clásicos",Los Tres Mosqueteros (1942) (1942)
-https://srregio.online/php/regioflix.php?play=1&id=n1y8pdhcw20s&u=regio36&exp=1798214863&sig=14e4f0834b873640942f5a3725bd61fddacb4ddf96e9da28c3859e439c0f8c05
+https://srregio.online/php/regioflix.php?play=1&id=n1y8pdhcw20s&u=regio36&exp=1798245400&sig=f3ce0a4c9b6012c306167cd157167f18d41818a2c89329d44acec9f1c483d5f9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4p3cxmudebdq.png" tvg-type="movie" group-title="Movies: Clásicos",Los Voyeristas (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=4p3cxmudebdq&u=regio36&exp=1798214863&sig=26d93eb2319a49bdc8f77da80e8106c8c2fcead5be951300719c3fd9cbacb370
+https://srregio.online/php/regioflix.php?play=1&id=4p3cxmudebdq&u=regio36&exp=1798245400&sig=783d2d1919b4d197b5621e606db4ce3e861aba18f03a30a9fe0d07e71bb3c68c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mmdn5c2d9r94.png" tvg-type="movie" group-title="Movies: Clásicos",Lucha por la libertad (2016) (2016)
-https://srregio.online/php/regioflix.php?play=1&id=mmdn5c2d9r94&u=regio36&exp=1798214863&sig=6f7835cd67454bc8ecee391561b5d40c45300a076239de29f4f596cca7eb70ab
+https://srregio.online/php/regioflix.php?play=1&id=mmdn5c2d9r94&u=regio36&exp=1798245400&sig=90076bd97045a9e567a881cbf596bf4368f158835c523795478cb434816c11a9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cgs16dpeqv0k.png" tvg-type="movie" group-title="Movies: Clásicos",Lulu es una rinoceronte (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=cgs16dpeqv0k&u=regio36&exp=1798214863&sig=76aeed100420d8af39393de239b58f1f89760e2a2f5d4a5bb7c95b810653e39a
+https://srregio.online/php/regioflix.php?play=1&id=cgs16dpeqv0k&u=regio36&exp=1798245400&sig=fe240462c2a619aaaaedb692a51803335fd5e191d66da469708aed270e4a616e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h5hdebq7cuvi.png" tvg-type="movie" group-title="Movies: Clásicos",Madden (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=h5hdebq7cuvi&u=regio36&exp=1798214863&sig=f60e4025bafd41d0bc8fee04a350ae156533634e64f47abce4f295a5f6c88790
+https://srregio.online/php/regioflix.php?play=1&id=h5hdebq7cuvi&u=regio36&exp=1798245400&sig=e0e1966350c3fce755dc3ca768d9788951f5a94831bc2597986d9f154a76ba3c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7t0r7ooe2llz.png" tvg-type="movie" group-title="Movies: Clásicos",Madre siniestra (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=7t0r7ooe2llz&u=regio36&exp=1798214863&sig=efaec2a0a4219cfa0cfb30bde97f5e4032776888de3ac9f86c5ac6f5f7afbaf9
+https://srregio.online/php/regioflix.php?play=1&id=7t0r7ooe2llz&u=regio36&exp=1798245400&sig=1db3eb30b99a94eedbd1f5cdd28f3c8d9516dfbda885311ec94f06c29f7bae7d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6gdsw2rburhg.png" tvg-type="movie" group-title="Movies: Clásicos",Maggie Moore(s) (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=6gdsw2rburhg&u=regio36&exp=1798214863&sig=d4095006eff22e8d433525a8cebba1c79fdbc02b95ea3a790139dc70fac3724d
+https://srregio.online/php/regioflix.php?play=1&id=6gdsw2rburhg&u=regio36&exp=1798245400&sig=3aa3d54d255e9af4395f8cf4d6775ccd6b3678af2638f8635c7b4f99fd83f657
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g6898q7isuuy.png" tvg-type="movie" group-title="Movies: Clásicos",Maldito 2: El ritual (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=g6898q7isuuy&u=regio36&exp=1798214863&sig=e6f01f0d7054b9e0d027fd401c51b38a8bfe8ef5309d324418b424d8dc6d0101
+https://srregio.online/php/regioflix.php?play=1&id=g6898q7isuuy&u=regio36&exp=1798245400&sig=e39d4b5146624d7fee0bf766dc2ecc8757156196a6777a53a009dcaed036f3ed
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qksnalykhcro.png" tvg-type="movie" group-title="Movies: Clásicos",Marcas del pasado (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=qksnalykhcro&u=regio36&exp=1798214863&sig=d117156c123391d6ec712e6698993c9df0750dce53428a13c2cd4567d4d6ae0c
+https://srregio.online/php/regioflix.php?play=1&id=qksnalykhcro&u=regio36&exp=1798245400&sig=fb873089aa7b15a44b969af82235e2dcd80a2f95f41dd4933ebf9aa35a8f0a2b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/05je2ur48lss.png" tvg-type="movie" group-title="Movies: Clásicos",Maria llena eres de gracia (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=05je2ur48lss&u=regio36&exp=1798214863&sig=6f72530d63fa372c1d769ba5bdc54f51f59750de6201d5c34d4d1b9fbdf01907
+https://srregio.online/php/regioflix.php?play=1&id=05je2ur48lss&u=regio36&exp=1798245400&sig=96f9edb811a27b9d57a63cdc19a3322a387646bf82cc5267689b1e209d6f8574
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0jsitf3w94o0.png" tvg-type="movie" group-title="Movies: Clásicos",Marte Necesita Mamás (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=0jsitf3w94o0&u=regio36&exp=1798214863&sig=42173b3ca7e70a71000c97ac894903afdd50993022b76854c9d149ede40e1110
+https://srregio.online/php/regioflix.php?play=1&id=0jsitf3w94o0&u=regio36&exp=1798245400&sig=db083b63a507732bd3808393497ce44dcd03b1ad71ebd55121c765d40c76af59
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j4bnboyd8pim.png" tvg-type="movie" group-title="Movies: Clásicos",Masacre en Nueva York (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=j4bnboyd8pim&u=regio36&exp=1798214863&sig=3972676406044327ad888e3c926ff88c5433c68a2686cfede592324f7b2cd946
+https://srregio.online/php/regioflix.php?play=1&id=j4bnboyd8pim&u=regio36&exp=1798245400&sig=d4e7871c1789d8ba86b075f00cdcb3bcc19ea54a78f1deb466da45e24f4a4fa6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pantyqatlxa2.png" tvg-type="movie" group-title="Movies: Clásicos",Masterplan (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=pantyqatlxa2&u=regio36&exp=1798214863&sig=e608212b7f877c3a6e191445e4cfa90bb0424bb5ac3f8487e665c6a468e3554e
+https://srregio.online/php/regioflix.php?play=1&id=pantyqatlxa2&u=regio36&exp=1798245400&sig=744c9137825984fa4546514be30114716c21b1d608ab4105ae7292b1e6911d5d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tjpj7moocbk2.png" tvg-type="movie" group-title="Movies: Clásicos",Matchbox: La película (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=tjpj7moocbk2&u=regio36&exp=1798214863&sig=89dafcf9937026b9e746721f96da162391b8869ab372603e1532b72cdc5f7c61
+https://srregio.online/php/regioflix.php?play=1&id=tjpj7moocbk2&u=regio36&exp=1798245400&sig=d3c72dafffe9055959b1d52eccdfe89b18d8b9e917adbc6985dd524927a71e1b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9jznqrxtgrm1.png" tvg-type="movie" group-title="Movies: Clásicos",Mayday (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=9jznqrxtgrm1&u=regio36&exp=1798214863&sig=df713c48cc56386f2b714ba89b8ef70de9546fcac49cf5f7374ef255e380a9fb
+https://srregio.online/php/regioflix.php?play=1&id=9jznqrxtgrm1&u=regio36&exp=1798245400&sig=fa63ed9b04f15ba096925b0cf6aeedb14f5a7d86bc9ad5c62f036b0a3a408b5a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1nphuj7vgn51.png" tvg-type="movie" group-title="Movies: Clásicos",Mazel Tov (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=1nphuj7vgn51&u=regio36&exp=1798214863&sig=daaeac72405ecce0fe8591f58ea720c9c54c4cd54b8e0b8a65ec216aea7f04c5
+https://srregio.online/php/regioflix.php?play=1&id=1nphuj7vgn51&u=regio36&exp=1798245400&sig=fda09d278b6234ad626d84c01f8457a9c4ea0248fffa9cadda9c1e28830d0a1f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s2n49zl7lplv.png" tvg-type="movie" group-title="Movies: Clásicos",Mensaje en una botella (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=s2n49zl7lplv&u=regio36&exp=1798214863&sig=3aec4bf44c82897f7541ca9c70b5fa322c3b307a471f40c1ec709bb5e57094f7
+https://srregio.online/php/regioflix.php?play=1&id=s2n49zl7lplv&u=regio36&exp=1798245400&sig=0dc93322f1a1cb824212df9339fc9d42a0accb7ffdb01266c19b4312df6480a5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ibu3s4c7ouii.png" tvg-type="movie" group-title="Movies: Clásicos",Mentes peligrosas (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=ibu3s4c7ouii&u=regio36&exp=1798214863&sig=2689c40008e53de035bbc3e734d637c6e90e3af8efed20e2b2849d630fcc7ca3
+https://srregio.online/php/regioflix.php?play=1&id=ibu3s4c7ouii&u=regio36&exp=1798245400&sig=4f85cef7425a60ccffa8a30c91b0ea2bcc2e529fc6fa9742e83f03902f4ed4b4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ngr5qlt4bmfa.png" tvg-type="movie" group-title="Movies: Clásicos",Mi mejor enemiga (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ngr5qlt4bmfa&u=regio36&exp=1798214863&sig=d68380144173386d21f6bf327ffccd143c3241a52424955c513b358c70d19072
+https://srregio.online/php/regioflix.php?play=1&id=ngr5qlt4bmfa&u=regio36&exp=1798245400&sig=1173100b656658f6266c4e4c8035b91761bf705a1ca32e2833bc78e547ff81d4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gdn8306o3jh9.png" tvg-type="movie" group-title="Movies: Clásicos",Mi Perfecto Ex (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=gdn8306o3jh9&u=regio36&exp=1798214863&sig=7be8af21d1f9da2bd9ea39af87d7f58acbbb947db1437c45f1a6435041685921
+https://srregio.online/php/regioflix.php?play=1&id=gdn8306o3jh9&u=regio36&exp=1798245400&sig=63eff8b3ca82ae4283f289d736fe8ab7b6ca41d3103ebbe37f930beaee717ee4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0aqpm07mnw2j.png" tvg-type="movie" group-title="Movies: Clásicos",Miami Vice (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=0aqpm07mnw2j&u=regio36&exp=1798214863&sig=6f04e63bad912aab40fe86fa2aab51146a92fb697b09e350e34c97967b190a93
+https://srregio.online/php/regioflix.php?play=1&id=0aqpm07mnw2j&u=regio36&exp=1798245400&sig=e1229417e539ece477f2564b2e4f5b7b93ab71280a5b39e248ef2f37e8d5b205
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6wv0nl4ypfeg.png" tvg-type="movie" group-title="Movies: Clásicos",Mickey y sus amigos juntos otra Navidad (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=6wv0nl4ypfeg&u=regio36&exp=1798214863&sig=51062e0ee74f7fc52ff4d5aba9d8170e3258ddab759a6816de462114ec28620a
+https://srregio.online/php/regioflix.php?play=1&id=6wv0nl4ypfeg&u=regio36&exp=1798245400&sig=2556054b1993e8f6f317bc18773485a41f2e5fdd91855c0342de95894a48fda2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0uaoohni1llm.png" tvg-type="movie" group-title="Movies: Clásicos",Mickey: Mi pobre angelito (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=0uaoohni1llm&u=regio36&exp=1798214863&sig=589ebfe8d7097dba37aefadcb57bda400cfa200f26b7ad259739183528ffe4de
+https://srregio.online/php/regioflix.php?play=1&id=0uaoohni1llm&u=regio36&exp=1798245400&sig=93b06f40f4484fb9e25afe3f0516571883a2c0bf830bf40a64cfe800f030bbb8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/425xdmkn0kbc.png" tvg-type="movie" group-title="Movies: Clásicos",Milagros: Una osa extraordinaria (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=425xdmkn0kbc&u=regio36&exp=1798214863&sig=b0b1617c074d483bc9f273f64929e150b5f741a720eb01620d436b3d6b72ae12
+https://srregio.online/php/regioflix.php?play=1&id=425xdmkn0kbc&u=regio36&exp=1798245400&sig=2bd60325e70e9a7b2b9fd7b6c40457a3553a0c57f969802a2f5645a2f498bdb6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s1tn7nk5gqfs.png" tvg-type="movie" group-title="Movies: Clásicos",Mini espías 3-D (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=s1tn7nk5gqfs&u=regio36&exp=1798214863&sig=c53fcb4a4c039abb69c90e80932b9dccd9d23c6c6c5cbc14c9b175359b05dbfd
+https://srregio.online/php/regioflix.php?play=1&id=s1tn7nk5gqfs&u=regio36&exp=1798245400&sig=11d2d7e7bfdb596a049d3715a2cd1e6ddc160d2db6aa48737956d6ae5a62ba1b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/huc6jdq76w31.png" tvg-type="movie" group-title="Movies: Clásicos",Mini espías 4: Los ladrones del tiempo (2011) (2011)
-https://srregio.online/php/regioflix.php?play=1&id=huc6jdq76w31&u=regio36&exp=1798214863&sig=31ca1af7be259774503696ed20a294112d57e273c899b23c2fcf59f29bf5bfba
+https://srregio.online/php/regioflix.php?play=1&id=huc6jdq76w31&u=regio36&exp=1798245400&sig=08b9ad0372e313aa995cd20bfff18b3d685dc42065a9f26c3d8a8fbe90c36d1b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hruec7kvjwq5.png" tvg-type="movie" group-title="Movies: Clásicos",Misión bolsa mágica (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=hruec7kvjwq5&u=regio36&exp=1798214863&sig=d6cb318a9c1c3dd2e6a8aa2af9b8d92590f19257989349b3f206a4905207aa6b
+https://srregio.online/php/regioflix.php?play=1&id=hruec7kvjwq5&u=regio36&exp=1798245400&sig=3c9765ea4107a6c05d707739014275243b7a54da090964e495eb147e885b1ec9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jx5wc0dwo9e5.png" tvg-type="movie" group-title="Movies: Clásicos",MK Ultra: Controlando mentes (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=jx5wc0dwo9e5&u=regio36&exp=1798214863&sig=02ee857bbbb1bdb61dd4e83d33278a9bc8aa1847279bdc40342451f5b43ae320
+https://srregio.online/php/regioflix.php?play=1&id=jx5wc0dwo9e5&u=regio36&exp=1798245400&sig=7a69779125b097eb4995d9caac3ae92a5398066fe863e0503c57df3828dc99e5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/p4pnkvi688f7.png" tvg-type="movie" group-title="Movies: Clásicos",Mniej obcy (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=p4pnkvi688f7&u=regio36&exp=1798214863&sig=6064721a673b26a4b708aad3345f6b098e1314773f9c0a866719444f663f6205
+https://srregio.online/php/regioflix.php?play=1&id=p4pnkvi688f7&u=regio36&exp=1798245400&sig=9807ab13366d2d495c05c7685f4d42238c9abd63394b029fbfa397f0ed43ee8d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rxqr2clfd240.png" tvg-type="movie" group-title="Movies: Clásicos",Moana (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=rxqr2clfd240&u=regio36&exp=1798214863&sig=5826acd6f457faf2ef3980c80e5cb84c61813411bb37989f0620ef91a2c7ccfe
+https://srregio.online/php/regioflix.php?play=1&id=rxqr2clfd240&u=regio36&exp=1798245400&sig=82aa757eca4fa4c6079f236cb4a2007ed98ab4680e88ac5aa4763892348b51a7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8mqktut2feba.png" tvg-type="movie" group-title="Movies: Clásicos",Mobile Suit Gundam Hathaway: El hechizo de una ninfa (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=8mqktut2feba&u=regio36&exp=1798214863&sig=ab73aded783b50105763e1d63da9f34e6d52abf4a07e574ab4b0cf77a2d4780e
+https://srregio.online/php/regioflix.php?play=1&id=8mqktut2feba&u=regio36&exp=1798245400&sig=d1fcef4fc1d6f6c6035f69b8550df749810016c35e5de9b025c5a13953ec9351
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i0hesxzvvo33.png" tvg-type="movie" group-title="Movies: Clásicos",Morirás en 6 horas (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=i0hesxzvvo33&u=regio36&exp=1798214863&sig=0ceb3ff29c19a076de6dfc84a18bbeaf849d7821d86b8c0329c8e6f3c8d5f0af
+https://srregio.online/php/regioflix.php?play=1&id=i0hesxzvvo33&u=regio36&exp=1798245400&sig=e696b0aed10e1ac9e7f094ec919d10f1c8d32b9f477b97e50a2526b5b04a70da
 #EXTINF:-1 tvg-logo="https://i.imgur.com/shtqnh2axgiq.png" tvg-type="movie" group-title="Movies: Clásicos",Mountainhead (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=shtqnh2axgiq&u=regio36&exp=1798214863&sig=ce3c086d7c861db9ffa1e5b2cbdfb36bff8b404718bb6465e68a262bda5c391c
+https://srregio.online/php/regioflix.php?play=1&id=shtqnh2axgiq&u=regio36&exp=1798245400&sig=d37239620a413aaddfa78913b3d68fbab9a2920f7cafcda96063ad3a1011a63a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4gdg66stmbt9.png" tvg-type="movie" group-title="Movies: Clásicos",Nada más que la verdad (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=4gdg66stmbt9&u=regio36&exp=1798214863&sig=2ac6ac1c89d0db655538957796e9f55ea807b31efc422ad0bc9b396356a04f3a
+https://srregio.online/php/regioflix.php?play=1&id=4gdg66stmbt9&u=regio36&exp=1798245400&sig=1ab1188fd3e2af2a1606c3293c83495a98efced171776d8d5de30d9e8f1788a0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/takik3q6mnlh.png" tvg-type="movie" group-title="Movies: Clásicos",Nahir (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=takik3q6mnlh&u=regio36&exp=1798214863&sig=289f43c3b9ad0301f98b9cbcd3a4eae33004f58250ddeee9824ccd2396df782c
+https://srregio.online/php/regioflix.php?play=1&id=takik3q6mnlh&u=regio36&exp=1798245400&sig=2d994c0b2e0656248a27be42d036d5718b4d37ed2fe12ab47d092a38bf9eb08b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cxbykq4cu4s6.png" tvg-type="movie" group-title="Movies: Clásicos",Ni sangre ni arena (1941) (1941)
-https://srregio.online/php/regioflix.php?play=1&id=cxbykq4cu4s6&u=regio36&exp=1798214863&sig=0d783d8e2c81f1e16db79ddead1f2f59913f89d977f90312c02f68b0d195ef1e
+https://srregio.online/php/regioflix.php?play=1&id=cxbykq4cu4s6&u=regio36&exp=1798245400&sig=6a74310fbd2756d4676df0e384139a2141b7b93af9e70f1aa4ded2413bf0f60f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5ksye5hzzlln.png" tvg-type="movie" group-title="Movies: Clásicos",No me olvides (2002) (2002)
-https://srregio.online/php/regioflix.php?play=1&id=5ksye5hzzlln&u=regio36&exp=1798214863&sig=63fff26802294f9148d39e8ee0003044bf242fd96719deca1686bf4a79b32a12
+https://srregio.online/php/regioflix.php?play=1&id=5ksye5hzzlln&u=regio36&exp=1798245400&sig=76c30aa2ee30a6952f381e1f5abd058e7656e6d702f96f9afcb00372d3708410
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rofvxhzcclqx.png" tvg-type="movie" group-title="Movies: Clásicos",No nos rendimos (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=rofvxhzcclqx&u=regio36&exp=1798214863&sig=cee905f8139e4675009dda96d96f137eb838f31f9953079841342251319119dd
+https://srregio.online/php/regioflix.php?play=1&id=rofvxhzcclqx&u=regio36&exp=1798245400&sig=278466e606282815b97028ccdde94f33fe07c10fb6cde41210822f508bd27c60
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bza6tq1udeho.png" tvg-type="movie" group-title="Movies: Clásicos",Noche sin paz (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=bza6tq1udeho&u=regio36&exp=1798214863&sig=dee9cef4392b76c1af3c77b851a47608a842eac65cb213db9ae7e17408454326
+https://srregio.online/php/regioflix.php?play=1&id=bza6tq1udeho&u=regio36&exp=1798245400&sig=7e8a092e9d60d76aaec2b210625940673afb44b0d2f5e9a565e10f2e7c8ded41
 #EXTINF:-1 tvg-logo="https://i.imgur.com/20ep9mbc20t7.png" tvg-type="movie" group-title="Movies: Clásicos",Nuestra Pandilla 2: Historia de un verano (2005) (2005)
-https://srregio.online/php/regioflix.php?play=1&id=20ep9mbc20t7&u=regio36&exp=1798214863&sig=5369d40b308217be67c8bc0936282d898797d9b2da31c0a19b3b1cd83e3ad14d
+https://srregio.online/php/regioflix.php?play=1&id=20ep9mbc20t7&u=regio36&exp=1798245400&sig=8096f951ee3bbee6bd904d79c5236543d21a924a5397b21b35a4c7a7d8b95d79
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0plxtk9pbt8a.png" tvg-type="movie" group-title="Movies: Clásicos",Obediencia Perfecta (2014) (2014)
-https://srregio.online/php/regioflix.php?play=1&id=0plxtk9pbt8a&u=regio36&exp=1798214863&sig=879c7f5a46339dd422ea68bce052616fa8bcc1cbe5f0855a2474cb8fe5863c8e
+https://srregio.online/php/regioflix.php?play=1&id=0plxtk9pbt8a&u=regio36&exp=1798245400&sig=07f7bc354746d049d908791065c9d549fca985ca5f47c6b583c934f6f69afd24
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qqkgtc5j94d3.png" tvg-type="movie" group-title="Movies: Clásicos",On the Fort Day of Christmas: A Bob's Burgers Holiday Short (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=qqkgtc5j94d3&u=regio36&exp=1798214863&sig=f1e9134814ff1f0fc4be0266d0d8b78e6eac5ceb8cd9fd2dfbd0313bb361f2e1
+https://srregio.online/php/regioflix.php?play=1&id=qqkgtc5j94d3&u=regio36&exp=1798245400&sig=505cd9adc5cf19972d9f916fb21e9a44bc0bc517ff668ffbc9ee4db48137b3c3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c2wtppbk6qft.png" tvg-type="movie" group-title="Movies: Clásicos",Orígenes secretos (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=c2wtppbk6qft&u=regio36&exp=1798214863&sig=d9fd2a30ac8c241e8773e167a6ae63c1e988a6f67bd3177e14dd1d47dde6427b
+https://srregio.online/php/regioflix.php?play=1&id=c2wtppbk6qft&u=regio36&exp=1798245400&sig=dfd50659a08954afe0cf3a3fca8644cd805c7047eba8d7242c35c36016c75bd7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/00pv04tolic2.png" tvg-type="movie" group-title="Movies: Clásicos",Otro amor fuera de tiempo (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=00pv04tolic2&u=regio36&exp=1798214863&sig=4661085cd881d5a0ae957813120c89418b813a768ff7f5239cb4663ee7442f97
+https://srregio.online/php/regioflix.php?play=1&id=00pv04tolic2&u=regio36&exp=1798245400&sig=7b4ddd6b6a8a7b7186bc71239eb27940d97b22f8f9c2e61b80e0eb1021004d9b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/29k9rik5qlno.png" tvg-type="movie" group-title="Movies: Clásicos",Pacifico (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=29k9rik5qlno&u=regio36&exp=1798214863&sig=0c16bbe4946bf8d5fddfa8f3c089fa3d5a75d7f7900037525425d4c7350094a6
+https://srregio.online/php/regioflix.php?play=1&id=29k9rik5qlno&u=regio36&exp=1798245400&sig=3937e0e90bf6cf0a8ab02fd4a2f1c211cf575b75f907856bc6b4217756b24fee
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1gbbuwotcqsw.png" tvg-type="movie" group-title="Movies: Clásicos",Pacto criminal (2015) (2015)
-https://srregio.online/php/regioflix.php?play=1&id=1gbbuwotcqsw&u=regio36&exp=1798214863&sig=64be4c2e153e6b4544b57646bda25fe7d6462ac50db4f1e9cffededa81fa0b31
+https://srregio.online/php/regioflix.php?play=1&id=1gbbuwotcqsw&u=regio36&exp=1798245400&sig=9994abe100eea339d9d0fc016be3dc5c83c5324536c77ba754bad674340a5f82
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eweiwpcfccsl.png" tvg-type="movie" group-title="Movies: Clásicos",Pacto siniestro (1951) (1951)
-https://srregio.online/php/regioflix.php?play=1&id=eweiwpcfccsl&u=regio36&exp=1798214863&sig=cf99ee7f86f458c7c5273b88c02996196632a1261d61628e862909afebdc0c0d
+https://srregio.online/php/regioflix.php?play=1&id=eweiwpcfccsl&u=regio36&exp=1798245400&sig=a1cccf070238e44cd7503f82a79842c8b1a517eaa67a4e914ee50c0d77692872
 #EXTINF:-1 tvg-logo="https://i.imgur.com/34naripqnep6.png" tvg-type="movie" group-title="Movies: Clásicos",Paw Patrol: La dino película (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=34naripqnep6&u=regio36&exp=1798214863&sig=8499df86712414b2d72f0a9e6f4fa2bb0ffc4f98bcdc5d72e68d22fd4dcb6b60
+https://srregio.online/php/regioflix.php?play=1&id=34naripqnep6&u=regio36&exp=1798245400&sig=ae9429bebfa7558178bbb18356ca45192e027def4a52f9a2112458bcdd2bff56
 #EXTINF:-1 tvg-logo="https://i.imgur.com/20ls07ugclbo.png" tvg-type="movie" group-title="Movies: Clásicos",Pelotas en juego (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=20ls07ugclbo&u=regio36&exp=1798214863&sig=bf21e8648de96b266d98ba7db597ab374a36e027e318af662b8b46186bfe746c
+https://srregio.online/php/regioflix.php?play=1&id=20ls07ugclbo&u=regio36&exp=1798245400&sig=aa8cd8508e3e8749cfe7fcd6e80fb6de6b2a5b9a7629c63dba7c2226861a5d11
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7e091mt5uxlt.png" tvg-type="movie" group-title="Movies: Clásicos",Pena de muerte (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=7e091mt5uxlt&u=regio36&exp=1798214863&sig=145a665c7fd8ff0d6693551f8510dd834fdb0e3e575a9310f871a64d178c1461
+https://srregio.online/php/regioflix.php?play=1&id=7e091mt5uxlt&u=regio36&exp=1798245400&sig=7954cf1c40fbc923583df4673255f68189f323a16fd5b533f96804b61dac8a5a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w8j0ftvu4ulh.png" tvg-type="movie" group-title="Movies: Clásicos",Perdido en la montaña (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=w8j0ftvu4ulh&u=regio36&exp=1798214863&sig=8a5f5bc8f054805d2c58f0ed37d9f9339b0c95b45a6e87353416416ba499a41b
+https://srregio.online/php/regioflix.php?play=1&id=w8j0ftvu4ulh&u=regio36&exp=1798245400&sig=ffdeac057dc776bac5d17f6369d721e102599a3a94ea1e3c769b252b054f1373
 #EXTINF:-1 tvg-logo="https://i.imgur.com/z08hh2v7g5b1.png" tvg-type="movie" group-title="Movies: Clásicos",Perdón en tiempos de guerra (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=z08hh2v7g5b1&u=regio36&exp=1798214863&sig=7d7c2d329ddd46303822df58f6d4658f7681a80703362d41b62e2204c87ceabd
+https://srregio.online/php/regioflix.php?play=1&id=z08hh2v7g5b1&u=regio36&exp=1798245400&sig=2ba09a97be62f1cc05421a78b0acc75a7da3326fe6bddbb1ef00505c6b01bb79
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5gtjv7hneey8.png" tvg-type="movie" group-title="Movies: Clásicos",Perfectos mentirosos (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=5gtjv7hneey8&u=regio36&exp=1798214863&sig=99a95d2618a659cbde179d9ea6ecc90f76f4834c62db53e1ea2052e01c33afbd
+https://srregio.online/php/regioflix.php?play=1&id=5gtjv7hneey8&u=regio36&exp=1798245400&sig=22b65bc5e9f371a434eda83c6e1617eb23792c03e47123ebc188fb5ae3930f7c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g5t1tvup4w03.png" tvg-type="movie" group-title="Movies: Clásicos",Permafrost (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=g5t1tvup4w03&u=regio36&exp=1798214863&sig=61db4c4029509bf31fa83671b39ec170970a1796de1005a18a1783c89a8e5c0f
+https://srregio.online/php/regioflix.php?play=1&id=g5t1tvup4w03&u=regio36&exp=1798245400&sig=6cb6f5fc2358534ad67a8b800aa5714c71a6d73877955d12594bb76e17496ca7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v6xrcp3g6b1y.png" tvg-type="movie" group-title="Movies: Clásicos",Pistolero (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=v6xrcp3g6b1y&u=regio36&exp=1798214863&sig=4e05ed10a33a0c3edb1165347ced37eec4c12a26f25b40ce662a1c25141d8ca3
+https://srregio.online/php/regioflix.php?play=1&id=v6xrcp3g6b1y&u=regio36&exp=1798245400&sig=ec34a5c6617725efdb5644712cbfc0bf3151f0e34dcdb17b5152920f738fa677
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0gf4gbxlihvq.png" tvg-type="movie" group-title="Movies: Clásicos",Por mis pistolas (1968) (1968)
-https://srregio.online/php/regioflix.php?play=1&id=0gf4gbxlihvq&u=regio36&exp=1798214863&sig=3b8aff0a625eeadffade61c57474e4c72b01c7a66eaeffce75c735d513da4e5d
+https://srregio.online/php/regioflix.php?play=1&id=0gf4gbxlihvq&u=regio36&exp=1798245400&sig=4dc75b1f02af71bc63ebcafef2771e67b6cb56d4e92b219276314bb973bb749c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8vawzg2ks907.png" tvg-type="movie" group-title="Movies: Clásicos",Por siempre cenicienta: Una historia de amor (1998) (1998)
-https://srregio.online/php/regioflix.php?play=1&id=8vawzg2ks907&u=regio36&exp=1798214863&sig=f2c5d221121e13813743ae1b34c34aa3234e3bedb4cc4c8e7c25ec6d40f07594
+https://srregio.online/php/regioflix.php?play=1&id=8vawzg2ks907&u=regio36&exp=1798245400&sig=38ce0e9fd9d61b3dbac95a73a2c352b26acd10ef39ee94d4138ae527d4c525d4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m6jx4f7evu1x.png" tvg-type="movie" group-title="Movies: Clásicos",Power Rangers: La película (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=m6jx4f7evu1x&u=regio36&exp=1798214863&sig=658dcb7b12c646171bf63a870aa7d9113347edad8be8a75d1b1cdec1a5877374
+https://srregio.online/php/regioflix.php?play=1&id=m6jx4f7evu1x&u=regio36&exp=1798245400&sig=d0b3c8759a69a33f35d7c7da44de00b0249b12798508743a4d29a4ac67be91be
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v9fpwywzqv5s.png" tvg-type="movie" group-title="Movies: Clásicos",Prancer: un cuento de Navidad (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=v9fpwywzqv5s&u=regio36&exp=1798214863&sig=f63082b3a4011bd4b6a1b8e9a0a0d34ba8a4828ad9f0109e82f18ed1047f5767
+https://srregio.online/php/regioflix.php?play=1&id=v9fpwywzqv5s&u=regio36&exp=1798245400&sig=8df406a184c5c785ba9a878c186d9d4fd806c8fef55f074afeb22053b7764241
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5877b9eehgka.png" tvg-type="movie" group-title="Movies: Clásicos",Proyecto Lazarus (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=5877b9eehgka&u=regio36&exp=1798214863&sig=eadb1c839aeff427fcc606ac18b35bcd45941316cdd40af4e5729800787ab267
+https://srregio.online/php/regioflix.php?play=1&id=5877b9eehgka&u=regio36&exp=1798245400&sig=b32c83d5ef2a84f36d88792f99e763b1f00b67e32bc4fc462bfdbc7cff3a7537
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fua2al3pnpzb.png" tvg-type="movie" group-title="Movies: Clásicos",Quasimodo, l'âme de Paris (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=fua2al3pnpzb&u=regio36&exp=1798214863&sig=dfc72f510329f1af07e3fc10cd9514190099c56303149f8273454717c496d1f1
+https://srregio.online/php/regioflix.php?play=1&id=fua2al3pnpzb&u=regio36&exp=1798245400&sig=935c00db86d1e4fc3b6442d98c166a736de71d6a35dcfdbc0efd11337437da86
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l41nhd5jyk08.png" tvg-type="movie" group-title="Movies: Clásicos",Ray Gunn (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=l41nhd5jyk08&u=regio36&exp=1798214863&sig=6f15ef23ca0f61502e50ac82524ddc5fd728232684378359074537283007a743
+https://srregio.online/php/regioflix.php?play=1&id=l41nhd5jyk08&u=regio36&exp=1798245400&sig=a850e935da0d805e41a5559b4297b07ef5d43fa536b4cd95ff03c5917dbeb889
 #EXTINF:-1 tvg-logo="https://i.imgur.com/b6c84gxowexy.png" tvg-type="movie" group-title="Movies: Clásicos",Rebeca (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=b6c84gxowexy&u=regio36&exp=1798214863&sig=ef18df2223ed8e766fa472935f495bc80928d676379159cfa86a300c96df103e
+https://srregio.online/php/regioflix.php?play=1&id=b6c84gxowexy&u=regio36&exp=1798245400&sig=869acc6473bd762b962742d888dd55cd2300b93e44e5fbe235dd07890de266d1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l0xgoguoqm7x.png" tvg-type="movie" group-title="Movies: Clásicos",Recetas del alma (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=l0xgoguoqm7x&u=regio36&exp=1798214863&sig=d1f6fe56c5e3de0845dfb70fea361fb1d5c3d16e26092b2c21152357c72646fc
+https://srregio.online/php/regioflix.php?play=1&id=l0xgoguoqm7x&u=regio36&exp=1798245400&sig=24ba6235f30e0719aa16ef4567a8858f6d9c454678bede3e3f3d136fc533c833
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1hn8atlvtwei.png" tvg-type="movie" group-title="Movies: Clásicos",RED (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=1hn8atlvtwei&u=regio36&exp=1798214863&sig=638ee908c7602fa3598c19a3282d45213d04b6938a5551037460eddb49b7ce5e
+https://srregio.online/php/regioflix.php?play=1&id=1hn8atlvtwei&u=regio36&exp=1798245400&sig=313c1e4584bded664a8bf26243bfa7488d5d0e5c07962e14cb99e5ec403ed8a9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pmw7gxam5jzm.png" tvg-type="movie" group-title="Movies: Clásicos",Regresando a Casa (2009) (2009)
-https://srregio.online/php/regioflix.php?play=1&id=pmw7gxam5jzm&u=regio36&exp=1798214863&sig=af309a574d37100476a344505088ea4ffe3ca16d893eaa5e603db7b02c5fff05
+https://srregio.online/php/regioflix.php?play=1&id=pmw7gxam5jzm&u=regio36&exp=1798245400&sig=ef3daf2e64f8357e3a35dad254b7b3ab0411a538b6454e96b12cdc60e07363f3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r4le7flji9vs.png" tvg-type="movie" group-title="Movies: Clásicos",Rehenes de la tierra (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=r4le7flji9vs&u=regio36&exp=1798214863&sig=b6677713f9d3363e22ca4a3a9da858457adcc4ae118bb1e9912779a050d8dac4
+https://srregio.online/php/regioflix.php?play=1&id=r4le7flji9vs&u=regio36&exp=1798245400&sig=bdb27441dfb3d6a75ea3916e7e889d09169ac5f51df139a6560d06afb36125cf
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sh8lx0kpohau.png" tvg-type="movie" group-title="Movies: Clásicos",Resident Evil: Noche cero (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=sh8lx0kpohau&u=regio36&exp=1798214863&sig=75d52e662e6e1583b4408e78ca858a00f0aebf5e576ebc285b94520f1910c7ea
+https://srregio.online/php/regioflix.php?play=1&id=sh8lx0kpohau&u=regio36&exp=1798245400&sig=62ccea1155fc94a8d54b63f3fa38b6bf3fe7e3492c4357808e83b1f4df85184f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wxps9t265bpv.png" tvg-type="movie" group-title="Movies: Clásicos",Rey de la aventura (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=wxps9t265bpv&u=regio36&exp=1798214863&sig=7bf72511c718da0750c7abec2c092a1d0013b027c71fe736b176312705657690
+https://srregio.online/php/regioflix.php?play=1&id=wxps9t265bpv&u=regio36&exp=1798245400&sig=88d8bfc6a9613b3b186ea83e39860dc8c08e0056575a313c1edbbc2afaa030df
 #EXTINF:-1 tvg-logo="https://i.imgur.com/s05clmes6qvf.png" tvg-type="movie" group-title="Movies: Clásicos",Reyes de las olas 2 (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=s05clmes6qvf&u=regio36&exp=1798214863&sig=21e5b628bff4f498a564344a6c2d353855173ccc3390a0858cd6f28315ae1595
+https://srregio.online/php/regioflix.php?play=1&id=s05clmes6qvf&u=regio36&exp=1798245400&sig=4e57ac9b8c3152678e3249f344dcd335a47510f97eaed409ed51baae16729b1c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2zhuw7i2vfrq.png" tvg-type="movie" group-title="Movies: Clásicos",Ricky Bobby: Loco por la velocidad (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=2zhuw7i2vfrq&u=regio36&exp=1798214863&sig=fa4f3c5da4d7c015521fd141e52c96dc625639393b5f1641992707fdf8e52fec
+https://srregio.online/php/regioflix.php?play=1&id=2zhuw7i2vfrq&u=regio36&exp=1798245400&sig=08928fce5c8a6dbc3029e1642decc14f5e9752b9859de15dcc5280485cb9863b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wrjfjcbwpyir.png" tvg-type="movie" group-title="Movies: Clásicos",Rivales en la nieve (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=wrjfjcbwpyir&u=regio36&exp=1798214863&sig=4d34f3d6f4e576f31b98a5a0b942f8537a58e581f10ae38c7474e364be8e0203
+https://srregio.online/php/regioflix.php?play=1&id=wrjfjcbwpyir&u=regio36&exp=1798245400&sig=7ad39fac84cbab626b23d0013bb11e92e08d5d3d1fdf65dd5ce5e8504d6f36ca
 #EXTINF:-1 tvg-logo="https://i.imgur.com/e3qwhkgiq7ff.png" tvg-type="movie" group-title="Movies: Clásicos",Romeo y Julieta (1943) (1943)
-https://srregio.online/php/regioflix.php?play=1&id=e3qwhkgiq7ff&u=regio36&exp=1798214863&sig=3d73c330a63e96c407824cfbf1bba833cf305be466989d61f5d8ba32fc2352b1
+https://srregio.online/php/regioflix.php?play=1&id=e3qwhkgiq7ff&u=regio36&exp=1798245400&sig=5fc824dd865f8fb6ecbdd6c1edaa256f9233bd380868b8d7c0de9184f3f1e764
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9luwprit14lz.png" tvg-type="movie" group-title="Movies: Clásicos",Río 2 (2014) (2014)
-https://srregio.online/php/regioflix.php?play=1&id=9luwprit14lz&u=regio36&exp=1798214863&sig=3115fc09293d37e71890f644b97da9b14a98a5df04a2baed4f9fdf3edc14d957
+https://srregio.online/php/regioflix.php?play=1&id=9luwprit14lz&u=regio36&exp=1798245400&sig=84e7069f3de064b7e9f64fc9eaf36d26620909ecc419485c71aba5f5c98307e9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wp4o8m54mn0w.png" tvg-type="movie" group-title="Movies: Clásicos",Sabrina (1995) (1995)
-https://srregio.online/php/regioflix.php?play=1&id=wp4o8m54mn0w&u=regio36&exp=1798214863&sig=097116d8fe02816e0b878a74526c2c41335ef761c837c9e6d61d5449e86490d0
+https://srregio.online/php/regioflix.php?play=1&id=wp4o8m54mn0w&u=regio36&exp=1798245400&sig=74e8915b005a467085090a1e387cc913ba7df556da97295d68d17fc26f5676b2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/f6uhpgk5wcs7.png" tvg-type="movie" group-title="Movies: Clásicos",Secrets (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=f6uhpgk5wcs7&u=regio36&exp=1798214863&sig=f3a71ed981c132a3049efcab376bb948a1b4df8176568b3e40c97d9e462aab60
+https://srregio.online/php/regioflix.php?play=1&id=f6uhpgk5wcs7&u=regio36&exp=1798245400&sig=64cad48e947884b900e532d2a6f4aa335481d3aa95d472b25f817a7242c19ea3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i2g2wlmw4drv.png" tvg-type="movie" group-title="Movies: Clásicos",Secuestro Olvidado (2020) (2020)
-https://srregio.online/php/regioflix.php?play=1&id=i2g2wlmw4drv&u=regio36&exp=1798214863&sig=72102bcdf394399382c91873dea41f6b2d138cdad05ec94cc7af28940e7b99c2
+https://srregio.online/php/regioflix.php?play=1&id=i2g2wlmw4drv&u=regio36&exp=1798245400&sig=4ee72e5937c823e69824ee9e9e83a3f6adeffe0f83f1939e18b675370d3babc3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nn19r41hfxnn.png" tvg-type="movie" group-title="Movies: Clásicos",Semidulce 2 (2025) (2025)
-https://srregio.online/php/regioflix.php?play=1&id=nn19r41hfxnn&u=regio36&exp=1798214863&sig=c3cdcf0f5320f7ff7e51b867a557517421656591fd118c16703837847dfc5f4d
+https://srregio.online/php/regioflix.php?play=1&id=nn19r41hfxnn&u=regio36&exp=1798245400&sig=5d3f9ba90ae1e89580604cc8a9882eae3321013b5cd07ae68b1b5bb9bd3d7439
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u1ux7tohg301.png" tvg-type="movie" group-title="Movies: Clásicos",Sexo en la Ciudad 2 (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=u1ux7tohg301&u=regio36&exp=1798214863&sig=b9f3eaa3059f1686a2c17201307cbde95e43b02586b5cd5cf74c84a23704d407
+https://srregio.online/php/regioflix.php?play=1&id=u1ux7tohg301&u=regio36&exp=1798245400&sig=51a65a64bd0481e15ba309aa88c33aaeba5d13576d38ac0550a1f9263f7de646
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vzl8ucjgnrlj.png" tvg-type="movie" group-title="Movies: Clásicos",Si yo fuera diputado (1952) (1952)
-https://srregio.online/php/regioflix.php?play=1&id=vzl8ucjgnrlj&u=regio36&exp=1798214863&sig=aa0dc1ea81ab91a0f085741c2b397a6a9b7a167b4d779a0052d92c86e3d6025c
+https://srregio.online/php/regioflix.php?play=1&id=vzl8ucjgnrlj&u=regio36&exp=1798245400&sig=b9d48dd4024f67397d050e54a99216cf72e0c6b3fcf602ba2e9b6aefd2727d82
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nv1dlzwsp2vk.png" tvg-type="movie" group-title="Movies: Clásicos",Sin rastros (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=nv1dlzwsp2vk&u=regio36&exp=1798214863&sig=c27807116ceb87f129cf77e67361a6b54314a302e75f7fe912628557476438ba
+https://srregio.online/php/regioflix.php?play=1&id=nv1dlzwsp2vk&u=regio36&exp=1798245400&sig=069872303d1f79e48e912a76bc03c69be04b7c82c2132897aea626ba8cf30b84
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yzds0it3za5n.png" tvg-type="movie" group-title="Movies: Clásicos",Snoopy presenta: 12 días de Snoopy (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=yzds0it3za5n&u=regio36&exp=1798214863&sig=277ada95b6ec8f98562babedec7bf2d11cd735eddc68e7c99ddc71788b8a4523
+https://srregio.online/php/regioflix.php?play=1&id=yzds0it3za5n&u=regio36&exp=1798245400&sig=f75125d66360453b6a4ba97724e7b1db4dd8e5c132e5adfcead647611b5cdd23
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u1v7ngcwxz3p.png" tvg-type="movie" group-title="Movies: Clásicos",Socios y Sabuesos (1989) (1989)
-https://srregio.online/php/regioflix.php?play=1&id=u1v7ngcwxz3p&u=regio36&exp=1798214863&sig=08092203fd2d5b3a39806e53e09cd72ba30443fc8179bfa50b8f0de45624fd71
+https://srregio.online/php/regioflix.php?play=1&id=u1v7ngcwxz3p&u=regio36&exp=1798245400&sig=4624bc1e7abca18aeb83cbcf61ef28cfcd8e3793ed694bf31b7732955b87fa10
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u25k0c3wscdj.png" tvg-type="movie" group-title="Movies: Clásicos",Solo necesitas matar (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=u25k0c3wscdj&u=regio36&exp=1798214863&sig=f6de278c8d87f73bc60dada750f78c01cb53fb220bb4c765ab0b049dbcb05cb0
+https://srregio.online/php/regioflix.php?play=1&id=u25k0c3wscdj&u=regio36&exp=1798245400&sig=612b391699b0abb0547df98ccea332ac86960b465596972a5ad0f939a75fff03
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4tlzbsvhk7ps.png" tvg-type="movie" group-title="Movies: Clásicos",Solo por una noche (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=4tlzbsvhk7ps&u=regio36&exp=1798214863&sig=c52a809e2649fae99a260999ff0d3c866bedea811b0b036ffe6e5fe051e7b124
+https://srregio.online/php/regioflix.php?play=1&id=4tlzbsvhk7ps&u=regio36&exp=1798245400&sig=b2998277e848e1a5e55ae363ffcd44f85e832dc79ce68a12e3a15e7cbf0ae98b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ixen70lyabdk.png" tvg-type="movie" group-title="Movies: Clásicos",Soulm8te (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ixen70lyabdk&u=regio36&exp=1798214863&sig=20f7e12af837425615cc9600efa61cb8ef52e274b7f8abe7a929cffbc175d345
+https://srregio.online/php/regioflix.php?play=1&id=ixen70lyabdk&u=regio36&exp=1798245400&sig=8a9c832785867c832b6dce73b8a315a85d78f261672f4f2710c10524fa081c20
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hi7u4wn04ujt.png" tvg-type="movie" group-title="Movies: Clásicos",Soy un prófugo (1946) (1946)
-https://srregio.online/php/regioflix.php?play=1&id=hi7u4wn04ujt&u=regio36&exp=1798214863&sig=0b44ba45a48828d0688158a007897fa24ea4664d3fb41461e2f433e615eea99f
+https://srregio.online/php/regioflix.php?play=1&id=hi7u4wn04ujt&u=regio36&exp=1798245400&sig=c66169d3cbd7fd697f6cd656e38efce01293fadc8bcba95a6c8a097d89edff60
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2nulhg4mnuz7.png" tvg-type="movie" group-title="Movies: Clásicos",Spider-Man: Un nuevo día (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=2nulhg4mnuz7&u=regio36&exp=1798214863&sig=e1baf44099a62a38725fdefd8176c927de8d071fad831464fad0a828390ed277
+https://srregio.online/php/regioflix.php?play=1&id=2nulhg4mnuz7&u=regio36&exp=1798245400&sig=bc3695264e879a4b2ce7f8df66b392c3dba098b328bb311f10b3ebb3b59c5db7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nv825cy8sc86.png" tvg-type="movie" group-title="Movies: Clásicos",Stalked by My Patient (2018) (2018)
-https://srregio.online/php/regioflix.php?play=1&id=nv825cy8sc86&u=regio36&exp=1798214863&sig=f6c8d0e9d3e6c450748b21feed345ef05d9fd2450e25ac6fa9d3b8605ff9f271
+https://srregio.online/php/regioflix.php?play=1&id=nv825cy8sc86&u=regio36&exp=1798245400&sig=1092f6543d722151e17a113758f06b0ca98c7bae5e78de29c2bf91251b8e57c7
 #EXTINF:-1 tvg-logo="https://i.imgur.com/57ii2qmqsjdt.png" tvg-type="movie" group-title="Movies: Clásicos",Stormen (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=57ii2qmqsjdt&u=regio36&exp=1798214863&sig=ca26999a9bb5b1da8c0f61cdcbc1b8b55fb39dc53c52931c8e6cca6221dc5d19
+https://srregio.online/php/regioflix.php?play=1&id=57ii2qmqsjdt&u=regio36&exp=1798245400&sig=282b2b78129b1d678b76be80d1492bc4294c73ca7a3af61ad40def7104c316db
 #EXTINF:-1 tvg-logo="https://i.imgur.com/79bv33bvsqfr.png" tvg-type="movie" group-title="Movies: Clásicos",Street Fighter (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=79bv33bvsqfr&u=regio36&exp=1798214863&sig=d24ec732af36d753650e8518c45d08796655087f6a483e57bb01c923c3d1a935
+https://srregio.online/php/regioflix.php?play=1&id=79bv33bvsqfr&u=regio36&exp=1798245400&sig=99d9594cbe59cb4f50a3e3dacad0dda27fa4f57f85278990a39dc9cb138efdb4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kxxrq4vhdcx6.png" tvg-type="movie" group-title="Movies: Clásicos",Street Fighter: La última batalla (1994) (1994)
-https://srregio.online/php/regioflix.php?play=1&id=kxxrq4vhdcx6&u=regio36&exp=1798214863&sig=534d0bc60c79497a1a652859c20d5c9916245bfd8dd0c38f205f84fe14e2a25f
+https://srregio.online/php/regioflix.php?play=1&id=kxxrq4vhdcx6&u=regio36&exp=1798245400&sig=a3914d2da0d94120a25f28ecbbc8614fb177b16fd69048869e3f798bcacec4b1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ojlw4p8a1ojl.png" tvg-type="movie" group-title="Movies: Clásicos",Su Excelencia (1967) (1967)
-https://srregio.online/php/regioflix.php?play=1&id=ojlw4p8a1ojl&u=regio36&exp=1798214863&sig=28af6f2e5b4827cc5bfde21d069956fcada9b1e72a2edd3b0130914e668d8a5b
+https://srregio.online/php/regioflix.php?play=1&id=ojlw4p8a1ojl&u=regio36&exp=1798245400&sig=97d36240d7ee95b713d3ce2cc6142a4f1ef1577c3c3cd4ab88234cdfc61f329c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ehq3gk972hx0.png" tvg-type="movie" group-title="Movies: Clásicos",Sube y Baja (1956) (1956)
-https://srregio.online/php/regioflix.php?play=1&id=ehq3gk972hx0&u=regio36&exp=1798214863&sig=d89bbd4c54c42bd65314d0e5f3123190c8e838a348b21c4dc49d5bafe28e630d
+https://srregio.online/php/regioflix.php?play=1&id=ehq3gk972hx0&u=regio36&exp=1798245400&sig=5f44e1a023cd4c0993167a0678b1912b5693f9c1d61444828619788001470941
 #EXTINF:-1 tvg-logo="https://i.imgur.com/myaqf6eoprzq.png" tvg-type="movie" group-title="Movies: Clásicos",Sunrise: El último amanecer (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=myaqf6eoprzq&u=regio36&exp=1798214863&sig=e80e20e849bccfb6d9e068bb8f6309082daee238c721258c99d6265b49817210
+https://srregio.online/php/regioflix.php?play=1&id=myaqf6eoprzq&u=regio36&exp=1798245400&sig=af6ba6aa554ec3bdc3dab407fb46440a5980c84deec4d6aa0df429c85529662b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/469fa8jyrvus.png" tvg-type="movie" group-title="Movies: Clásicos",Susurran tu nombre (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=469fa8jyrvus&u=regio36&exp=1798214863&sig=ebb89aa7253c7bee3eb87a3606c9f3e225bac3107fadfaf89058b2a96a83aa16
+https://srregio.online/php/regioflix.php?play=1&id=469fa8jyrvus&u=regio36&exp=1798245400&sig=3d1fb5d2d801119518ff48cf98ae463e189f736727b3d0519fec9110db04b665
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2qsl1l3as1i8.png" tvg-type="movie" group-title="Movies: Clásicos",Tarón y el caldero mágico (1985) (1985)
-https://srregio.online/php/regioflix.php?play=1&id=2qsl1l3as1i8&u=regio36&exp=1798214863&sig=ef46b9e1cd94717538aaea88e348f95e262fe018be02fdd3f9b6b526c3126bb3
+https://srregio.online/php/regioflix.php?play=1&id=2qsl1l3as1i8&u=regio36&exp=1798245400&sig=b424dad2e37acf739abc19515d5077ba4de950bb03ec3ffb8fe42f7aad3be4a6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/atjzs6xsaag6.png" tvg-type="movie" group-title="Movies: Clásicos",Te amo, Hermano (2009) (2009)
-https://srregio.online/php/regioflix.php?play=1&id=atjzs6xsaag6&u=regio36&exp=1798214863&sig=880dc60657d80f99b6d18dc71c9ef1a420dcfb86d4985759c71a58b7fd7c9e6c
+https://srregio.online/php/regioflix.php?play=1&id=atjzs6xsaag6&u=regio36&exp=1798245400&sig=344332247f2189d1a4cb1a6ff8b5db34ca8c857c6f3428c5ba5976a1fcdc4679
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xz4ifakskv16.png" tvg-type="movie" group-title="Movies: Clásicos",Tenzing: Conquistando el Everest (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=xz4ifakskv16&u=regio36&exp=1798214863&sig=ac9436d367269834d780ab9e47857437a4d5978d8a491d5d293b388fc3af7ae6
+https://srregio.online/php/regioflix.php?play=1&id=xz4ifakskv16&u=regio36&exp=1798245400&sig=5f81b9f660542dabe58efc7b3064f49dceacccc769de2e930f4cdf632bbe0edd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dct8xkbcni2z.png" tvg-type="movie" group-title="Movies: Clásicos",Terror en El Óceano (2022) (2022)
-https://srregio.online/php/regioflix.php?play=1&id=dct8xkbcni2z&u=regio36&exp=1798214863&sig=00bc58852d60adc450698be83c6afb01d0c245d8965bad9dad30f1cd90c7090b
+https://srregio.online/php/regioflix.php?play=1&id=dct8xkbcni2z&u=regio36&exp=1798245400&sig=651c38e5c9277d0306d513f9d7b657f5b3aa258b1e5949beb1b10e834f2d2a99
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4v8nd9vtf41e.png" tvg-type="movie" group-title="Movies: Clásicos",Testigo de cargo (1957) (1957)
-https://srregio.online/php/regioflix.php?play=1&id=4v8nd9vtf41e&u=regio36&exp=1798214863&sig=ff561bbd03472afbc288ea334248326ddcc48218d40d261e17ddabac74ee3d7e
+https://srregio.online/php/regioflix.php?play=1&id=4v8nd9vtf41e&u=regio36&exp=1798245400&sig=cbda9334d0042f04339d0996999ae0d7b6b5a1fc88fc7adfb39a026bf8345d00
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q0v45ygzcqhi.png" tvg-type="movie" group-title="Movies: Clásicos",The Invisible Horse
-https://srregio.online/php/regioflix.php?play=1&id=q0v45ygzcqhi&u=regio36&exp=1798214863&sig=1bb28e4a153aaae0e2095af6e543b3e867fc948691317b9d1ca38d00d5124f3c
+https://srregio.online/php/regioflix.php?play=1&id=q0v45ygzcqhi&u=regio36&exp=1798245400&sig=327634c6a752312637fa2c474c15d45320aeef19ade49771df58acb2710d70f2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sld1b9djszsh.png" tvg-type="movie" group-title="Movies: Clásicos",The Last Stand of Ellen Cole (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=sld1b9djszsh&u=regio36&exp=1798214863&sig=796087f80b379afe09e62445addea438c5fcdfafc3f2ca9c29696e1d875976ff
+https://srregio.online/php/regioflix.php?play=1&id=sld1b9djszsh&u=regio36&exp=1798245400&sig=9e504ed8bbbfcb566c1d41a7aee1db4533f29a675a31d4a77ef24b170053bd6b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4y1zr9intkpi.png" tvg-type="movie" group-title="Movies: Clásicos",The Mongoose (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=4y1zr9intkpi&u=regio36&exp=1798214863&sig=2bb6220795ea10e384bfebea1a1b1e0bb9874d523bd8e03e4bd3b5ee8809caff
+https://srregio.online/php/regioflix.php?play=1&id=4y1zr9intkpi&u=regio36&exp=1798245400&sig=dc6e53470532d989af42af641786bf6b57bc90bd69393bfc74f3162932667572
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o1oo565mvmd5.png" tvg-type="movie" group-title="Movies: Clásicos",The Mosquito Bowl: Un partido en plena guerra (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=o1oo565mvmd5&u=regio36&exp=1798214863&sig=39f91bd2b8ddd589d2e70b5222c4b6b20006a40fb68895c12ec6f02d838eea1e
+https://srregio.online/php/regioflix.php?play=1&id=o1oo565mvmd5&u=regio36&exp=1798245400&sig=a9d7e70c5f1f2339b1d95f3187314113618c2dd624aa8fb8e28fe6d5490878f6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d9pft3pg5uux.png" tvg-type="movie" group-title="Movies: Clásicos",The Wrong Babysitter (2017) (2017)
-https://srregio.online/php/regioflix.php?play=1&id=d9pft3pg5uux&u=regio36&exp=1798214863&sig=b34de22ffc49266ccc909ddd9548e4123ab9de1dbf1fc6101a09a6911507ff32
+https://srregio.online/php/regioflix.php?play=1&id=d9pft3pg5uux&u=regio36&exp=1798245400&sig=4e657ba55f2b923c8cae1d07b9ab284f5440d5417317966e87a64324dc3365a9
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hr6zc5ils9t3.png" tvg-type="movie" group-title="Movies: Clásicos",Tigerland (2000) (2000)
-https://srregio.online/php/regioflix.php?play=1&id=hr6zc5ils9t3&u=regio36&exp=1798214863&sig=c41643216c58f30170d0c22cc96c4aee8b93b3b548e462e51a33ac2b0c54c6a7
+https://srregio.online/php/regioflix.php?play=1&id=hr6zc5ils9t3&u=regio36&exp=1798245400&sig=6334b542403fe1ab958b159fe7f6beb8f91f93d5852410e2ef85e437fa33d077
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yrcykvweuum1.png" tvg-type="movie" group-title="Movies: Clásicos",Todos los Hombres del Presidente (1976) (1976)
-https://srregio.online/php/regioflix.php?play=1&id=yrcykvweuum1&u=regio36&exp=1798214863&sig=4484ab26babac963dd138410d6b55f95c53a76da5da0f882db5268e1bdfd695a
+https://srregio.online/php/regioflix.php?play=1&id=yrcykvweuum1&u=regio36&exp=1798245400&sig=b6e480ef3eacd6077efe9cdee892a4310af63bb2d42a93efa1be900172d0c342
 #EXTINF:-1 tvg-logo="https://i.imgur.com/48u37x7a1hmm.png" tvg-type="movie" group-title="Movies: Clásicos",Tombstone (1993) (1993)
-https://srregio.online/php/regioflix.php?play=1&id=48u37x7a1hmm&u=regio36&exp=1798214863&sig=2a9d5db9bf3d5eade487e0089989913e596fec3bc49fb62aa664c1dd04a61813
+https://srregio.online/php/regioflix.php?play=1&id=48u37x7a1hmm&u=regio36&exp=1798245400&sig=96e79228a00dd317357f8d3c784b8818f0102b435bf49a1bc492ef76fb3192da
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3mmvyf5cw8rq.png" tvg-type="movie" group-title="Movies: Clásicos",Tornado (1996) (1996)
-https://srregio.online/php/regioflix.php?play=1&id=3mmvyf5cw8rq&u=regio36&exp=1798214863&sig=65b15e7a9b441933d122dc1d4c4673c66d8ee749690762a5e1983b6bf08cd477
+https://srregio.online/php/regioflix.php?play=1&id=3mmvyf5cw8rq&u=regio36&exp=1798245400&sig=6618a7b3f221df8abbc5d8e50b95bf08ffbb359c2683a3115933a2dd1f26190b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q0siugndjwh2.png" tvg-type="movie" group-title="Movies: Clásicos",Toy Story 5 (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=q0siugndjwh2&u=regio36&exp=1798214863&sig=b0bfe6b0dadc443e530f7f7d1d6f8cefaad96116a6f09710b20ff0490a585b07
+https://srregio.online/php/regioflix.php?play=1&id=q0siugndjwh2&u=regio36&exp=1798245400&sig=a08b4d6dbeba21f2404beee9df5d59aeb17d3d4d7991140a970f84670ff21980
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lt0zcj8rdg4x.png" tvg-type="movie" group-title="Movies: Clásicos",Tres son Multitud (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=lt0zcj8rdg4x&u=regio36&exp=1798214863&sig=2a56801fcffdb606070b8090334643963daddc11ff6e0a08807d2ff8389a3a4b
+https://srregio.online/php/regioflix.php?play=1&id=lt0zcj8rdg4x&u=regio36&exp=1798245400&sig=6cbffd554f0a96a54953564060011556459f0e791572f3dad963aa6525ac3754
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1t8qbeq6x84v.png" tvg-type="movie" group-title="Movies: Clásicos",Triste San Valentín (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=1t8qbeq6x84v&u=regio36&exp=1798214863&sig=7e9b7b70265bfb694002eae594177820faac3bedc7e55f5f9756037db78c710f
+https://srregio.online/php/regioflix.php?play=1&id=1t8qbeq6x84v&u=regio36&exp=1798245400&sig=69741834c4985e49fe2f2ac82476590743aaacae8d16ff9d90c6ef0ab7e4de10
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ek5rjf78p1a2.png" tvg-type="movie" group-title="Movies: Clásicos",Trumbo: La lista negra de Hollywood (2015) (2015)
-https://srregio.online/php/regioflix.php?play=1&id=ek5rjf78p1a2&u=regio36&exp=1798214863&sig=06b3c5604807869963e9eabcbb605b4520b68d7c1a99d24ede42a43a490ed412
+https://srregio.online/php/regioflix.php?play=1&id=ek5rjf78p1a2&u=regio36&exp=1798245400&sig=926d7cda6a4be3928c4755371d9d9489215747875a55bedd07c198c1177db961
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eyysdr9hqgii.png" tvg-type="movie" group-title="Movies: Clásicos",Tú+Yo - Los dos contra todos (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=eyysdr9hqgii&u=regio36&exp=1798214863&sig=f318876d7fafcc94072fcb8dc401b2f185a7c347219b455c47b774deba2a12c5
+https://srregio.online/php/regioflix.php?play=1&id=eyysdr9hqgii&u=regio36&exp=1798245400&sig=07bd3e92973f1f7ed376d066e44a4b8a1b2a809445b387fa4cbc8217c17274e4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1coptw3pqgw2.png" tvg-type="movie" group-title="Movies: Clásicos",Un amor posible (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=1coptw3pqgw2&u=regio36&exp=1798214863&sig=236473654459989a6e6e7bd4fd08c4ea866d9b0627acbcca3409e8983741bdba
+https://srregio.online/php/regioflix.php?play=1&id=1coptw3pqgw2&u=regio36&exp=1798245400&sig=5e75f998bb37645f8461f58c6c0829ffef1c21920ade55139882b7c58c45a849
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n3rwqhppb1df.png" tvg-type="movie" group-title="Movies: Clásicos",Un arduo camino (2021) (2021)
-https://srregio.online/php/regioflix.php?play=1&id=n3rwqhppb1df&u=regio36&exp=1798214863&sig=500ee346f5731b34b757c079b37ff8bab5de3ffe862afd13a1fbc94328a32747
+https://srregio.online/php/regioflix.php?play=1&id=n3rwqhppb1df&u=regio36&exp=1798245400&sig=83d05c5656092f64e505b1f0b00ac86af80306b3fe2d0418f938b94a0d33296c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zabom3go7qhv.png" tvg-type="movie" group-title="Movies: Clásicos",Un deseo de Navidad en Walt Disney World (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=zabom3go7qhv&u=regio36&exp=1798214863&sig=db970a4873d8bd7e599620f8924889c7654bb6518760aeaaa50619cac291607e
+https://srregio.online/php/regioflix.php?play=1&id=zabom3go7qhv&u=regio36&exp=1798245400&sig=3e78cc707a5537068ea6db35c832f9324de6231da9c83682138f374e8dc8d75c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qk93m2jj81ma.png" tvg-type="movie" group-title="Movies: Clásicos",Un día con el Diablo (1945) (1945)
-https://srregio.online/php/regioflix.php?play=1&id=qk93m2jj81ma&u=regio36&exp=1798214863&sig=c748d368f3858d0534943df11a522d7028786cc5480770a432ec68474b970d58
+https://srregio.online/php/regioflix.php?play=1&id=qk93m2jj81ma&u=regio36&exp=1798245400&sig=e30cb797821ff180e859488192a7cecbca96c67a9bc25f0629a58224c067c4c2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u5rc4820xiiu.png" tvg-type="movie" group-title="Movies: Clásicos",Un Equipo de Campeones (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=u5rc4820xiiu&u=regio36&exp=1798214863&sig=dcf5309572844f4b8a2e8444b119b3843862560ecef33dfbbafaaa4ae617a31f
+https://srregio.online/php/regioflix.php?play=1&id=u5rc4820xiiu&u=regio36&exp=1798245400&sig=68e690e07c6db15173739adf43aaaf0c44bf127d3644378b20f769d8fe155923
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aqsl04ij0ha2.png" tvg-type="movie" group-title="Movies: Clásicos",Un equipo muy especial (1992) (1992)
-https://srregio.online/php/regioflix.php?play=1&id=aqsl04ij0ha2&u=regio36&exp=1798214863&sig=407476c515ea43c3a3c1365edbc19946b02509c155aab05a68efccd10f816f87
+https://srregio.online/php/regioflix.php?play=1&id=aqsl04ij0ha2&u=regio36&exp=1798245400&sig=d9a25100d21a7f79a82871ba9f75dc1522e49549aa7b251cc873c8f59266466e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ol6l55mnh8zz.png" tvg-type="movie" group-title="Movies: Clásicos",Un grito silencioso (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=ol6l55mnh8zz&u=regio36&exp=1798214863&sig=739695a5c959c9c93fb5949bac5bb84da06ceb3faabd7be9f097fccbe4a935dd
+https://srregio.online/php/regioflix.php?play=1&id=ol6l55mnh8zz&u=regio36&exp=1798245400&sig=b79f3e15ce23d1b7bec94795953e19bc0bc9a8365e6ab70d5c4950bba01a6a2c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/23of61nczwu5.png" tvg-type="movie" group-title="Movies: Clásicos",Un horizonte lejano (1992) (1992)
-https://srregio.online/php/regioflix.php?play=1&id=23of61nczwu5&u=regio36&exp=1798214863&sig=37f8043dd97c2f5a155c37d587f79478b7b465f3c9df77e6bb3ccf6ebff291f4
+https://srregio.online/php/regioflix.php?play=1&id=23of61nczwu5&u=regio36&exp=1798245400&sig=76b79c2b3c091315f55416ed4bfdbe7b6ec5016ac2d04a4feab4d9e29fc74ede
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zgylxtk565o4.png" tvg-type="movie" group-title="Movies: Clásicos",Un juego vs. el destino (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=zgylxtk565o4&u=regio36&exp=1798214863&sig=572fe95dcd07e6d7db79e41f89f25d19c2d13c9c6afb0729c2a04baa63c0b006
+https://srregio.online/php/regioflix.php?play=1&id=zgylxtk565o4&u=regio36&exp=1798245400&sig=9969e88778e381954895ad5fba662759ada2fcb8f95808e3e49ca8327b05bb82
 #EXTINF:-1 tvg-logo="https://i.imgur.com/e74ewa5vms1w.png" tvg-type="movie" group-title="Movies: Clásicos",Un mal día (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=e74ewa5vms1w&u=regio36&exp=1798214863&sig=01f5ba81f5ebc04981a13570781ec70fd1158e146666eec93ce5a1e0b32d4885
+https://srregio.online/php/regioflix.php?play=1&id=e74ewa5vms1w&u=regio36&exp=1798245400&sig=c0ade15fb12553874890f220f73cf4d76c359fb32195f804eb0c5984118a366d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eq9c8xdw66e2.png" tvg-type="movie" group-title="Movies: Clásicos",Un panda en África (2024) (2024)
-https://srregio.online/php/regioflix.php?play=1&id=eq9c8xdw66e2&u=regio36&exp=1798214863&sig=267551ebe415b1edea7a051e315757cdee9a71ebd9dd87f6578085af3f70edd5
+https://srregio.online/php/regioflix.php?play=1&id=eq9c8xdw66e2&u=regio36&exp=1798245400&sig=721e6b87d9882408c01a0aedd0f15dd88e057d31a9177d3db60e7cd3b818425f
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q1rpi5eazqy9.png" tvg-type="movie" group-title="Movies: Clásicos",Un Quijote sin mancha (1969) (1969)
-https://srregio.online/php/regioflix.php?play=1&id=q1rpi5eazqy9&u=regio36&exp=1798214863&sig=03cd1929f70458d89d0578264dfd55910430af29713293e4888742c3f30540ce
+https://srregio.online/php/regioflix.php?play=1&id=q1rpi5eazqy9&u=regio36&exp=1798245400&sig=627d916cdc2a6631a700c036b669a5615c9efad74fd4e54efd103ce94ba42b3e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/egb1dhahxvt8.png" tvg-type="movie" group-title="Movies: Clásicos",Una Cena para Tontos (2010) (2010)
-https://srregio.online/php/regioflix.php?play=1&id=egb1dhahxvt8&u=regio36&exp=1798214863&sig=48f54d31a33dc3fe14105f00924e1dd9619ad4ed70721d07b3c9e0ec8c956d36
+https://srregio.online/php/regioflix.php?play=1&id=egb1dhahxvt8&u=regio36&exp=1798245400&sig=e5349b2d4bf7d495814e472066d3534e1aca9557dbab21213c161e80b012f9e4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/125jafnsf8ll.png" tvg-type="movie" group-title="Movies: Clásicos",Una chihuahua de Beverly Hills (2008) (2008)
-https://srregio.online/php/regioflix.php?play=1&id=125jafnsf8ll&u=regio36&exp=1798214863&sig=e7657f81b3b66dc13eddc011c9aa1babb15b3968fff6a5c85de783a8ae2cbe7e
+https://srregio.online/php/regioflix.php?play=1&id=125jafnsf8ll&u=regio36&exp=1798245400&sig=7c6d122332b7e5250711395acd5c517bc9b77bfddc8dd0d6e51836e6c51e097e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/usw81wgy1ggc.png" tvg-type="movie" group-title="Movies: Clásicos",Una creación del Señor (2004) (2004)
-https://srregio.online/php/regioflix.php?play=1&id=usw81wgy1ggc&u=regio36&exp=1798214863&sig=d42e1fc69a445b9c94eaac99d276796c71e15aada3f490e0ad0f5902cceef06d
+https://srregio.online/php/regioflix.php?play=1&id=usw81wgy1ggc&u=regio36&exp=1798245400&sig=3c85b5630202db6a97a7723a631c8469506c8769d5fe0c1e0af4552a54b59ece
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8xfnkshyizrx.png" tvg-type="movie" group-title="Movies: Clásicos",Una historia de Derry (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=8xfnkshyizrx&u=regio36&exp=1798214863&sig=d6190be1df5def293be65edf7cde64d6b08e21cba642cc4263b5fe38a0fbd9ae
+https://srregio.online/php/regioflix.php?play=1&id=8xfnkshyizrx&u=regio36&exp=1798245400&sig=48b6a0ea794b1ba45e28378ad6cf7339d9a0713dcaec8ab0b04d104c5b511961
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vapk0yw1iyed.png" tvg-type="movie" group-title="Movies: Clásicos",Una historia de gorilas contada por David Attenborough (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=vapk0yw1iyed&u=regio36&exp=1798214863&sig=763609fcdef5f0201dcdce35a69c4ec71c25e0e4d2e557962e3d66db6a387e16
+https://srregio.online/php/regioflix.php?play=1&id=vapk0yw1iyed&u=regio36&exp=1798245400&sig=9e38a0694d080ee0d44388d9e804167780ba9ba3fff2eb23a23ce5b04a0bd0c5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/khpphjwqlevd.png" tvg-type="movie" group-title="Movies: Clásicos",Una Historia de Supervivencia (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=khpphjwqlevd&u=regio36&exp=1798214863&sig=4d8ecd06cc28611ccf8f29ecce795af040db01aaa226ff43255e3b11ed9f7eaf
+https://srregio.online/php/regioflix.php?play=1&id=khpphjwqlevd&u=regio36&exp=1798245400&sig=250ca3490ec8fe11ab4b4846a3b9e6a0d6243a745b7c54830790c119311372c6
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nb8wat9scqyq.png" tvg-type="movie" group-title="Movies: Clásicos",Una Mujer sin Pasado (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=nb8wat9scqyq&u=regio36&exp=1798214863&sig=b621488ecc1c3513b76e1ad16cfd22a8f8b13e95765d37729e95ddbe3f11767c
+https://srregio.online/php/regioflix.php?play=1&id=nb8wat9scqyq&u=regio36&exp=1798245400&sig=86552feeba8e5b7a1278ba42bd1436866a828404ab43832314fb3fef92f21bda
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zicyi4ssyh7h.png" tvg-type="movie" group-title="Movies: Clásicos",Una pareja de idiotas (1994) (1994)
-https://srregio.online/php/regioflix.php?play=1&id=zicyi4ssyh7h&u=regio36&exp=1798214863&sig=540523fb8d94fb3e47395032df9285441233f835290c8d3f708cb6dff0229206
+https://srregio.online/php/regioflix.php?play=1&id=zicyi4ssyh7h&u=regio36&exp=1798245400&sig=f52fbf73408fed75aa067a04e09970d9958ff95710b9f4b86a7b2d3483beba44
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yupmsj9kuxqq.png" tvg-type="movie" group-title="Movies: Clásicos",UNABOMBER (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=yupmsj9kuxqq&u=regio36&exp=1798214863&sig=c3a82dab2a66025ac36238d1e6fbdb06a4e768d01051d737743ed56c590fa462
+https://srregio.online/php/regioflix.php?play=1&id=yupmsj9kuxqq&u=regio36&exp=1798245400&sig=fca5c50c12902ee4b58608c1d02d3cfc0902ae76233a159707eb61449f68eb53
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hzxrr78c3gr5.png" tvg-type="movie" group-title="Movies: Clásicos",Valiente (2007) (2007)
-https://srregio.online/php/regioflix.php?play=1&id=hzxrr78c3gr5&u=regio36&exp=1798214863&sig=40249313b3712210fc53ea620a0dc2cd37e78865a45a7a6903368f4f7a8c219f
+https://srregio.online/php/regioflix.php?play=1&id=hzxrr78c3gr5&u=regio36&exp=1798245400&sig=649a7696fa928e24760bca8cd0b33e28010615c76c294830b0ae236b08f47933
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k6g88f2qbg4l.png" tvg-type="movie" group-title="Movies: Clásicos",Vampiros (1998) (1998)
-https://srregio.online/php/regioflix.php?play=1&id=k6g88f2qbg4l&u=regio36&exp=1798214863&sig=6d96cf6fc419394ff70a3ff5ee7b55df5ddf9c89cfa6956f45f063280a8e41ae
+https://srregio.online/php/regioflix.php?play=1&id=k6g88f2qbg4l&u=regio36&exp=1798245400&sig=f55e1d11a410f75d5cca9ca3918a2ca184c1bd44f2add3ffedbc31c86a5d025a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/blbdkx5h064j.png" tvg-type="movie" group-title="Movies: Clásicos",Velocidad y Deseo (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=blbdkx5h064j&u=regio36&exp=1798214863&sig=9eb2b516efc016eaacf490ff9ce9a6cf01f16556e41b8a6ace612c8d72536649
+https://srregio.online/php/regioflix.php?play=1&id=blbdkx5h064j&u=regio36&exp=1798245400&sig=2c35f17061ca27b041eeaa6c8b132ae09c9e408e5e2c01a497155f92da077a32
 #EXTINF:-1 tvg-logo="https://i.imgur.com/47mzknktvhwk.png" tvg-type="movie" group-title="Movies: Clásicos",Verity: La sombra de un engaño (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=47mzknktvhwk&u=regio36&exp=1798214863&sig=b7d32c9868667d6ae2db25357071b28e282add2e4505d44d3daa33dbdc2f884a
+https://srregio.online/php/regioflix.php?play=1&id=47mzknktvhwk&u=regio36&exp=1798245400&sig=a1f599de7d3a47414acb2084613a90938ac49917dd50c473b8bb1fb9a54f223d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7td7t2aombv1.png" tvg-type="movie" group-title="Movies: Clásicos",Viaje todo robado (2023) (2023)
-https://srregio.online/php/regioflix.php?play=1&id=7td7t2aombv1&u=regio36&exp=1798214863&sig=f46f67310f1f1be382245e088e33b836b8cb4b22fcf789a4829a1986a0fed069
+https://srregio.online/php/regioflix.php?play=1&id=7td7t2aombv1&u=regio36&exp=1798245400&sig=afc7007b7c281a77072090287af9502031de5166c7269c0a16d8b789664266c5
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nxpy4dys9cfk.png" tvg-type="movie" group-title="Movies: Clásicos",Viene y va (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=nxpy4dys9cfk&u=regio36&exp=1798214863&sig=776cb994f74fa3cbbbe9aee1f80a90237a54ceb4cfd9c43d996f34b6887c0222
+https://srregio.online/php/regioflix.php?play=1&id=nxpy4dys9cfk&u=regio36&exp=1798245400&sig=d83c9f747cd733996e549bd4860093cee3ff8c5286ad2df920941dbda10c9cb3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rjlb05ruvntg.png" tvg-type="movie" group-title="Movies: Clásicos",Viviendo con mi ex (2006) (2006)
-https://srregio.online/php/regioflix.php?play=1&id=rjlb05ruvntg&u=regio36&exp=1798214863&sig=d8a4062d96822182ab5200722087bbc3b313b8aeaa943f113ab38619073b601b
+https://srregio.online/php/regioflix.php?play=1&id=rjlb05ruvntg&u=regio36&exp=1798245400&sig=31d6a447fa6feef6fa20b051ab8d0f235166ceada32edb62cc3ce4060a940b7b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/siscn8gf53a6.png" tvg-type="movie" group-title="Movies: Clásicos",Wasabi: El Trato Sucio de la Mafia (2001) (2001)
-https://srregio.online/php/regioflix.php?play=1&id=siscn8gf53a6&u=regio36&exp=1798214863&sig=17584a2f6a97a87f1ab550d7728463cf3dc1bcc808103523de92a33a0cd867b6
+https://srregio.online/php/regioflix.php?play=1&id=siscn8gf53a6&u=regio36&exp=1798245400&sig=3dd8ca4043654cf501baa8a46d19191f0993e38a7fb7a483a3e48d8416121c5b
 #EXTINF:-1 tvg-logo="https://i.imgur.com/opwitfqu8ego.png" tvg-type="movie" group-title="Movies: Clásicos",Wildwood: El bosque salvaje (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=opwitfqu8ego&u=regio36&exp=1798214863&sig=489682e6eb4fd11efb009baa37f028326f7e4d2ae64057d7fcc6387b445297ad
+https://srregio.online/php/regioflix.php?play=1&id=opwitfqu8ego&u=regio36&exp=1798245400&sig=8a283ca214073028f5a36ea72718123471ccd18f262bab1116071a112bd20a93
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2v0hiw3t86bj.png" tvg-type="movie" group-title="Movies: Clásicos",Winnie Pooh y el pequeño efelante (2005) (2005)
-https://srregio.online/php/regioflix.php?play=1&id=2v0hiw3t86bj&u=regio36&exp=1798214863&sig=01028ad3ca4ac9cc57fb0c696bc1746bacd6ff39ba139e55bc6895dcfa14fb47
+https://srregio.online/php/regioflix.php?play=1&id=2v0hiw3t86bj&u=regio36&exp=1798245400&sig=94d9c106b7649c05eba1be06753e101c955031a473cd3bc7527acf5a79584423
 #EXTINF:-1 tvg-logo="https://i.imgur.com/76ldlx5cayl5.png" tvg-type="movie" group-title="Movies: Clásicos",Yellow Mirror (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=76ldlx5cayl5&u=regio36&exp=1798214863&sig=699ef513ddf42104053f573c960954b8007ed1eb11558d8d49c3f124fd20394a
+https://srregio.online/php/regioflix.php?play=1&id=76ldlx5cayl5&u=regio36&exp=1798245400&sig=d6c094c880a2786facd9959b46f6bddfcb128efbcbb2a8fa11cf60ca5f69c967
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d6hjaoav3f07.png" tvg-type="movie" group-title="Movies: Clásicos",Yo soy Rocky (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=d6hjaoav3f07&u=regio36&exp=1798214863&sig=5d249f0ec44931eba9db282117db046527836a8a006381b4f90be04681ae1ee1
+https://srregio.online/php/regioflix.php?play=1&id=d6hjaoav3f07&u=regio36&exp=1798245400&sig=caf53256e502595ba3340fa8f9a98bbec030daf087739f04ac6641516b0a7365
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ronujv8lstsx.png" tvg-type="movie" group-title="Movies: Clásicos",Zona cero (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=ronujv8lstsx&u=regio36&exp=1798214863&sig=6306d697115044585a7587048c2940360d5b19275d5de6166910befd7ce0e366
+https://srregio.online/php/regioflix.php?play=1&id=ronujv8lstsx&u=regio36&exp=1798245400&sig=3574611aeeb06b872e9b5c2ae10aa7b8133328f203dc9b3431c0f710bac99f7c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uv6yi5lh3h0j.png" tvg-type="movie" group-title="Movies: Clásicos",¡A Volar, Joven! (1947) (1947)
-https://srregio.online/php/regioflix.php?play=1&id=uv6yi5lh3h0j&u=regio36&exp=1798214863&sig=e927fb9c1f5b594bf280c1e328008ae308c5aa22f5c7197da4f5499732daa099
+https://srregio.online/php/regioflix.php?play=1&id=uv6yi5lh3h0j&u=regio36&exp=1798245400&sig=7a140cc17c6cc896da12287fa2c509535057fdca48004d8dcf0e868b32e0ecdf
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i1s769hbet7l.png" tvg-type="movie" group-title="Movies: Clásicos",¡Llama a mi agente!: La película (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=i1s769hbet7l&u=regio36&exp=1798214863&sig=84e967334f35e423db7a6102c21b76fca80bfa720ac481a75d8139f64305fd19
+https://srregio.online/php/regioflix.php?play=1&id=i1s769hbet7l&u=regio36&exp=1798245400&sig=bafb1f390a8e3299746e3173ab99c0890c929042256ff35d0d798b3d80a966ae
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vr2u8f2f98e1.png" tvg-type="movie" group-title="Movies: Clásicos",Érase una vez en México (2003) (2003)
-https://srregio.online/php/regioflix.php?play=1&id=vr2u8f2f98e1&u=regio36&exp=1798214863&sig=f3b1fb2436c08700cefc90603371164b1b19dd10064ccab0f4267471df482251
+https://srregio.online/php/regioflix.php?play=1&id=vr2u8f2f98e1&u=regio36&exp=1798245400&sig=17025c500955e2a3d83d6f5460d6410382d0f3953f39a2c7d49a578d3ea1e40d
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dmc73w0xgncq.png" tvg-type="movie" group-title="Movies: Clásicos",余命一年、男をかう (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=dmc73w0xgncq&u=regio36&exp=1798214863&sig=5db38098e2a2e068d59ce7286d9ff8818bb36dd90f10e8ed99bb113a9b3362f7
+https://srregio.online/php/regioflix.php?play=1&id=dmc73w0xgncq&u=regio36&exp=1798245400&sig=ea51515c7a4ceda5ff7488a1f9d7436822190932dc89a832bda92adb3cc3f1d3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c048mapdwvmy.png" tvg-type="movie" group-title="Movies: Clásicos",劇場版モノノ怪 第三章 蛇神 (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=c048mapdwvmy&u=regio36&exp=1798214863&sig=66088660728feab1298947edac354b1a3c62faba9d917fad2d08f3d34957f4e8
+https://srregio.online/php/regioflix.php?play=1&id=c048mapdwvmy&u=regio36&exp=1798245400&sig=f52c5c32acb6786a724b7c22f16393248e79802a1d4c7f297612ebe13890ab5e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tcv1rk8eix87.png" tvg-type="movie" group-title="Movies: Clásicos",功夫 (2026) (2026)
-https://srregio.online/php/regioflix.php?play=1&id=tcv1rk8eix87&u=regio36&exp=1798214863&sig=50a3fbc31e06f9d2963ddbbeea52b634228235771060aafb9806d25d2fda29e3
+https://srregio.online/php/regioflix.php?play=1&id=tcv1rk8eix87&u=regio36&exp=1798245400&sig=0111755764cb6a2abd986e2959f1725ad956674c6f2767270786952736003454
 #EXTINF:1390 group-title="Movies: Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/Shanghaied_%281915_film_SW_poster%29.jpg" tvg-type="movie", Charlie Chaplin's 'Charlie Shanghaied' (1915)
 https://archive.org/download/CC_1915_10_04_CharlieShanghaied/CC_1915_10_04_CharlieShanghaied_512kb.mp4
 #EXTINF:358 group-title="Movies: Comedy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CC_Kid_Auto_Races_at_Venice_1914_%28poster%29.jpg/330px-CC_Kid_Auto_Races_at_Venice_1914_%28poster%29.jpg" tvg-type="movie", Charlie Chaplin's 'Kids Auto Race At Venice' (1914)
